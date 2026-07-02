@@ -1,0 +1,692 @@
+{
+  "apple-iphone-15-128gb": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/IPhone_15_Pro_Natural_Titanium.svg/800px-IPhone_15_Pro_Natural_Titanium.svg.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/IPhone_15_Vector.svg/800px-IPhone_15_Vector.svg.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/IPhone_15_Pro_Natural_Titanium.svg/800px-IPhone_15_Pro_Natural_Titanium.svg.png"
+  ],
+  "samsung-galaxy-m34-5g": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG/800px-Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Samsung_Galaxy_S24_Ultra_Titanium_Gray.png/800px-Samsung_Galaxy_S24_Ultra_Titanium_Gray.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG/800px-Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG"
+  ],
+  "samsung-galaxy-s24-256gb": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG/800px-Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Samsung_Galaxy_S24_Ultra_Titanium_Gray.png/800px-Samsung_Galaxy_S24_Ultra_Titanium_Gray.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG/800px-Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG"
+  ],
+  "google-pixel-8-128gb": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Pixel_Buds_Pro%2C_orange.jpg/800px-Pixel_Buds_Pro%2C_orange.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Pixel_Buds_Pro_%26_2017%2C_open_cases.jpg/800px-Pixel_Buds_Pro_%26_2017%2C_open_cases.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Pixel_Buds_Pro%2C_orange.jpg/800px-Pixel_Buds_Pro%2C_orange.jpg"
+  ],
+  "oneplus-12r-256gb": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/MacBook_Air_13_inch_M2_2022.jpg/800px-MacBook_Air_13_inch_M2_2022.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/MacBook_Air_M2_2022_-_Starlight.jpg/800px-MacBook_Air_M2_2022_-_Starlight.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/MacBook_Air_13_inch_M2_2022.jpg/800px-MacBook_Air_13_inch_M2_2022.jpg"
+  ],
+  "xiaomi-14-256gb": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/MacBook_Air_13_inch_M2_2022.jpg/800px-MacBook_Air_13_inch_M2_2022.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/MacBook_Air_M2_2022_-_Starlight.jpg/800px-MacBook_Air_M2_2022_-_Starlight.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/MacBook_Air_13_inch_M2_2022.jpg/800px-MacBook_Air_13_inch_M2_2022.jpg"
+  ],
+  "apple-iphone-14-128gb": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/IPhone_15_Pro_Natural_Titanium.svg/800px-IPhone_15_Pro_Natural_Titanium.svg.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/IPhone_15_Vector.svg/800px-IPhone_15_Vector.svg.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/IPhone_15_Pro_Natural_Titanium.svg/800px-IPhone_15_Pro_Natural_Titanium.svg.png"
+  ],
+  "samsung-galaxy-a55-5g": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG/800px-Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Samsung_Galaxy_S24_Ultra_Titanium_Gray.png/800px-Samsung_Galaxy_S24_Ultra_Titanium_Gray.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG/800px-Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG"
+  ],
+  "realme-gt-6-256gb": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/MacBook_Air_13_inch_M2_2022.jpg/800px-MacBook_Air_13_inch_M2_2022.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/MacBook_Air_M2_2022_-_Starlight.jpg/800px-MacBook_Air_M2_2022_-_Starlight.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/MacBook_Air_13_inch_M2_2022.jpg/800px-MacBook_Air_13_inch_M2_2022.jpg"
+  ],
+  "apple-iphone-13": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/IPhone_15_Pro_Natural_Titanium.svg/800px-IPhone_15_Pro_Natural_Titanium.svg.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/IPhone_15_Vector.svg/800px-IPhone_15_Vector.svg.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/IPhone_15_Pro_Natural_Titanium.svg/800px-IPhone_15_Pro_Natural_Titanium.svg.png"
+  ],
+  "apple-iphone-12": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/IPhone_15_Pro_Natural_Titanium.svg/800px-IPhone_15_Pro_Natural_Titanium.svg.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/IPhone_15_Vector.svg/800px-IPhone_15_Vector.svg.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/IPhone_15_Pro_Natural_Titanium.svg/800px-IPhone_15_Pro_Natural_Titanium.svg.png"
+  ],
+  "samsung-galaxy-s23": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG/800px-Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Samsung_Galaxy_S24_Ultra_Titanium_Gray.png/800px-Samsung_Galaxy_S24_Ultra_Titanium_Gray.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG/800px-Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG"
+  ],
+  "samsung-galaxy-a54": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG/800px-Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Samsung_Galaxy_S24_Ultra_Titanium_Gray.png/800px-Samsung_Galaxy_S24_Ultra_Titanium_Gray.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG/800px-Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG"
+  ],
+  "google-pixel-7": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Pixel_Buds_Pro%2C_orange.jpg/800px-Pixel_Buds_Pro%2C_orange.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Pixel_Buds_Pro_%26_2017%2C_open_cases.jpg/800px-Pixel_Buds_Pro_%26_2017%2C_open_cases.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Pixel_Buds_Pro%2C_orange.jpg/800px-Pixel_Buds_Pro%2C_orange.jpg"
+  ],
+  "google-pixel-6a": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Pixel_Buds_Pro%2C_orange.jpg/800px-Pixel_Buds_Pro%2C_orange.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Pixel_Buds_Pro_%26_2017%2C_open_cases.jpg/800px-Pixel_Buds_Pro_%26_2017%2C_open_cases.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Pixel_Buds_Pro%2C_orange.jpg/800px-Pixel_Buds_Pro%2C_orange.jpg"
+  ],
+  "xiaomi-redmi-note-13-pro": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/AirPods_Pro_2nd_generation.png/800px-AirPods_Pro_2nd_generation.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/AirPods_Pro_3_with_case.jpg/800px-AirPods_Pro_3_with_case.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/AirPods_Pro_2nd_generation.png/800px-AirPods_Pro_2nd_generation.png"
+  ],
+  "xiaomi-13t-pro": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/AirPods_Pro_2nd_generation.png/800px-AirPods_Pro_2nd_generation.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/AirPods_Pro_3_with_case.jpg/800px-AirPods_Pro_3_with_case.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/AirPods_Pro_2nd_generation.png/800px-AirPods_Pro_2nd_generation.png"
+  ],
+  "realme-11-pro-plus": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/AirPods_Pro_2nd_generation.png/800px-AirPods_Pro_2nd_generation.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/AirPods_Pro_3_with_case.jpg/800px-AirPods_Pro_3_with_case.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/AirPods_Pro_2nd_generation.png/800px-AirPods_Pro_2nd_generation.png"
+  ],
+  "huawei-p60-pro": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/AirPods_Pro_2nd_generation.png/800px-AirPods_Pro_2nd_generation.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/AirPods_Pro_3_with_case.jpg/800px-AirPods_Pro_3_with_case.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/AirPods_Pro_2nd_generation.png/800px-AirPods_Pro_2nd_generation.png"
+  ],
+  "apple-iphone-15-pro": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/IPhone_15_Pro_Natural_Titanium.svg/800px-IPhone_15_Pro_Natural_Titanium.svg.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/IPhone_15_Vector.svg/800px-IPhone_15_Vector.svg.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/IPhone_15_Pro_Natural_Titanium.svg/800px-IPhone_15_Pro_Natural_Titanium.svg.png"
+  ],
+  "samsung-galaxy-s24-ultra": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG/800px-Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Samsung_Galaxy_S24_Ultra_Titanium_Gray.png/800px-Samsung_Galaxy_S24_Ultra_Titanium_Gray.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG/800px-Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG"
+  ],
+  "apple-macbook-air-m3-256gb": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/MacBook_Air_13_inch_M2_2022.jpg/800px-MacBook_Air_13_inch_M2_2022.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/MacBook_Air_M2_2022_-_Starlight.jpg/800px-MacBook_Air_M2_2022_-_Starlight.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/MacBook_Air_13_inch_M2_2022.jpg/800px-MacBook_Air_13_inch_M2_2022.jpg"
+  ],
+  "dell-xps-13-intel-core-ultra-7": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Dell_inspiron.jpg/800px-Dell_inspiron.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Dell_Inspiron_15_3520.jpg/800px-Dell_Inspiron_15_3520.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Dell_inspiron.jpg/800px-Dell_inspiron.jpg"
+  ],
+  "lenovo-legion-5-pro-rtx-4070": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/AirPods_Pro_2nd_generation.png/800px-AirPods_Pro_2nd_generation.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/AirPods_Pro_3_with_case.jpg/800px-AirPods_Pro_3_with_case.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/AirPods_Pro_2nd_generation.png/800px-AirPods_Pro_2nd_generation.png"
+  ],
+  "apple-macbook-pro-14-m3-pro": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/MacBook_Air_13_inch_M2_2022.jpg/800px-MacBook_Air_13_inch_M2_2022.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/MacBook_Air_M2_2022_-_Starlight.jpg/800px-MacBook_Air_M2_2022_-_Starlight.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/MacBook_Air_13_inch_M2_2022.jpg/800px-MacBook_Air_13_inch_M2_2022.jpg"
+  ],
+  "lenovo-thinkpad-x1-carbon-gen-11": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/AirPods_Pro_2nd_generation.png/800px-AirPods_Pro_2nd_generation.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/AirPods_Pro_3_with_case.jpg/800px-AirPods_Pro_3_with_case.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/AirPods_Pro_2nd_generation.png/800px-AirPods_Pro_2nd_generation.png"
+  ],
+  "lenovo-ideapad-slim-5": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Dress_shirt.jpg/800px-Dress_shirt.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Formal_shirt.jpg/800px-Formal_shirt.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Dress_shirt.jpg/800px-Dress_shirt.jpg"
+  ],
+  "lenovo-legion-slim-5": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Dress_shirt.jpg/800px-Dress_shirt.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Formal_shirt.jpg/800px-Formal_shirt.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Dress_shirt.jpg/800px-Dress_shirt.jpg"
+  ],
+  "apple-macbook-pro-16-m3-max": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/MacBook_Air_13_inch_M2_2022.jpg/800px-MacBook_Air_13_inch_M2_2022.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/MacBook_Air_M2_2022_-_Starlight.jpg/800px-MacBook_Air_M2_2022_-_Starlight.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/MacBook_Air_13_inch_M2_2022.jpg/800px-MacBook_Air_13_inch_M2_2022.jpg"
+  ],
+  "dell-xps-15-9530": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Dell_inspiron.jpg/800px-Dell_inspiron.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Dell_Inspiron_15_3520.jpg/800px-Dell_Inspiron_15_3520.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Dell_inspiron.jpg/800px-Dell_inspiron.jpg"
+  ],
+  "apple-macbook-air-m2": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/MacBook_Air_13_inch_M2_2022.jpg/800px-MacBook_Air_13_inch_M2_2022.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/MacBook_Air_M2_2022_-_Starlight.jpg/800px-MacBook_Air_M2_2022_-_Starlight.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/MacBook_Air_13_inch_M2_2022.jpg/800px-MacBook_Air_13_inch_M2_2022.jpg"
+  ],
+  "microsoft-surface-laptop-5": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Dell_inspiron.jpg/800px-Dell_inspiron.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Dell_Inspiron_15_3520.jpg/800px-Dell_Inspiron_15_3520.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Dell_inspiron.jpg/800px-Dell_inspiron.jpg"
+  ],
+  "razer-blade-15": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Razer_BlackWidow_V3_Keyboard.jpg/800px-Razer_BlackWidow_V3_Keyboard.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Razer_BlackWidow_Keyboard.jpg/800px-Razer_BlackWidow_Keyboard.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Razer_BlackWidow_V3_Keyboard.jpg/800px-Razer_BlackWidow_V3_Keyboard.jpg"
+  ],
+  "redmi-watch-4-active": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Apple_Watch_Series_9_45mm_%28Starlight%29.png/800px-Apple_Watch_Series_9_45mm_%28Starlight%29.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Apple_Watch_Series_9_%28GPS%29.jpg/800px-Apple_Watch_Series_9_%28GPS%29.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Apple_Watch_Series_9_45mm_%28Starlight%29.png/800px-Apple_Watch_Series_9_45mm_%28Starlight%29.png"
+  ],
+  "samsung-galaxy-watch-6-44mm": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG/800px-Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Samsung_Galaxy_S24_Ultra_Titanium_Gray.png/800px-Samsung_Galaxy_S24_Ultra_Titanium_Gray.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG/800px-Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG"
+  ],
+  "apple-watch-series-9-gps-41mm": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Apple_Watch_Series_9_45mm_%28Starlight%29.png/800px-Apple_Watch_Series_9_45mm_%28Starlight%29.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Apple_Watch_Series_9_%28GPS%29.jpg/800px-Apple_Watch_Series_9_%28GPS%29.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Apple_Watch_Series_9_45mm_%28Starlight%29.png/800px-Apple_Watch_Series_9_45mm_%28Starlight%29.png"
+  ],
+  "garmin-forerunner-265": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Garmin_Forerunner_55.png/800px-Garmin_Forerunner_55.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Garmin_Forerunner_55_on_wrist.jpg/800px-Garmin_Forerunner_55_on_wrist.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Garmin_Forerunner_55.png/800px-Garmin_Forerunner_55.png"
+  ],
+  "noise-colorfit-pro-5": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/AirPods_Pro_2nd_generation.png/800px-AirPods_Pro_2nd_generation.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/AirPods_Pro_3_with_case.jpg/800px-AirPods_Pro_3_with_case.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/AirPods_Pro_2nd_generation.png/800px-AirPods_Pro_2nd_generation.png"
+  ],
+  "apple-apple-watch-ultra-2": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Apple_Watch_Series_9_45mm_%28Starlight%29.png/800px-Apple_Watch_Series_9_45mm_%28Starlight%29.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Apple_Watch_Series_9_%28GPS%29.jpg/800px-Apple_Watch_Series_9_%28GPS%29.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Apple_Watch_Series_9_45mm_%28Starlight%29.png/800px-Apple_Watch_Series_9_45mm_%28Starlight%29.png"
+  ],
+  "samsung-galaxy-watch-5": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG/800px-Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Samsung_Galaxy_S24_Ultra_Titanium_Gray.png/800px-Samsung_Galaxy_S24_Ultra_Titanium_Gray.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG/800px-Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG"
+  ],
+  "garmin-forerunner-55": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Garmin_Forerunner_55.png/800px-Garmin_Forerunner_55.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Garmin_Forerunner_55_on_wrist.jpg/800px-Garmin_Forerunner_55_on_wrist.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Garmin_Forerunner_55.png/800px-Garmin_Forerunner_55.png"
+  ],
+  "apple-apple-watch-se-2nd-gen": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/AirPods_Pro_2nd_generation.png/800px-AirPods_Pro_2nd_generation.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/AirPods_Pro_3_with_case.jpg/800px-AirPods_Pro_3_with_case.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/AirPods_Pro_2nd_generation.png/800px-AirPods_Pro_2nd_generation.png"
+  ],
+  "samsung-galaxy-watch-6-classic": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG/800px-Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Samsung_Galaxy_S24_Ultra_Titanium_Gray.png/800px-Samsung_Galaxy_S24_Ultra_Titanium_Gray.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG/800px-Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG"
+  ],
+  "sony-wh-1000xm5": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Sony_WH-1000XM5_%28cropped%29.jpg/800px-Sony_WH-1000XM5_%28cropped%29.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Sony_WH-1000XM5_on_stand.jpg/800px-Sony_WH-1000XM5_on_stand.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Sony_WH-1000XM5_%28cropped%29.jpg/800px-Sony_WH-1000XM5_%28cropped%29.jpg"
+  ],
+  "bose-quietcomfort-45": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Bose_QuietComfort_Earbuds_II.png/800px-Bose_QuietComfort_Earbuds_II.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Bose_QuietComfort_Earbuds_II_case.jpg/800px-Bose_QuietComfort_Earbuds_II_case.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Bose_QuietComfort_Earbuds_II.png/800px-Bose_QuietComfort_Earbuds_II.png"
+  ],
+  "sony-wh-ch720n": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Sony_WH-1000XM5_%28cropped%29.jpg/800px-Sony_WH-1000XM5_%28cropped%29.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Sony_WH-1000XM5_on_stand.jpg/800px-Sony_WH-1000XM5_on_stand.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Sony_WH-1000XM5_%28cropped%29.jpg/800px-Sony_WH-1000XM5_%28cropped%29.jpg"
+  ],
+  "jbl-tune-770nc": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/JBL_Flip_6.png/800px-JBL_Flip_6.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/JBL_Flip_6_side.jpg/800px-JBL_Flip_6_side.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/JBL_Flip_6.png/800px-JBL_Flip_6.png"
+  ],
+  "apple-airpods-max": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/AirPods_Pro_2nd_generation.png/800px-AirPods_Pro_2nd_generation.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/AirPods_Pro_3_with_case.jpg/800px-AirPods_Pro_3_with_case.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/AirPods_Pro_2nd_generation.png/800px-AirPods_Pro_2nd_generation.png"
+  ],
+  "jbl-tour-one-m2": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Sony_WH-1000XM5_%28cropped%29.jpg/960px-Sony_WH-1000XM5_%28cropped%29.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Sony_WH-1000XM5_on_stand.jpg/960px-Sony_WH-1000XM5_on_stand.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Bose_QuietComfort_Earbuds_II.png/960px-Bose_QuietComfort_Earbuds_II.png"
+  ],
+  "bose-quietcomfort-earbuds": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Bose_QuietComfort_Earbuds_II.png/800px-Bose_QuietComfort_Earbuds_II.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Bose_QuietComfort_Earbuds_II_case.jpg/800px-Bose_QuietComfort_Earbuds_II_case.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Bose_QuietComfort_Earbuds_II.png/800px-Bose_QuietComfort_Earbuds_II.png"
+  ],
+  "apple-airpods-pro-2nd-gen": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/AirPods_Pro_2nd_generation.png/800px-AirPods_Pro_2nd_generation.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/AirPods_Pro_3_with_case.jpg/800px-AirPods_Pro_3_with_case.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/AirPods_Pro_2nd_generation.png/800px-AirPods_Pro_2nd_generation.png"
+  ],
+  "samsung-galaxy-buds2-pro": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Samsung_Galaxy_Buds2_Pro.png/800px-Samsung_Galaxy_Buds2_Pro.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Samsung_Galaxy_Buds2_Pro_in_case.jpg/800px-Samsung_Galaxy_Buds2_Pro_in_case.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Samsung_Galaxy_Buds2_Pro.png/800px-Samsung_Galaxy_Buds2_Pro.png"
+  ],
+  "sony-wf-1000xm5": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Sony_WH-1000XM5_%28cropped%29.jpg/800px-Sony_WH-1000XM5_%28cropped%29.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Sony_WH-1000XM5_on_stand.jpg/800px-Sony_WH-1000XM5_on_stand.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Sony_WH-1000XM5_%28cropped%29.jpg/800px-Sony_WH-1000XM5_%28cropped%29.jpg"
+  ],
+  "jbl-live-pro-2-tws": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/AirPods_Pro_2nd_generation.png/800px-AirPods_Pro_2nd_generation.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/AirPods_Pro_3_with_case.jpg/800px-AirPods_Pro_3_with_case.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/AirPods_Pro_2nd_generation.png/800px-AirPods_Pro_2nd_generation.png"
+  ],
+  "oneplus-buds-pro-2": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Pixel_Buds_Pro%2C_orange.jpg/800px-Pixel_Buds_Pro%2C_orange.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Pixel_Buds_Pro_%26_2017%2C_open_cases.jpg/800px-Pixel_Buds_Pro_%26_2017%2C_open_cases.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Pixel_Buds_Pro%2C_orange.jpg/800px-Pixel_Buds_Pro%2C_orange.jpg"
+  ],
+  "google-pixel-buds-pro": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Pixel_Buds_Pro%2C_orange.jpg/800px-Pixel_Buds_Pro%2C_orange.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Pixel_Buds_Pro_%26_2017%2C_open_cases.jpg/800px-Pixel_Buds_Pro_%26_2017%2C_open_cases.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Pixel_Buds_Pro%2C_orange.jpg/800px-Pixel_Buds_Pro%2C_orange.jpg"
+  ],
+  "jbl-tune-flex": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Bose_QuietComfort_Earbuds_II.png/960px-Bose_QuietComfort_Earbuds_II.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Bose_QuietComfort_Earbuds_II_case.jpg/960px-Bose_QuietComfort_Earbuds_II_case.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/AirPods_Pro_2nd_generation.png/960px-AirPods_Pro_2nd_generation.png"
+  ],
+  "sony-linkbuds-s": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Sony_WH-1000XM5_%28cropped%29.jpg/800px-Sony_WH-1000XM5_%28cropped%29.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Sony_WH-1000XM5_on_stand.jpg/800px-Sony_WH-1000XM5_on_stand.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Sony_WH-1000XM5_%28cropped%29.jpg/800px-Sony_WH-1000XM5_%28cropped%29.jpg"
+  ],
+  "bose-quietcomfort-earbuds-ii": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Bose_QuietComfort_Earbuds_II.png/800px-Bose_QuietComfort_Earbuds_II.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Bose_QuietComfort_Earbuds_II_case.jpg/800px-Bose_QuietComfort_Earbuds_II_case.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Bose_QuietComfort_Earbuds_II.png/800px-Bose_QuietComfort_Earbuds_II.png"
+  ],
+  "canon-eos-1500d-18-55mm-kit": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/The_Canon_EOS_Rebel_T7_%282000D%29_Sitting_on_a_Park_Bench_3_%28cropped%29.jpg/800px-The_Canon_EOS_Rebel_T7_%282000D%29_Sitting_on_a_Park_Bench_3_%28cropped%29.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Canon_EOS_1500D_with_18-55mm_lens.jpg/800px-Canon_EOS_1500D_with_18-55mm_lens.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/The_Canon_EOS_Rebel_T7_%282000D%29_Sitting_on_a_Park_Bench_3_%28cropped%29.jpg/800px-The_Canon_EOS_Rebel_T7_%282000D%29_Sitting_on_a_Park_Bench_3_%28cropped%29.jpg"
+  ],
+  "sony-alpha-ilce-6400-body": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/2022-02-17_Sony_alpha_6400_IMG20220217210008.jpg/800px-2022-02-17_Sony_alpha_6400_IMG20220217210008.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Sony_A6400_with_lens.jpg/800px-Sony_A6400_with_lens.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/2022-02-17_Sony_alpha_6400_IMG20220217210008.jpg/800px-2022-02-17_Sony_alpha_6400_IMG20220217210008.jpg"
+  ],
+  "canon-eos-r50-18-45mm-kit": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/The_Canon_EOS_Rebel_T7_%282000D%29_Sitting_on_a_Park_Bench_3_%28cropped%29.jpg/800px-The_Canon_EOS_Rebel_T7_%282000D%29_Sitting_on_a_Park_Bench_3_%28cropped%29.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Canon_EOS_1500D_with_18-55mm_lens.jpg/800px-Canon_EOS_1500D_with_18-55mm_lens.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/The_Canon_EOS_Rebel_T7_%282000D%29_Sitting_on_a_Park_Bench_3_%28cropped%29.jpg/800px-The_Canon_EOS_Rebel_T7_%282000D%29_Sitting_on_a_Park_Bench_3_%28cropped%29.jpg"
+  ],
+  "canon-eos-r10": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/The_Canon_EOS_Rebel_T7_%282000D%29_Sitting_on_a_Park_Bench_3_%28cropped%29.jpg/800px-The_Canon_EOS_Rebel_T7_%282000D%29_Sitting_on_a_Park_Bench_3_%28cropped%29.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Canon_EOS_1500D_with_18-55mm_lens.jpg/800px-Canon_EOS_1500D_with_18-55mm_lens.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/The_Canon_EOS_Rebel_T7_%282000D%29_Sitting_on_a_Park_Bench_3_%28cropped%29.jpg/800px-The_Canon_EOS_Rebel_T7_%282000D%29_Sitting_on_a_Park_Bench_3_%28cropped%29.jpg"
+  ],
+  "samsung-55-crystal-4k-uhd-cu8000": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Samsung_QLED_TV_2019.jpg/800px-Samsung_QLED_TV_2019.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG/800px-Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Samsung_QLED_TV_2019.jpg/800px-Samsung_QLED_TV_2019.jpg"
+  ],
+  "sony-bravia-xr-a80l-55-oled": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Sony_WH-1000XM5_%28cropped%29.jpg/800px-Sony_WH-1000XM5_%28cropped%29.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Sony_WH-1000XM5_on_stand.jpg/800px-Sony_WH-1000XM5_on_stand.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Sony_WH-1000XM5_%28cropped%29.jpg/800px-Sony_WH-1000XM5_%28cropped%29.jpg"
+  ],
+  "tcl-55-c645-qled-4k-google-tv": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Pixel_Buds_Pro%2C_orange.jpg/800px-Pixel_Buds_Pro%2C_orange.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Pixel_Buds_Pro_%26_2017%2C_open_cases.jpg/800px-Pixel_Buds_Pro_%26_2017%2C_open_cases.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Pixel_Buds_Pro%2C_orange.jpg/800px-Pixel_Buds_Pro%2C_orange.jpg"
+  ],
+  "samsung-qled-q60c": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG/800px-Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Samsung_Galaxy_S24_Ultra_Titanium_Gray.png/800px-Samsung_Galaxy_S24_Ultra_Titanium_Gray.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG/800px-Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG"
+  ],
+  "lg-ultrafine-27-4k-27up850k": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/LG_UltraFine_5K_display.jpg/800px-LG_UltraFine_5K_display.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/LG_monitor.jpg/800px-LG_monitor.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/LG_UltraFine_5K_display.jpg/800px-LG_UltraFine_5K_display.jpg"
+  ],
+  "dell-ultrasharp-u2723qe-27": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Dell_inspiron.jpg/800px-Dell_inspiron.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Dell_Inspiron_15_3520.jpg/800px-Dell_Inspiron_15_3520.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Dell_inspiron.jpg/800px-Dell_inspiron.jpg"
+  ],
+  "samsung-odyssey-g7-32-curved": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG/800px-Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Samsung_Galaxy_S24_Ultra_Titanium_Gray.png/800px-Samsung_Galaxy_S24_Ultra_Titanium_Gray.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG/800px-Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG"
+  ],
+  "nike-downshifter-12": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Nike_Air_Max_270_side.jpg/800px-Nike_Air_Max_270_side.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Nike_Air_Max_270.png/800px-Nike_Air_Max_270.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Nike_Air_Max_270_side.jpg/800px-Nike_Air_Max_270_side.jpg"
+  ],
+  "adidas-duramo-sl": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Adidas_Ultraboost_22.jpg/800px-Adidas_Ultraboost_22.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Adidas_Ultraboost_21.jpg/800px-Adidas_Ultraboost_21.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Adidas_Ultraboost_22.jpg/800px-Adidas_Ultraboost_22.jpg"
+  ],
+  "puma-softride-enzo-5": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Puma_sneakers.jpg/800px-Puma_sneakers.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Puma_shoes.jpg/800px-Puma_shoes.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Puma_sneakers.jpg/800px-Puma_sneakers.jpg"
+  ],
+  "nike-revolution-6": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Nike_Revolution_running_shoe.jpg/960px-Nike_Revolution_running_shoe.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Nike_Air_Max_270_side.jpg/960px-Nike_Air_Max_270_side.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Nike_Air_Max_270.png/960px-Nike_Air_Max_270.png"
+  ],
+  "adidas-ultraboost-22": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Adidas_Ultraboost_22.jpg/800px-Adidas_Ultraboost_22.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Adidas_Ultraboost_21.jpg/800px-Adidas_Ultraboost_21.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Adidas_Ultraboost_22.jpg/800px-Adidas_Ultraboost_22.jpg"
+  ],
+  "new-balance-fresh-foam-x-1080v13": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Association_football_ball.jpg/800px-Association_football_ball.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adidas_Tango.jpg/800px-Adidas_Tango.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Association_football_ball.jpg/800px-Association_football_ball.jpg"
+  ],
+  "brooks-ghost-15": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Necktie_silk.jpg/800px-Necktie_silk.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Silk_necktie.jpg/800px-Silk_necktie.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Necktie_silk.jpg/800px-Necktie_silk.jpg"
+  ],
+  "nike-pegasus-40": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Nike_Air_Max_270_side.jpg/800px-Nike_Air_Max_270_side.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Nike_Air_Max_270.png/800px-Nike_Air_Max_270.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Nike_Air_Max_270_side.jpg/800px-Nike_Air_Max_270_side.jpg"
+  ],
+  "adidas-adizero-boston-12": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Adidas_Ultraboost_22.jpg/800px-Adidas_Ultraboost_22.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Adidas_Ultraboost_21.jpg/800px-Adidas_Ultraboost_21.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Adidas_Ultraboost_22.jpg/800px-Adidas_Ultraboost_22.jpg"
+  ],
+  "new-balance-fuelcell-rebel-v3": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Association_football_ball.jpg/800px-Association_football_ball.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adidas_Tango.jpg/800px-Adidas_Tango.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Association_football_ball.jpg/800px-Association_football_ball.jpg"
+  ],
+  "nike-air-max-270": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Nike_Air_Max_270_side.jpg/800px-Nike_Air_Max_270_side.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Nike_Air_Max_270.png/800px-Nike_Air_Max_270.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Nike_Air_Max_270_side.jpg/800px-Nike_Air_Max_270_side.jpg"
+  ],
+  "adidas-stan-smith": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Adidas_Ultraboost_22.jpg/800px-Adidas_Ultraboost_22.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Adidas_Ultraboost_21.jpg/800px-Adidas_Ultraboost_21.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Adidas_Ultraboost_22.jpg/800px-Adidas_Ultraboost_22.jpg"
+  ],
+  "puma-smash-v2": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Puma_sneakers.jpg/800px-Puma_sneakers.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Puma_shoes.jpg/800px-Puma_shoes.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Puma_sneakers.jpg/800px-Puma_sneakers.jpg"
+  ],
+  "converse-chuck-taylor-all-star-classic": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Ray-Ban_Aviator_sunglasses.jpg/800px-Ray-Ban_Aviator_sunglasses.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Aviator_sunglasses.jpg/800px-Aviator_sunglasses.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Ray-Ban_Aviator_sunglasses.jpg/800px-Ray-Ban_Aviator_sunglasses.jpg"
+  ],
+  "nike-court-vision-low": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Nike_Air_Max_270_side.jpg/800px-Nike_Air_Max_270_side.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Nike_Air_Max_270.png/800px-Nike_Air_Max_270.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Nike_Air_Max_270_side.jpg/800px-Nike_Air_Max_270_side.jpg"
+  ],
+  "adidas-grand-court": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Adidas_Ultraboost_22.jpg/800px-Adidas_Ultraboost_22.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Adidas_Ultraboost_21.jpg/800px-Adidas_Ultraboost_21.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Adidas_Ultraboost_22.jpg/800px-Adidas_Ultraboost_22.jpg"
+  ],
+  "puma-rs-x": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Puma_sneakers.jpg/800px-Puma_sneakers.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Puma_shoes.jpg/800px-Puma_shoes.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Puma_sneakers.jpg/800px-Puma_sneakers.jpg"
+  ],
+  "reebok-classic-leather": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Ray-Ban_Aviator_sunglasses.jpg/800px-Ray-Ban_Aviator_sunglasses.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Aviator_sunglasses.jpg/800px-Aviator_sunglasses.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Ray-Ban_Aviator_sunglasses.jpg/800px-Ray-Ban_Aviator_sunglasses.jpg"
+  ],
+  "new-balance-574-core": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Association_football_ball.jpg/800px-Association_football_ball.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adidas_Tango.jpg/800px-Adidas_Tango.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Association_football_ball.jpg/800px-Association_football_ball.jpg"
+  ],
+  "crocs-classic-clog": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Crocs_classic_clog.jpg/800px-Crocs_classic_clog.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Crocs_classic_clog_side.jpg/800px-Crocs_classic_clog_side.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Crocs_classic_clog.jpg/800px-Crocs_classic_clog.jpg"
+  ],
+  "timberland-premium-6-inch-boot": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Timberland_boots.jpg/800px-Timberland_boots.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Timberland_6_inch_boots.jpg/800px-Timberland_6_inch_boots.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Timberland_boots.jpg/800px-Timberland_boots.jpg"
+  ],
+  "nike-dri-fit-miler-running-top": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Nike_Dri-FIT_shirt.jpg/800px-Nike_Dri-FIT_shirt.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Under_Armour_shirt.jpg/800px-Under_Armour_shirt.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Nike_Dri-FIT_shirt.jpg/800px-Nike_Dri-FIT_shirt.jpg"
+  ],
+  "adidas-essentials-3-stripes-hoodie": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Adidas_hoodie.jpg/800px-Adidas_hoodie.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Adidas_originals_hoodie.jpg/800px-Adidas_originals_hoodie.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Adidas_hoodie.jpg/800px-Adidas_hoodie.jpg"
+  ],
+  "levis-501-original-fit-jeans": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Levi%27s_501_jeans.jpg/800px-Levi%27s_501_jeans.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Levi%27s_501_original_jeans.jpg/800px-Levi%27s_501_original_jeans.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Levi%27s_501_jeans.jpg/800px-Levi%27s_501_jeans.jpg"
+  ],
+  "ralph-lauren-classic-fit-polo-shirt": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Polo_shirt.jpg/800px-Polo_shirt.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Lacoste_polo_shirt.jpg/800px-Lacoste_polo_shirt.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Polo_shirt.jpg/800px-Polo_shirt.jpg"
+  ],
+  "h-m-regular-fit-cotton-t-shirt": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Cotton_T-shirt_white.jpg/800px-Cotton_T-shirt_white.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Plain_white_T_shirt.jpg/800px-Plain_white_T_shirt.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Cotton_T-shirt_white.jpg/800px-Cotton_T-shirt_white.jpg"
+  ],
+  "zara-slim-fit-chinos": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Denim_jeans.jpg/800px-Denim_jeans.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Levi%27s_501_jeans.jpg/800px-Levi%27s_501_jeans.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Denim_jeans.jpg/800px-Denim_jeans.jpg"
+  ],
+  "uniqlo-heattech-crew-neck-t-shirt": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Cotton_T-shirt_white.jpg/800px-Cotton_T-shirt_white.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Plain_white_T_shirt.jpg/800px-Plain_white_T_shirt.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Cotton_T-shirt_white.jpg/800px-Cotton_T-shirt_white.jpg"
+  ],
+  "tommy-hilfiger-slim-fit-formal-shirt": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Dress_shirt.jpg/800px-Dress_shirt.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Formal_shirt.jpg/800px-Formal_shirt.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Dress_shirt.jpg/800px-Dress_shirt.jpg"
+  ],
+  "under-armour-tech-2-0-t-shirt": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Under_Armour_shirt.jpg/800px-Under_Armour_shirt.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Nike_Dri-FIT_shirt.jpg/800px-Nike_Dri-FIT_shirt.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Under_Armour_shirt.jpg/800px-Under_Armour_shirt.jpg"
+  ],
+  "columbia-silver-ridge-lite-shirt": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Cotton_T-shirt_white.jpg/800px-Cotton_T-shirt_white.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Plain_white_T_shirt.jpg/800px-Plain_white_T_shirt.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Cotton_T-shirt_white.jpg/800px-Cotton_T-shirt_white.jpg"
+  ],
+  "nike-sportswear-club-fleece": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Nike_Air_Max_270_side.jpg/800px-Nike_Air_Max_270_side.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Nike_Air_Max_270.png/800px-Nike_Air_Max_270.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Nike_Air_Max_270_side.jpg/800px-Nike_Air_Max_270_side.jpg"
+  ],
+  "adidas-tiro-23-training-pants": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Track_pants.jpg/800px-Track_pants.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Adidas_hoodie.jpg/800px-Adidas_hoodie.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Track_pants.jpg/800px-Track_pants.jpg"
+  ],
+  "levis-511-slim-fit-jeans": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Levi%27s_501_jeans.jpg/800px-Levi%27s_501_jeans.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Levi%27s_501_original_jeans.jpg/800px-Levi%27s_501_original_jeans.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Levi%27s_501_jeans.jpg/800px-Levi%27s_501_jeans.jpg"
+  ],
+  "gap-logo-hoodie": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Adidas_hoodie.jpg/800px-Adidas_hoodie.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Adidas_originals_hoodie.jpg/800px-Adidas_originals_hoodie.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Adidas_hoodie.jpg/800px-Adidas_hoodie.jpg"
+  ],
+  "calvin-klein-cotton-stretch-boxer-brief": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Blazer_jacket.jpg/800px-Blazer_jacket.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Men%27s_blazer.jpg/800px-Men%27s_blazer.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Blazer_jacket.jpg/800px-Blazer_jacket.jpg"
+  ],
+  "north-face-denali-fleece-jacket": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/The_North_Face_Borealis_backpack.jpg/800px-The_North_Face_Borealis_backpack.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/North_Face_backpack.jpg/800px-North_Face_backpack.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/The_North_Face_Borealis_backpack.jpg/800px-The_North_Face_Borealis_backpack.jpg"
+  ],
+  "champion-reverse-weave-hoodie": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Adidas_hoodie.jpg/800px-Adidas_hoodie.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Adidas_originals_hoodie.jpg/800px-Adidas_originals_hoodie.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Adidas_hoodie.jpg/800px-Adidas_hoodie.jpg"
+  ],
+  "puma-essentials-logo-tee": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Adidas_hoodie.jpg/800px-Adidas_hoodie.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Adidas_originals_hoodie.jpg/800px-Adidas_originals_hoodie.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Adidas_hoodie.jpg/800px-Adidas_hoodie.jpg"
+  ],
+  "nike-heritage-backpack": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Nike_Heritage_Backpack.jpg/800px-Nike_Heritage_Backpack.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Nike_backpack.jpg/800px-Nike_backpack.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Nike_Heritage_Backpack.jpg/800px-Nike_Heritage_Backpack.jpg"
+  ],
+  "the-north-face-borealis-28l": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/The_North_Face_Borealis_backpack.jpg/800px-The_North_Face_Borealis_backpack.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/North_Face_backpack.jpg/800px-North_Face_backpack.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/The_North_Face_Borealis_backpack.jpg/800px-The_North_Face_Borealis_backpack.jpg"
+  ],
+  "adidas-classic-backpack": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Nike_Heritage_Backpack.jpg/800px-Nike_Heritage_Backpack.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Nike_backpack.jpg/800px-Nike_backpack.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Nike_Heritage_Backpack.jpg/800px-Nike_Heritage_Backpack.jpg"
+  ],
+  "fjallraven-kanken-classic": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Ray-Ban_Aviator_sunglasses.jpg/800px-Ray-Ban_Aviator_sunglasses.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Aviator_sunglasses.jpg/800px-Aviator_sunglasses.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Ray-Ban_Aviator_sunglasses.jpg/800px-Ray-Ban_Aviator_sunglasses.jpg"
+  ],
+  "nike-brasilia-training-backpack": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Nike_Heritage_Backpack.jpg/800px-Nike_Heritage_Backpack.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Nike_backpack.jpg/800px-Nike_backpack.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Nike_Heritage_Backpack.jpg/800px-Nike_Heritage_Backpack.jpg"
+  ],
+  "adidas-classic-3-stripes-backpack": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Adidas_hoodie.jpg/800px-Adidas_hoodie.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Adidas_originals_hoodie.jpg/800px-Adidas_originals_hoodie.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Adidas_hoodie.jpg/800px-Adidas_hoodie.jpg"
+  ],
+  "osprey-daylite-plus": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Reverse_osmosis_water_purifier.jpg/800px-Reverse_osmosis_water_purifier.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Water_purifier_wall_mounted.jpg/800px-Water_purifier_wall_mounted.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Reverse_osmosis_water_purifier.jpg/800px-Reverse_osmosis_water_purifier.jpg"
+  ],
+  "philips-ac1217-air-purifier": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Philips_Airfryer.jpg/800px-Philips_Airfryer.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Air_fryer.jpg/800px-Air_fryer.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Philips_Airfryer.jpg/800px-Philips_Airfryer.jpg"
+  ],
+  "samsung-rt34t4513s8-260l-refrigerator": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG/800px-Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Samsung_Galaxy_S24_Ultra_Titanium_Gray.png/800px-Samsung_Galaxy_S24_Ultra_Titanium_Gray.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG/800px-Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG"
+  ],
+  "eureka-forbes-aquaguard-aura-ro-uv-mtds": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Water_purifier_wall_mounted.jpg/800px-Water_purifier_wall_mounted.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Reverse_osmosis_water_purifier.jpg/800px-Reverse_osmosis_water_purifier.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Water_purifier_wall_mounted.jpg/800px-Water_purifier_wall_mounted.jpg"
+  ],
+  "crompton-ameo-1200mm-ceiling-fan": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Ceiling_fan_white.jpg/800px-Ceiling_fan_white.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Orient_ceiling_fan.jpg/800px-Orient_ceiling_fan.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Ceiling_fan_white.jpg/800px-Ceiling_fan_white.jpg"
+  ],
+  "eureka-forbes-robovac-n-max-robot-vacuum": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Water_purifier_wall_mounted.jpg/800px-Water_purifier_wall_mounted.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Reverse_osmosis_water_purifier.jpg/800px-Reverse_osmosis_water_purifier.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Water_purifier_wall_mounted.jpg/800px-Water_purifier_wall_mounted.jpg"
+  ],
+  "philips-essential-air-fryer-hd9200": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Philips_Airfryer.jpg/800px-Philips_Airfryer.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Air_fryer.jpg/800px-Air_fryer.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Philips_Airfryer.jpg/800px-Philips_Airfryer.jpg"
+  ],
+  "prestige-electric-kettle-pkoss-1-7l": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Electric_kettle_stainless.jpg/800px-Electric_kettle_stainless.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Electric_kettle.jpg/800px-Electric_kettle.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Electric_kettle_stainless.jpg/800px-Electric_kettle_stainless.jpg"
+  ],
+  "butterfly-matchless-pro-mixer-grinder": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Mixer_grinder_india.jpg/800px-Mixer_grinder_india.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Handheld_Electric_Beater.jpg/800px-Handheld_Electric_Beater.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Mixer_grinder_india.jpg/800px-Mixer_grinder_india.jpg"
+  ],
+  "morphy-richards-at400-toastess-toaster": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Pop-up_toaster.jpg/800px-Pop-up_toaster.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Toaster_appliance.jpg/800px-Toaster_appliance.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Pop-up_toaster.jpg/800px-Pop-up_toaster.jpg"
+  ],
+  "hawkins-contura-hard-anodised-3l": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Hawkins_pressure_cooker.jpg/800px-Hawkins_pressure_cooker.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Stainless_steel_pressure_cooker.jpg/800px-Stainless_steel_pressure_cooker.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Hawkins_pressure_cooker.jpg/800px-Hawkins_pressure_cooker.jpg"
+  ],
+  "philips-daily-collection-blender-hr2041": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Blender_appliance.jpg/800px-Blender_appliance.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Handheld_Electric_Beater.jpg/800px-Handheld_Electric_Beater.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Blender_appliance.jpg/800px-Blender_appliance.jpg"
+  ],
+  "borosil-microwave-safe-glass-bowl-set": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Borosilicate_glass_bowl.jpg/800px-Borosilicate_glass_bowl.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Pyrex_1-quart_liquid_measuring_cup_-_DPLA_-_b07e5efc0a37cf693d74b366a3065c72.jpg/800px-Pyrex_1-quart_liquid_measuring_cup_-_DPLA_-_b07e5efc0a37cf693d74b366a3065c72.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Borosilicate_glass_bowl.jpg/800px-Borosilicate_glass_bowl.jpg"
+  ],
+  "logitech-mx-keys-s": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Logitech_MX_Master_3S.png/800px-Logitech_MX_Master_3S.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Logitech_MX_Master_3S_side.jpg/800px-Logitech_MX_Master_3S_side.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Logitech_MX_Master_3S.png/800px-Logitech_MX_Master_3S.png"
+  ],
+  "keychron-k8-pro": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/AirPods_Pro_2nd_generation.png/800px-AirPods_Pro_2nd_generation.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/AirPods_Pro_3_with_case.jpg/800px-AirPods_Pro_3_with_case.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/AirPods_Pro_2nd_generation.png/800px-AirPods_Pro_2nd_generation.png"
+  ],
+  "razer-blackwidow-v4": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Razer_BlackWidow_V3_Keyboard.jpg/800px-Razer_BlackWidow_V3_Keyboard.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Razer_BlackWidow_Keyboard.jpg/800px-Razer_BlackWidow_Keyboard.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Razer_BlackWidow_V3_Keyboard.jpg/800px-Razer_BlackWidow_V3_Keyboard.jpg"
+  ],
+  "apple-magic-keyboard-with-touch-id": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Apple_Watch_Series_9_45mm_%28Starlight%29.png/800px-Apple_Watch_Series_9_45mm_%28Starlight%29.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Apple_Watch_Series_9_%28GPS%29.jpg/800px-Apple_Watch_Series_9_%28GPS%29.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Apple_Watch_Series_9_45mm_%28Starlight%29.png/800px-Apple_Watch_Series_9_45mm_%28Starlight%29.png"
+  ],
+  "corsair-k70-rgb-pro": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/AirPods_Pro_2nd_generation.png/800px-AirPods_Pro_2nd_generation.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/AirPods_Pro_3_with_case.jpg/800px-AirPods_Pro_3_with_case.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/AirPods_Pro_2nd_generation.png/800px-AirPods_Pro_2nd_generation.png"
+  ],
+  "logitech-mx-master-3s": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Logitech_MX_Master_3S.png/800px-Logitech_MX_Master_3S.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Logitech_MX_Master_3S_side.jpg/800px-Logitech_MX_Master_3S_side.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Logitech_MX_Master_3S.png/800px-Logitech_MX_Master_3S.png"
+  ],
+  "razer-deathadder-v3-pro": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/AirPods_Pro_2nd_generation.png/800px-AirPods_Pro_2nd_generation.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/AirPods_Pro_3_with_case.jpg/800px-AirPods_Pro_3_with_case.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/AirPods_Pro_2nd_generation.png/800px-AirPods_Pro_2nd_generation.png"
+  ],
+  "apple-magic-mouse": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Magic_Mouse_2.jpg/960px-Magic_Mouse_2.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Apple_Magic_Mouse_white.jpg/960px-Apple_Magic_Mouse_white.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Magic_Mouse_bottom.jpg/960px-Magic_Mouse_bottom.jpg"
+  ],
+  "logitech-g502-x-lightspeed": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Logitech_MX_Master_3S.png/800px-Logitech_MX_Master_3S.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Logitech_MX_Master_3S_side.jpg/800px-Logitech_MX_Master_3S_side.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Logitech_MX_Master_3S.png/800px-Logitech_MX_Master_3S.png"
+  ],
+  "asus-rog-swift-pg27aqdm-oled": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Computer_monitor.jpg/960px-Computer_monitor.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Gaming_monitor.jpg/960px-Gaming_monitor.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ASUS_ROG_monitor.jpg/960px-ASUS_ROG_monitor.jpg"
+  ]
+}

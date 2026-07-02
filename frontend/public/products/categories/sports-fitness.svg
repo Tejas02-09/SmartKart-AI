@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="200" viewBox="0 0 400 200">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#6d28d9"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="200" fill="url(#bg)"/>
+  <text x="200" y="95" font-size="52" text-anchor="middle">🏋️</text>
+  <text x="200" y="155" fill="white" font-size="16" font-weight="600" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">Sports & Fitness</text>
+</svg>

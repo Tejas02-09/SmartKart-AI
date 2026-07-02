@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)" rx="8"/>
+  <rect x="250" y="120" width="100" height="80" rx="10" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 4"/>
+  <circle cx="275" cy="145" r="8" fill="none" stroke="#94a3b8" stroke-width="2"/>
+  <path d="M260 185l20-18 15 12 25-28 20 34H260z" fill="#cbd5e1"/>
+  <text x="300" y="250" fill="#334155" font-size="22" font-weight="600" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">Image Coming Soon</text>
+  <text x="300" y="280" fill="#64748b" font-size="14" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">Verified product photo pending</text>
+</svg>

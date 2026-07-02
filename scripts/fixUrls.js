@@ -1,0 +1,12 @@
+﻿const fs = require("fs");
+const path = require("path");
+const root = path.join(__dirname);
+const broken = fs.readFileSync(path.join(root, "catalogImageUrls.js"), "utf8");
+const lines = broken.split(/\r?\n/);
+const start = lines.findIndex((l) => l.includes("apple-iphone-15-128gb"));
+const body = lines.slice(start).join("\n");
+const primary = "const U = (id) => `https://images.unsplash.com/photo-${id}?w=800&h=800&fit=crop&q=85`;\nconst W = (p) => `https://upload.wikimedia.org/wikipedia/commons/${p}`;\nmodule.exports = {\n" + body;
+fs.writeFileSync(path.join(root, "catalogImageUrlsPrimary.js"), primary, "utf8");
+const wrapper = `const PRIMARY = require("./catalogImageUrlsPrimary");\nconst SECONDARY = require("./catalogImageUrlsSecondary");\nfunction getImageUrls(slug){const a=PRIMARY[slug];if(!a)return null;const b=SECONDARY[slug];const urls=[a];if(b&&b!==a)urls.push(b);return urls;}\nmodule.exports={PRIMARY,SECONDARY,getImageUrls};\n`;
+fs.writeFileSync(path.join(root, "catalogImageUrls.js"), wrapper, "utf8");
+console.log("fixed");

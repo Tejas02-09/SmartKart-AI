@@ -1,0 +1,10 @@
+{
+  "summary": {
+    "total": 800,
+    "passed": 800,
+    "failed": 0,
+    "passRate": 100,
+    "duplicateHashes": 0
+  },
+  "failed": []
+}

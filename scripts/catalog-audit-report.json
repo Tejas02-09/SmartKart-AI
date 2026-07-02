@@ -1,0 +1,764 @@
+{
+  "passed": [
+    {
+      "slug": "apple-iphone-15-128gb",
+      "brand": "Apple",
+      "name": "iPhone 15 (128GB)",
+      "category": "Electronics",
+      "wikiTitle": "IPhone_15",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/IPhone_15_Vector.svg/330px-IPhone_15_Vector.svg.png"
+    },
+    {
+      "slug": "apple-airpods-pro-2nd-gen",
+      "brand": "Apple",
+      "name": "AirPods Pro (2nd Gen)",
+      "category": "Electronics",
+      "wikiTitle": "AirPods_Pro",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/AirPods_Pro_3_with_case.jpg/330px-AirPods_Pro_3_with_case.jpg"
+    },
+    {
+      "slug": "apple-ipad-10th-generation",
+      "brand": "Apple",
+      "name": "iPad 10th Generation",
+      "category": "Electronics",
+      "wikiTitle": "IPad_(10th_generation)",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/IPad_10.png/330px-IPad_10.png"
+    },
+    {
+      "slug": "samsung-galaxy-s24-256gb",
+      "brand": "Samsung",
+      "name": "Galaxy S24 (256GB)",
+      "category": "Electronics",
+      "wikiTitle": "Samsung_Galaxy_S24",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG/330px-Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG"
+    },
+    {
+      "slug": "sony-alpha-ilce-6400-camera",
+      "brand": "Sony",
+      "name": "Alpha ILCE-6400 Camera",
+      "category": "Electronics",
+      "wikiTitle": "Sony_α6400",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/2022-02-17_Sony_alpha_6400_IMG20220217210008.jpg/330px-2022-02-17_Sony_alpha_6400_IMG20220217210008.jpg"
+    },
+    {
+      "slug": "dell-inspiron-15-laptop",
+      "brand": "Dell",
+      "name": "Inspiron 15 Laptop",
+      "category": "Electronics",
+      "wikiTitle": "Dell_Inspiron",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Dell_inspiron.jpg/330px-Dell_inspiron.jpg"
+    },
+    {
+      "slug": "canon-eos-1500d-dslr-camera",
+      "brand": "Canon",
+      "name": "EOS 1500D DSLR Camera",
+      "category": "Electronics",
+      "wikiTitle": "Canon_EOS_1500D",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/The_Canon_EOS_Rebel_T7_%282000D%29_Sitting_on_a_Park_Bench_3_%28cropped%29.jpg/330px-The_Canon_EOS_Rebel_T7_%282000D%29_Sitting_on_a_Park_Bench_3_%28cropped%29.jpg"
+    },
+    {
+      "slug": "google-pixel-buds-pro",
+      "brand": "Google",
+      "name": "Pixel Buds Pro",
+      "category": "Electronics",
+      "wikiTitle": "Pixel_Buds_Pro",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Pixel_Buds_in_charging_case_with_product_box.jpg/330px-Pixel_Buds_in_charging_case_with_product_box.jpg"
+    },
+    {
+      "slug": "anker-powercore-20000mah-power-bank",
+      "brand": "Anker",
+      "name": "PowerCore 20000mAh Power Bank",
+      "category": "Electronics",
+      "wikiTitle": "Power_bank",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Acp_tzero_dsc00309.jpg/330px-Acp_tzero_dsc00309.jpg"
+    },
+    {
+      "slug": "nike-air-max-270-sneakers",
+      "brand": "Nike",
+      "name": "Air Max 270 Sneakers",
+      "category": "Fashion",
+      "wikiTitle": "Nike_Air_Max_270",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Nike_Air_Max_1.png/330px-Nike_Air_Max_1.png"
+    },
+    {
+      "slug": "nike-heritage-backpack",
+      "brand": "Nike",
+      "name": "Heritage Backpack",
+      "category": "Fashion",
+      "wikiTitle": "Backpack",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Rucksack1.jpg/330px-Rucksack1.jpg"
+    },
+    {
+      "slug": "adidas-essentials-3-stripes-hoodie",
+      "brand": "Adidas",
+      "name": "Essentials 3-Stripes Hoodie",
+      "category": "Fashion",
+      "wikiTitle": "Hoodie",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Marvin_Jones_2019_%28cropped%29.jpg/330px-Marvin_Jones_2019_%28cropped%29.jpg"
+    },
+    {
+      "slug": "zara-straight-fit-jeans",
+      "brand": "Zara",
+      "name": "Straight Fit Jeans",
+      "category": "Fashion",
+      "wikiTitle": "Jeans",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Jeans.jpg/330px-Jeans.jpg"
+    },
+    {
+      "slug": "ray-ban-aviator-classic-sunglasses",
+      "brand": "Ray-Ban",
+      "name": "Aviator Classic Sunglasses",
+      "category": "Fashion",
+      "wikiTitle": "Ray-Ban_Aviator",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Face_detail%2C_Lt_Mike_Hunter_2_%28cropped%29.jpg/330px-Face_detail%2C_Lt_Mike_Hunter_2_%28cropped%29.jpg"
+    },
+    {
+      "slug": "fossil-grant-chronograph-watch",
+      "brand": "Fossil",
+      "name": "Grant Chronograph Watch",
+      "category": "Fashion",
+      "wikiTitle": "Fossil_Group",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Fossil_Group.png/330px-Fossil_Group.png"
+    },
+    {
+      "slug": "ralph-lauren-classic-polo-t-shirt",
+      "brand": "Ralph Lauren",
+      "name": "Classic Polo T-Shirt",
+      "category": "Fashion",
+      "wikiTitle": "Polo_shirt",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Polo_Shirt_Basic_Pattern.png/330px-Polo_Shirt_Basic_Pattern.png"
+    },
+    {
+      "slug": "lacoste-classic-polo-shirt",
+      "brand": "Lacoste",
+      "name": "Classic Polo Shirt",
+      "category": "Fashion",
+      "wikiTitle": "Lacoste",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Bilbao_-_Tienda_de_Lacoste_en_Gran_V%C3%ADa.jpg/330px-Bilbao_-_Tienda_de_Lacoste_en_Gran_V%C3%ADa.jpg"
+    },
+    {
+      "slug": "michael-kors-floral-print-dress",
+      "brand": "Michael Kors",
+      "name": "Floral Print Dress",
+      "category": "Fashion",
+      "wikiTitle": "Dress",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Afternoon_ensemble_MET_63.212a-b_CP4.jpg/330px-Afternoon_ensemble_MET_63.212a-b_CP4.jpg"
+    },
+    {
+      "slug": "havells-aqua-plus-water-purifier",
+      "brand": "Havells",
+      "name": "Aqua Plus Water Purifier",
+      "category": "Home & Kitchen",
+      "wikiTitle": "Havells",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Havells_Logo.svg/330px-Havells_Logo.svg.png"
+    },
+    {
+      "slug": "borosil-microwave-safe-glass-bowl-set",
+      "brand": "Borosil",
+      "name": "Microwave Safe Glass Bowl Set",
+      "category": "Home & Kitchen",
+      "wikiTitle": "Borosilicate_glass",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Pyrex_1-quart_liquid_measuring_cup_-_DPLA_-_b07e5efc0a37cf693d74b366a3065c72.jpg/330px-Pyrex_1-quart_liquid_measuring_cup_-_DPLA_-_b07e5efc0a37cf693d74b366a3065c72.jpg"
+    },
+    {
+      "slug": "hawkins-contura-pressure-cooker-3l",
+      "brand": "Hawkins",
+      "name": "Contura Pressure Cooker 3L",
+      "category": "Home & Kitchen",
+      "wikiTitle": "Hawkins_Cookers",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/f/ff/Hawkins_Cookers.svg/330px-Hawkins_Cookers.svg.png"
+    },
+    {
+      "slug": "butterfly-matchless-pro-mixer-grinder",
+      "brand": "Butterfly",
+      "name": "Matchless Pro Mixer Grinder",
+      "category": "Home & Kitchen",
+      "wikiTitle": "Mixer_(appliance)",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Handheld_Electric_Beater.jpg/330px-Handheld_Electric_Beater.jpg"
+    },
+    {
+      "slug": "amazon-basics-non-stick-frying-pan-28cm",
+      "brand": "Amazon Basics",
+      "name": "Non-Stick Frying Pan 28cm",
+      "category": "Home & Kitchen",
+      "wikiTitle": "Frying_pan",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Pfanne_%28Edelstahl%29.jpg/330px-Pfanne_%28Edelstahl%29.jpg"
+    },
+    {
+      "slug": "adidas-tango-rosario-football",
+      "brand": "Adidas",
+      "name": "Tango Rosario Football",
+      "category": "Sports & Fitness",
+      "wikiTitle": "Adidas_Tango",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adidas_Tango.jpg/330px-Adidas_Tango.jpg"
+    },
+    {
+      "slug": "adidas-yoga-mat-5mm",
+      "brand": "Adidas",
+      "name": "Yoga Mat 5mm",
+      "category": "Sports & Fitness",
+      "wikiTitle": "Yoga_mat",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Ardha-Nav%C4%81sana.JPG/330px-Ardha-Nav%C4%81sana.JPG"
+    },
+    {
+      "slug": "yonex-muscle-power-29-badminton-racket",
+      "brand": "Yonex",
+      "name": "Muscle Power 29 Badminton Racket",
+      "category": "Sports & Fitness",
+      "wikiTitle": "Badminton_racket",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Squash-racquet-and-ball.jpg"
+    },
+    {
+      "slug": "wilson-ncaa-official-football-size-5",
+      "brand": "Wilson",
+      "name": "NCAA Official Football Size 5",
+      "category": "Sports & Fitness",
+      "wikiTitle": "American_football",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Larry_Fitzgerald_catches_TD_at_2009_Pro_Bowl.jpg/330px-Larry_Fitzgerald_catches_TD_at_2009_Pro_Bowl.jpg"
+    },
+    {
+      "slug": "spalding-nba-official-basketball",
+      "brand": "Spalding",
+      "name": "NBA Official Basketball",
+      "category": "Sports & Fitness",
+      "wikiTitle": "Basketball",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Steph_Curry_%2851915116957%29.jpg/330px-Steph_Curry_%2851915116957%29.jpg"
+    },
+    {
+      "slug": "new-balance-442-team-football",
+      "brand": "New Balance",
+      "name": "442 Team Football",
+      "category": "Sports & Fitness",
+      "wikiTitle": "Association_football",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Football_in_Bloomington%2C_Indiana%2C_1995.jpg/330px-Football_in_Bloomington%2C_Indiana%2C_1995.jpg"
+    },
+    {
+      "slug": "wilson-rush-pro-ace-tennis-shoes",
+      "brand": "Wilson",
+      "name": "Rush Pro Ace Tennis Shoes",
+      "category": "Sports & Fitness",
+      "wikiTitle": "Tennis_shoe",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Air_Jordan_1_Banned.jpg/330px-Air_Jordan_1_Banned.jpg"
+    },
+    {
+      "slug": "penguin-atomic-habits-james-clear",
+      "brand": "Penguin",
+      "name": "Atomic Habits — James Clear",
+      "category": "Books & Stationery",
+      "wikiTitle": "Atomic_Habits",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/2/28/Atomic_Habits_book_cover.jpg"
+    },
+    {
+      "slug": "penguin-the-psychology-of-money",
+      "brand": "Penguin",
+      "name": "The Psychology of Money",
+      "category": "Books & Stationery",
+      "wikiTitle": "The_Psychology_of_Money",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/2/20/The_Psychology_of_Money_cover.jpg"
+    },
+    {
+      "slug": "oxford-advanced-learner-dictionary",
+      "brand": "Oxford",
+      "name": "Advanced Learner Dictionary",
+      "category": "Books & Stationery",
+      "wikiTitle": "Oxford_Advanced_Learner's_Dictionary",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Oxford_Advanced_Learner%27s_Dictionary_of_Current_English.jpg/330px-Oxford_Advanced_Learner%27s_Dictionary_of_Current_English.jpg"
+    },
+    {
+      "slug": "mcgraw-hill-data-structures-in-c",
+      "brand": "McGraw Hill",
+      "name": "Data Structures in C",
+      "category": "Books & Stationery",
+      "wikiTitle": "Data_structure",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Hash_table_3_1_1_0_1_0_0_SP.svg/330px-Hash_table_3_1_1_0_1_0_0_SP.svg.png"
+    },
+    {
+      "slug": "pilot-v7-liquid-ink-roller-pen-pack-of-5",
+      "brand": "Pilot",
+      "name": "V7 Liquid Ink Roller Pen Pack of 5",
+      "category": "Books & Stationery",
+      "wikiTitle": "Rollerball_pen",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/GelPen.jpg/330px-GelPen.jpg"
+    },
+    {
+      "slug": "pearson-indian-economy-ramesh-singh",
+      "brand": "Pearson",
+      "name": "Indian Economy — Ramesh Singh",
+      "category": "Books & Stationery",
+      "wikiTitle": "Economy_of_India",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/R16f3ncq53gc1.jpg/330px-R16f3ncq53gc1.jpg"
+    },
+    {
+      "slug": "barrons-sat-math-workbook",
+      "brand": "Barron's",
+      "name": "SAT Math Workbook",
+      "category": "Books & Stationery",
+      "wikiTitle": "SAT",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/SAT_logo_%282017%29.svg/330px-SAT_logo_%282017%29.svg.png"
+    },
+    {
+      "slug": "crayola-colored-pencils-24-pack",
+      "brand": "Crayola",
+      "name": "Colored Pencils 24 Pack",
+      "category": "Books & Stationery",
+      "wikiTitle": "Crayola",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/d/db/Crayola_current_logo.svg/330px-Crayola_current_logo.svg.png"
+    },
+    {
+      "slug": "bic-cristal-ball-pen-pack-of-10",
+      "brand": "Bic",
+      "name": "Cristal Ball Pen Pack of 10",
+      "category": "Books & Stationery",
+      "wikiTitle": "Ballpoint_pen",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/03-BICcristal2008-03-26.jpg/330px-03-BICcristal2008-03-26.jpg"
+    },
+    {
+      "slug": "oxford-a4-spiral-notebook-pack-of-5",
+      "brand": "Oxford",
+      "name": "A4 Spiral Notebook Pack of 5",
+      "category": "Books & Stationery",
+      "wikiTitle": "Notebook",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Notebooks.jpg/330px-Notebooks.jpg"
+    },
+    {
+      "slug": "post-it-page-markers-pack-of-5",
+      "brand": "Post-It",
+      "name": "Page Markers Pack of 5",
+      "category": "Books & Stationery",
+      "wikiTitle": "Bookmark",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Bookmark.jpg/330px-Bookmark.jpg"
+    },
+    {
+      "slug": "casio-mj-120d-desktop-calculator",
+      "brand": "Casio",
+      "name": "MJ-120D Desktop Calculator",
+      "category": "Books & Stationery",
+      "wikiTitle": "Calculator",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Casio_calculator_JS-20WK_in_201901_002.jpg/330px-Casio_calculator_JS-20WK_in_201901_002.jpg"
+    }
+  ],
+  "failed": [
+    {
+      "slug": "apple-macbook-air-m2-256gb",
+      "brand": "Apple",
+      "name": "MacBook Air M2 (256GB)",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "apple-apple-watch-series-9",
+      "brand": "Apple",
+      "name": "Apple Watch Series 9",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "samsung-galaxy-buds2-pro",
+      "brand": "Samsung",
+      "name": "Galaxy Buds2 Pro",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "samsung-55-crystal-4k-tv",
+      "brand": "Samsung",
+      "name": "55\" Crystal 4K TV",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "sony-wh-1000xm5-headphones",
+      "brand": "Sony",
+      "name": "WH-1000XM5 Headphones",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "bose-quietcomfort-earbuds-ii",
+      "brand": "Bose",
+      "name": "QuietComfort Earbuds II",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "jbl-flip-6-bluetooth-speaker",
+      "brand": "JBL",
+      "name": "Flip 6 Bluetooth Speaker",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "logitech-mx-master-3s-mouse",
+      "brand": "Logitech",
+      "name": "MX Master 3S Mouse",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "garmin-forerunner-55-gps-watch",
+      "brand": "Garmin",
+      "name": "Forerunner 55 GPS Watch",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "lg-27-ultrafine-monitor",
+      "brand": "LG",
+      "name": "27\" UltraFine Monitor",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "razer-blackwidow-v4-keyboard",
+      "brand": "Razer",
+      "name": "BlackWidow V4 Keyboard",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "adidas-ultraboost-22-running-shoes",
+      "brand": "Adidas",
+      "name": "Ultraboost 22 Running Shoes",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "puma-softride-enzo-5-sneakers",
+      "brand": "Puma",
+      "name": "Softride Enzo 5 Sneakers",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "levis-501-original-fit-jeans",
+      "brand": "Levi's",
+      "name": "501 Original Fit Jeans",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "h-m-regular-fit-cotton-t-shirt",
+      "brand": "H&M",
+      "name": "Regular Fit Cotton T-Shirt",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "the-north-face-borealis-backpack-28l",
+      "brand": "The North Face",
+      "name": "Borealis Backpack 28L",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "timberland-premium-6-inch-boots",
+      "brand": "Timberland",
+      "name": "Premium 6-Inch Boots",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "tommy-hilfiger-slim-fit-formal-shirt",
+      "brand": "Tommy Hilfiger",
+      "name": "Slim Fit Formal Shirt",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "calvin-klein-slim-fit-blazer",
+      "brand": "Calvin Klein",
+      "name": "Slim Fit Blazer",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "crocs-classic-clog-sandals",
+      "brand": "Crocs",
+      "name": "Classic Clog Sandals",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "brooks-brothers-silk-tie",
+      "brand": "Brooks Brothers",
+      "name": "Silk Tie",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "clarks-formal-leather-oxford-shoes",
+      "brand": "Clarks",
+      "name": "Formal Leather Oxford Shoes",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "prestige-electric-kettle-1-7l",
+      "brand": "Prestige",
+      "name": "Electric Kettle 1.7L",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "prestige-deluxe-alpha-pressure-cooker",
+      "brand": "Prestige",
+      "name": "Deluxe Alpha Pressure Cooker",
+      "reason": "image not found on Wikipedia"
+    },
+    {
+      "slug": "philips-essential-air-fryer-hd9200",
+      "brand": "Philips",
+      "name": "Essential Air Fryer HD9200",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "philips-daily-collection-blender",
+      "brand": "Philips",
+      "name": "Daily Collection Blender",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "milton-thermosteel-duo-bottle",
+      "brand": "Milton",
+      "name": "Thermosteel Duo Bottle",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "wakefit-dual-comfort-mattress-6",
+      "brand": "Wakefit",
+      "name": "Dual Comfort Mattress 6\"",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "ikea-lack-side-table",
+      "brand": "IKEA",
+      "name": "LACK Side Table",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "ikea-frakta-shopping-bag",
+      "brand": "IKEA",
+      "name": "FRAKTA Shopping Bag",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "tupperware-modular-mate-container-set",
+      "brand": "Tupperware",
+      "name": "Modular Mate Container Set",
+      "reason": "image not found on Wikipedia"
+    },
+    {
+      "slug": "amazon-basics-microfiber-bedsheet-king",
+      "brand": "Amazon Basics",
+      "name": "Microfiber Bedsheet King",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "eureka-forbes-aquaguard-water-purifier",
+      "brand": "Eureka Forbes",
+      "name": "Aquaguard Water Purifier",
+      "reason": "image not found on Wikipedia"
+    },
+    {
+      "slug": "crompton-ameo-ceiling-fan-1200mm",
+      "brand": "Crompton",
+      "name": "Ameo Ceiling Fan 1200mm",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "corelle-livingware-coffee-mug-set",
+      "brand": "Corelle",
+      "name": "Livingware Coffee Mug Set",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "orient-electric-apex-fan-1200mm",
+      "brand": "Orient Electric",
+      "name": "Apex Fan 1200mm",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "philips-viva-collection-toaster",
+      "brand": "Philips",
+      "name": "Viva Collection Toaster",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "nike-revolution-6-running-shoes",
+      "brand": "Nike",
+      "name": "Revolution 6 Running Shoes",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "nike-dri-fit-running-t-shirt",
+      "brand": "Nike",
+      "name": "Dri-FIT Running T-Shirt",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "decathlon-rockrider-st100-mountain-bike",
+      "brand": "Decathlon",
+      "name": "Rockrider ST100 Mountain Bike",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "reebok-crossfit-nano-training-shoes",
+      "brand": "Reebok",
+      "name": "CrossFit Nano Training Shoes",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "under-armour-tech-2-0-t-shirt",
+      "brand": "Under Armour",
+      "name": "Tech 2.0 T-Shirt",
+      "reason": "image page \"Under_Armour\" does not match product/category"
+    },
+    {
+      "slug": "bowflex-selecttech-dumbbells-10kg",
+      "brand": "Bowflex",
+      "name": "SelectTech Dumbbells 10kg",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "nordictrack-commercial-exercise-bike",
+      "brand": "NordicTrack",
+      "name": "Commercial Exercise Bike",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "trx-home2-suspension-trainer",
+      "brand": "TRX",
+      "name": "Home2 Suspension Trainer",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "nike-pro-training-gloves",
+      "brand": "Nike",
+      "name": "Pro Training Gloves",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "decathlon-domyos-yoga-mat-8mm",
+      "brand": "Decathlon",
+      "name": "Domyos Yoga Mat 8mm",
+      "reason": "image not found on Wikipedia"
+    },
+    {
+      "slug": "yonex-mavis-350-shuttlecock-pack",
+      "brand": "Yonex",
+      "name": "Mavis 350 Shuttlecock Pack",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "under-armour-hustle-5-0-backpack",
+      "brand": "Under Armour",
+      "name": "Hustle 5.0 Backpack",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "adidas-tiro-23-training-pants",
+      "brand": "Adidas",
+      "name": "Tiro 23 Training Pants",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "wiley-clean-code-robert-martin",
+      "brand": "Wiley",
+      "name": "Clean Code — Robert Martin",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "faber-castell-goldfaber-color-pencil-36",
+      "brand": "Faber-Castell",
+      "name": "Goldfaber Color Pencil 36",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "post-it-sticky-notes-3x3-pack-of-12",
+      "brand": "Post-It",
+      "name": "Sticky Notes 3x3 Pack of 12",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "casio-fx-991ex-scientific-calculator",
+      "brand": "Casio",
+      "name": "FX-991EX Scientific Calculator",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "moleskine-classic-notebook-a5",
+      "brand": "Moleskine",
+      "name": "Classic Notebook A5",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "staedtler-mars-micro-mechanical-pencil",
+      "brand": "Staedtler",
+      "name": "Mars Micro Mechanical Pencil",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "faber-castell-pitt-artist-brush-pen-set",
+      "brand": "Faber-Castell",
+      "name": "Pitt Artist Brush Pen Set",
+      "reason": "image download failed or file too small"
+    },
+    {
+      "slug": "pilot-frixion-erasable-pen-3-pack",
+      "brand": "Pilot",
+      "name": "Frixion Erasable Pen 3 Pack",
+      "reason": "image download failed or file too small"
+    }
+  ],
+  "excluded": [
+    "apple-macbook-air-m2-256gb",
+    "apple-apple-watch-series-9",
+    "samsung-galaxy-buds2-pro",
+    "samsung-55-crystal-4k-tv",
+    "sony-wh-1000xm5-headphones",
+    "bose-quietcomfort-earbuds-ii",
+    "jbl-flip-6-bluetooth-speaker",
+    "logitech-mx-master-3s-mouse",
+    "garmin-forerunner-55-gps-watch",
+    "lg-27-ultrafine-monitor",
+    "razer-blackwidow-v4-keyboard",
+    "adidas-ultraboost-22-running-shoes",
+    "puma-softride-enzo-5-sneakers",
+    "levis-501-original-fit-jeans",
+    "h-m-regular-fit-cotton-t-shirt",
+    "the-north-face-borealis-backpack-28l",
+    "timberland-premium-6-inch-boots",
+    "tommy-hilfiger-slim-fit-formal-shirt",
+    "calvin-klein-slim-fit-blazer",
+    "crocs-classic-clog-sandals",
+    "brooks-brothers-silk-tie",
+    "clarks-formal-leather-oxford-shoes",
+    "prestige-electric-kettle-1-7l",
+    "prestige-deluxe-alpha-pressure-cooker",
+    "philips-essential-air-fryer-hd9200",
+    "philips-daily-collection-blender",
+    "milton-thermosteel-duo-bottle",
+    "wakefit-dual-comfort-mattress-6",
+    "ikea-lack-side-table",
+    "ikea-frakta-shopping-bag",
+    "tupperware-modular-mate-container-set",
+    "amazon-basics-microfiber-bedsheet-king",
+    "eureka-forbes-aquaguard-water-purifier",
+    "crompton-ameo-ceiling-fan-1200mm",
+    "corelle-livingware-coffee-mug-set",
+    "orient-electric-apex-fan-1200mm",
+    "philips-viva-collection-toaster",
+    "nike-revolution-6-running-shoes",
+    "nike-dri-fit-running-t-shirt",
+    "decathlon-rockrider-st100-mountain-bike",
+    "reebok-crossfit-nano-training-shoes",
+    "under-armour-tech-2-0-t-shirt",
+    "bowflex-selecttech-dumbbells-10kg",
+    "nordictrack-commercial-exercise-bike",
+    "trx-home2-suspension-trainer",
+    "nike-pro-training-gloves",
+    "decathlon-domyos-yoga-mat-8mm",
+    "yonex-mavis-350-shuttlecock-pack",
+    "under-armour-hustle-5-0-backpack",
+    "adidas-tiro-23-training-pants",
+    "wiley-clean-code-robert-martin",
+    "faber-castell-goldfaber-color-pencil-36",
+    "post-it-sticky-notes-3x3-pack-of-12",
+    "casio-fx-991ex-scientific-calculator",
+    "moleskine-classic-notebook-a5",
+    "staedtler-mars-micro-mechanical-pencil",
+    "faber-castell-pitt-artist-brush-pen-set",
+    "pilot-frixion-erasable-pen-3-pack"
+  ],
+  "startedAt": "2026-06-17T21:35:40.303Z",
+  "summary": {
+    "candidates": 100,
+    "approved": 42,
+    "excluded": 58,
+    "byCategory": {
+      "Electronics": 9,
+      "Fashion": 9,
+      "Home & Kitchen": 5,
+      "Sports & Fitness": 7,
+      "Books & Stationery": 12
+    }
+  },
+  "finishedAt": "2026-06-17T21:39:13.609Z"
+}

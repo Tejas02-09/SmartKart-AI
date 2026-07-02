@@ -1,0 +1,341 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+body {
+  @apply bg-surface-light text-gray-900 bg-mesh-light transition-colors duration-300;
+}
+.dark body {
+  @apply bg-surface-dark text-slate-100 bg-mesh-dark;
+}
+
+.container {
+  @apply max-w-7xl mx-auto px-4 sm:px-6;
+}
+
+.nav-link {
+  @apply text-sm font-medium text-gray-600 dark:text-slate-300 hover:text-primary-600 dark:hover:text-primary-400 transition-colors px-2 py-1 rounded-md hover:bg-primary-50 dark:hover:bg-slate-800;
+}
+.nav-link-active {
+  @apply text-primary-600 dark:text-primary-400 bg-primary-50 dark:bg-slate-800;
+}
+.nav-icon-btn {
+  @apply relative flex items-center gap-1.5 text-sm font-medium text-gray-700 dark:text-slate-200 hover:text-primary-600 dark:hover:text-primary-400 px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-slate-800 transition;
+}
+.badge {
+  @apply inline-flex items-center justify-center bg-primary-600 text-white text-[10px] font-bold rounded-full min-w-[18px] h-[18px] px-1;
+}
+
+.card {
+  @apply bg-white dark:bg-slate-800/90 dark:backdrop-blur rounded-xl border border-gray-100 dark:border-slate-700/80 shadow-card dark:shadow-card-dark text-gray-900 dark:text-slate-100;
+}
+.search-input {
+  @apply w-full border border-gray-200 dark:border-slate-600 rounded-xl px-4 py-2.5 text-sm bg-gray-50 dark:bg-slate-800 text-gray-900 dark:text-slate-100 placeholder:text-gray-400 dark:placeholder:text-slate-500 focus:bg-white dark:focus:bg-slate-900 focus:outline-none focus:ring-2 focus:ring-primary-300 dark:focus:ring-primary-600 focus:border-primary-300 transition;
+}
+.input-field {
+  @apply w-full border border-gray-200 dark:border-slate-600 rounded-lg px-3 py-2.5 text-sm bg-white dark:bg-slate-900 text-gray-900 dark:text-slate-100 placeholder:text-gray-400 dark:placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-primary-300 dark:focus:ring-primary-600 focus:border-primary-300;
+}
+.select-field {
+  @apply input-field cursor-pointer;
+}
+.label-field {
+  @apply text-xs font-medium text-gray-600 dark:text-slate-400 mb-1 block;
+}
+.text-muted {
+  @apply text-gray-500 dark:text-slate-400;
+}
+.text-heading {
+  @apply text-gray-900 dark:text-white;
+}
+.form-panel {
+  @apply card p-6 mb-6;
+}
+.table-panel {
+  @apply card overflow-x-auto;
+}
+.btn-primary {
+  @apply bg-gradient-to-r from-primary-600 to-primary-500 text-white font-medium px-5 py-2.5 rounded-lg hover:from-primary-700 hover:to-primary-600 shadow-sm hover:shadow-md transition disabled:opacity-50;
+}
+.btn-outline {
+  @apply border border-gray-200 dark:border-slate-600 text-gray-700 dark:text-slate-200 font-medium px-5 py-2.5 rounded-lg hover:bg-gray-50 dark:hover:bg-slate-800 transition;
+}
+
+.product-card {
+  @apply bg-white dark:bg-slate-800/90 rounded-xl overflow-hidden border border-gray-100 dark:border-slate-700 shadow-sm hover:shadow-card dark:hover:shadow-glow hover:border-primary-100 dark:hover:border-primary-700/50 transition-all duration-200 flex flex-col;
+}
+.product-image {
+  @apply w-full h-44 sm:h-48 flex items-center justify-center overflow-hidden;
+}
+.category-card {
+  @apply bg-white dark:bg-slate-800/90 rounded-xl p-5 border border-gray-100 dark:border-slate-700 shadow-sm hover:shadow-card dark:hover:shadow-glow hover:border-primary-200 dark:hover:border-primary-600/40 transition-all text-center;
+}
+
+.profile-tab {
+  @apply flex items-center gap-3 w-full text-left px-4 py-3 rounded-lg text-sm font-medium text-gray-600 dark:text-slate-300 hover:bg-gray-100 dark:hover:bg-slate-700/80 transition;
+}
+.profile-tab-active {
+  @apply bg-primary-50 dark:bg-primary-900/30 text-primary-700 dark:text-primary-300 hover:bg-primary-50 dark:hover:bg-primary-900/30;
+}
+
+.page-header {
+  @apply mb-8;
+}
+.page-title {
+  @apply text-2xl md:text-3xl font-bold text-gray-900 dark:text-white;
+}
+.page-subtitle {
+  @apply text-gray-500 dark:text-slate-400 mt-1 text-sm;
+}
+
+.theme-toggle-btn {
+  @apply p-2 rounded-lg text-gray-600 dark:text-slate-300 hover:bg-gray-100 dark:hover:bg-slate-800 transition;
+}
+
+/* Portal (Admin / Seller) */
+.portal-shell {
+  @apply min-h-screen flex bg-gray-50 dark:bg-slate-950 transition-colors;
+}
+.portal-sidebar {
+  @apply w-60 bg-white dark:bg-slate-900 border-r border-gray-200 dark:border-slate-800 shrink-0 hidden lg:flex flex-col;
+}
+.portal-sidebar-brand {
+  @apply p-5 border-b border-gray-200 dark:border-slate-800;
+}
+.portal-nav-link {
+  @apply flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-sm font-medium text-gray-600 dark:text-slate-400 hover:bg-gray-100 dark:hover:bg-slate-800 hover:text-gray-900 dark:hover:text-white transition;
+}
+.portal-nav-link-active {
+  @apply bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-300;
+}
+.portal-topbar {
+  @apply sticky top-0 z-20 bg-white/90 dark:bg-slate-900/90 backdrop-blur border-b border-gray-200 dark:border-slate-800 px-4 py-3 flex items-center justify-between gap-4;
+}
+.portal-stat-card {
+  @apply card p-5 hover:shadow-md transition-shadow;
+}
+.portal-table {
+  @apply w-full text-sm;
+}
+.portal-table thead {
+  @apply bg-gray-50 dark:bg-slate-800/80 border-b border-gray-200 dark:border-slate-700;
+}
+.portal-table th {
+  @apply text-left p-3 font-medium text-gray-500 dark:text-slate-400;
+}
+.portal-table td {
+  @apply p-3 border-b border-gray-100 dark:border-slate-700 text-gray-800 dark:text-slate-200;
+}
+.portal-table tbody tr {
+  @apply hover:bg-gray-50 dark:hover:bg-slate-800/50 transition;
+}
+.portal-badge-pending {
+  @apply inline-flex px-2 py-0.5 rounded-full text-xs font-medium bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300;
+}
+.portal-badge-approved {
+  @apply inline-flex px-2 py-0.5 rounded-full text-xs font-medium bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300;
+}
+.portal-badge-rejected {
+  @apply inline-flex px-2 py-0.5 rounded-full text-xs font-medium bg-red-100 text-red-800 dark:bg-red-900/40 dark:text-red-300;
+}
+
+/* Order status badges (admin/seller) */
+.status-pending { @apply bg-yellow-100 text-yellow-800 dark:bg-yellow-900/40 dark:text-yellow-300 px-2 py-0.5 rounded-full text-xs font-medium; }
+.status-confirmed { @apply bg-green-100 text-green-800 dark:bg-green-900/40 dark:text-green-300 px-2 py-0.5 rounded-full text-xs font-medium; }
+.status-shipped { @apply bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300 px-2 py-0.5 rounded-full text-xs font-medium; }
+.status-delivered { @apply bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300 px-2 py-0.5 rounded-full text-xs font-medium; }
+.status-cancelled { @apply bg-red-100 text-red-800 dark:bg-red-900/40 dark:text-red-300 px-2 py-0.5 rounded-full text-xs font-medium; }
+
+.dark select option {
+  @apply bg-slate-900 text-slate-100;
+}
+
+.deal-tile {
+  @apply rounded-xl border p-4 text-center hover:shadow-md hover:-translate-y-0.5 transition-all duration-200;
+}
+
+/* ── Product Detail Page (PDP) ── */
+.pdp-page { @apply max-w-6xl mx-auto; }
+
+.pdp-breadcrumb {
+  @apply flex flex-wrap items-center gap-2 text-sm text-gray-500 dark:text-slate-400 mb-6;
+}
+.pdp-breadcrumb a { @apply hover:text-primary-600 dark:hover:text-primary-400 transition; }
+.pdp-breadcrumb span { @apply text-gray-300 dark:text-slate-600; }
+
+.pdp-hero { @apply shadow-card dark:shadow-card-dark; }
+
+.pdp-gallery-main {
+  @apply aspect-square max-h-[480px] w-full rounded-2xl flex items-center justify-center overflow-hidden border border-gray-100 dark:border-slate-700 cursor-zoom-in;
+}
+.pdp-gallery-zoom .pdp-gallery-img {
+  transform: scale(1.6);
+}
+.pdp-gallery-img {
+  @apply w-full h-full object-contain p-6 sm:p-10 drop-shadow-xl transition-transform duration-300;
+}
+.pdp-thumb {
+  @apply w-16 h-16 shrink-0 rounded-xl border-2 border-gray-200 dark:border-slate-600 overflow-hidden bg-white dark:bg-slate-800 p-1 transition;
+}
+.pdp-thumb-active { @apply border-primary-500 ring-2 ring-primary-200 dark:ring-primary-800; }
+.pdp-thumb img { @apply w-full h-full object-contain; }
+.pdp-thumbs {
+  @apply flex gap-2 mt-3 overflow-x-auto pb-1;
+}
+
+.pdp-buybox { @apply flex flex-col; }
+.pdp-title {
+  @apply text-xl sm:text-2xl lg:text-[1.65rem] font-bold text-gray-900 dark:text-white leading-snug mt-2 mb-3;
+}
+.pdp-price-block { @apply py-4 border-y border-gray-100 dark:border-slate-700 my-4; }
+.pdp-price { @apply text-3xl sm:text-4xl font-bold text-gray-900 dark:text-white; }
+.pdp-mrp { @apply text-lg text-gray-400 line-through; }
+.pdp-discount { @apply text-sm font-bold text-green-700 dark:text-green-400 bg-green-50 dark:bg-green-900/30 px-2 py-0.5 rounded; }
+
+.pdp-highlights {
+  @apply space-y-2.5 mb-4;
+}
+.pdp-highlights li {
+  @apply flex gap-2.5 text-sm text-gray-700 dark:text-slate-300 leading-snug;
+}
+
+.pdp-stock { @apply text-sm py-2 px-3 rounded-lg; }
+.pdp-stock-in { @apply bg-green-50 dark:bg-green-900/20 text-green-800 dark:text-green-300; }
+.pdp-stock-out { @apply bg-red-50 dark:bg-red-900/20 text-red-700 dark:text-red-300 font-medium; }
+
+.pdp-qty {
+  @apply inline-flex items-center border border-gray-200 dark:border-slate-600 rounded-lg overflow-hidden bg-white dark:bg-slate-900;
+}
+.pdp-qty button {
+  @apply w-10 h-10 text-lg font-medium hover:bg-gray-100 dark:hover:bg-slate-800 transition text-gray-700 dark:text-slate-200;
+}
+.pdp-qty span { @apply w-10 text-center font-semibold text-gray-900 dark:text-white border-x border-gray-200 dark:border-slate-600; }
+
+.pdp-actions { @apply flex flex-wrap gap-3 mt-5; }
+.pdp-btn-cart {
+  @apply flex-1 min-w-[140px] bg-amber-400 hover:bg-amber-500 text-gray-900 font-bold py-3 px-6 rounded-xl shadow-sm hover:shadow transition disabled:opacity-50 disabled:cursor-not-allowed;
+}
+.pdp-btn-buy {
+  @apply flex-1 min-w-[140px] bg-orange-500 hover:bg-orange-600 text-white font-bold py-3 px-6 rounded-xl shadow-sm hover:shadow transition disabled:opacity-50 disabled:cursor-not-allowed;
+}
+.pdp-btn-wish {
+  @apply w-12 h-12 flex items-center justify-center text-xl border-2 border-gray-200 dark:border-slate-600 rounded-xl hover:bg-rose-50 dark:hover:bg-rose-900/20 hover:border-rose-300 transition;
+}
+
+.pdp-trust {
+  @apply grid grid-cols-1 sm:grid-cols-3 gap-3 mt-6 pt-5 border-t border-gray-100 dark:border-slate-700;
+}
+.pdp-trust-item {
+  @apply flex gap-3 text-sm;
+}
+.pdp-trust-item span:first-child { @apply text-xl; }
+.pdp-trust-item strong { @apply block text-gray-900 dark:text-white text-xs font-semibold; }
+.pdp-trust-item p { @apply text-gray-500 dark:text-slate-400 text-xs mt-0.5; }
+
+.pdp-tab-bar {
+  @apply flex overflow-x-auto border-b border-gray-100 dark:border-slate-700 bg-gray-50/80 dark:bg-slate-800/50;
+}
+.pdp-tab {
+  @apply px-5 py-4 text-sm font-medium text-gray-600 dark:text-slate-400 whitespace-nowrap border-b-2 border-transparent hover:text-primary-600 dark:hover:text-primary-400 transition;
+}
+.pdp-tab-active {
+  @apply text-primary-600 dark:text-primary-400 border-primary-600 dark:border-primary-400 bg-white dark:bg-slate-900 font-semibold;
+}
+.pdp-tab-panel { @apply p-6 sm:p-8; }
+
+.pdp-spec-table {
+  @apply w-full text-sm border border-gray-100 dark:border-slate-700 rounded-xl overflow-hidden;
+}
+.pdp-spec-table tr { @apply border-b border-gray-100 dark:border-slate-700 last:border-0; }
+.pdp-spec-table th {
+  @apply text-left py-3 px-4 bg-gray-50 dark:bg-slate-800/80 text-gray-600 dark:text-slate-400 font-medium w-2/5 align-top;
+}
+.pdp-spec-table td { @apply py-3 px-4 text-gray-800 dark:text-slate-200; }
+
+.pdp-review {
+  @apply p-4 rounded-xl border border-gray-100 dark:border-slate-700 bg-gray-50/50 dark:bg-slate-800/30;
+}
+
+/* SmartCart chat assistant */
+.ai-fab {
+  @apply fixed bottom-6 right-6 z-[60] flex items-center justify-center w-14 h-14 rounded-full bg-gradient-to-r from-primary-600 to-indigo-600 text-white shadow-lg hover:shadow-xl hover:scale-105 transition-all;
+}
+.ai-panel {
+  @apply fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-[60] w-[calc(100vw-2rem)] sm:w-[380px] max-h-[min(640px,calc(100vh-2rem))] flex flex-col overflow-hidden shadow-2xl;
+}
+.ai-panel-header {
+  @apply flex items-center justify-between px-4 py-3 border-b border-gray-100 dark:border-slate-700 bg-gradient-to-r from-primary-50 to-indigo-50 dark:from-slate-800 dark:to-slate-800;
+}
+.ai-avatar {
+  @apply w-9 h-9 rounded-full bg-gradient-to-br from-primary-500 to-indigo-600 text-white flex items-center justify-center shadow-sm;
+}
+.ai-close-btn {
+  @apply p-1.5 rounded-lg text-gray-500 dark:text-slate-400 hover:bg-gray-100 dark:hover:bg-slate-700 transition;
+}
+.ai-messages {
+  @apply flex-1 overflow-y-auto px-4 py-4 space-y-3 min-h-[280px] max-h-[420px];
+}
+.ai-msg {
+  @apply rounded-xl px-3 py-2.5 max-w-[95%];
+}
+.ai-msg-user {
+  @apply ml-auto bg-primary-600 text-white rounded-br-sm;
+}
+.ai-msg-bot {
+  @apply mr-auto bg-gray-100 dark:bg-slate-700/80 text-gray-800 dark:text-slate-100 rounded-bl-sm;
+}
+.ai-product-list {
+  @apply mt-3 space-y-2;
+}
+.ai-product-card {
+  @apply flex items-center gap-2 p-2 rounded-lg bg-white dark:bg-slate-800 border border-gray-100 dark:border-slate-600;
+}
+.ai-product-thumb {
+  @apply w-14 h-14 rounded-lg overflow-hidden shrink-0 bg-gray-50 dark:bg-slate-900;
+}
+.ai-add-btn {
+  @apply text-[11px] font-semibold px-2 py-1 rounded-md bg-primary-600 text-white hover:bg-primary-700 disabled:opacity-50 transition;
+}
+.ai-view-link {
+  @apply text-[11px] text-center text-primary-600 dark:text-primary-400 hover:underline;
+}
+.ai-suggestions {
+  @apply flex flex-wrap gap-1.5 mt-3;
+}
+.ai-suggestions-bar {
+  @apply mt-0 px-4 pb-2 pt-1 border-t border-gray-100 dark:border-slate-700/80 bg-white dark:bg-slate-800;
+}
+.ai-chip {
+  @apply text-[11px] px-2.5 py-1 rounded-full border border-primary-200 dark:border-primary-700 text-primary-700 dark:text-primary-300 bg-primary-50 dark:bg-primary-900/20 hover:bg-primary-100 dark:hover:bg-primary-900/40 transition;
+}
+.ai-input-row {
+  @apply flex gap-2 p-3 border-t border-gray-100 dark:border-slate-700 bg-white dark:bg-slate-800;
+}
+.ai-input {
+  @apply flex-1 input-field py-2 text-sm;
+}
+.ai-send-btn {
+  @apply btn-primary text-sm py-2 px-4 shrink-0;
+}
+.ai-typing span {
+  @apply inline-block w-1.5 h-1.5 rounded-full bg-primary-400 mx-0.5 animate-bounce;
+}
+.ai-typing span:nth-child(2) { animation-delay: 0.15s; }
+.ai-typing span:nth-child(3) { animation-delay: 0.3s; }
+
+.price-compare-badge {
+  @apply inline-block mt-2 text-[11px] font-semibold text-emerald-700 dark:text-emerald-300 bg-emerald-50 dark:bg-emerald-900/30 px-2 py-0.5 rounded-md;
+}
+.price-compare-panel {
+  @apply rounded-xl border border-gray-100 dark:border-slate-600 bg-gray-50/80 dark:bg-slate-800/50 p-4;
+}
+.price-compare-row {
+  @apply flex items-center justify-between rounded-lg px-3 py-2 bg-white dark:bg-slate-900 border border-gray-100 dark:border-slate-700;
+}
+.price-compare-row-best {
+  @apply border-emerald-200 dark:border-emerald-800 bg-emerald-50/50 dark:bg-emerald-900/20;
+}

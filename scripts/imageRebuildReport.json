@@ -1,0 +1,665 @@
+{
+  "ok": [
+    {
+      "slug": "apple-iphone-15-128gb",
+      "images": [
+        "/products/photos/apple-iphone-15-128gb-1.jpg",
+        "/products/photos/apple-iphone-15-128gb-2.jpg"
+      ]
+    },
+    {
+      "slug": "samsung-galaxy-s24-256gb",
+      "images": [
+        "/products/photos/samsung-galaxy-s24-256gb-1.jpg",
+        "/products/photos/samsung-galaxy-s24-256gb-2.jpg"
+      ]
+    },
+    {
+      "slug": "sony-alpha-ilce-6400-camera",
+      "images": [
+        "/products/photos/sony-alpha-ilce-6400-camera-1.jpg",
+        "/products/photos/sony-alpha-ilce-6400-camera-2.jpg"
+      ]
+    },
+    {
+      "slug": "dell-inspiron-15-laptop",
+      "images": [
+        "/products/photos/dell-inspiron-15-laptop-1.jpg",
+        "/products/photos/dell-inspiron-15-laptop-2.jpg"
+      ]
+    },
+    {
+      "slug": "nike-heritage-backpack",
+      "images": [
+        "/products/photos/nike-heritage-backpack-1.jpg",
+        "/products/photos/nike-heritage-backpack-2.jpg"
+      ]
+    },
+    {
+      "slug": "adidas-ultraboost-22-running-shoes",
+      "images": [
+        "/products/photos/adidas-ultraboost-22-running-shoes-1.jpg",
+        "/products/photos/adidas-ultraboost-22-running-shoes-2.jpg"
+      ]
+    },
+    {
+      "slug": "adidas-essentials-3-stripes-hoodie",
+      "images": [
+        "/products/photos/adidas-essentials-3-stripes-hoodie-1.jpg",
+        "/products/photos/adidas-essentials-3-stripes-hoodie-2.jpg"
+      ]
+    },
+    {
+      "slug": "puma-softride-enzo-5-sneakers",
+      "images": [
+        "/products/photos/puma-softride-enzo-5-sneakers-1.jpg",
+        "/products/photos/puma-softride-enzo-5-sneakers-2.jpg"
+      ]
+    },
+    {
+      "slug": "h-m-regular-fit-cotton-t-shirt",
+      "images": [
+        "/products/photos/h-m-regular-fit-cotton-t-shirt-1.jpg",
+        "/products/photos/h-m-regular-fit-cotton-t-shirt-2.jpg"
+      ]
+    },
+    {
+      "slug": "zara-straight-fit-jeans",
+      "images": [
+        "/products/photos/zara-straight-fit-jeans-1.jpg",
+        "/products/photos/zara-straight-fit-jeans-2.jpg"
+      ]
+    },
+    {
+      "slug": "ray-ban-aviator-classic-sunglasses",
+      "images": [
+        "/products/photos/ray-ban-aviator-classic-sunglasses-1.jpg",
+        "/products/photos/ray-ban-aviator-classic-sunglasses-2.jpg"
+      ]
+    },
+    {
+      "slug": "fossil-grant-chronograph-watch",
+      "images": [
+        "/products/photos/fossil-grant-chronograph-watch-1.jpg",
+        "/products/photos/fossil-grant-chronograph-watch-2.jpg"
+      ]
+    },
+    {
+      "slug": "the-north-face-borealis-backpack-28l",
+      "images": [
+        "/products/photos/the-north-face-borealis-backpack-28l-1.jpg",
+        "/products/photos/the-north-face-borealis-backpack-28l-2.jpg"
+      ]
+    },
+    {
+      "slug": "tommy-hilfiger-slim-fit-formal-shirt",
+      "images": [
+        "/products/photos/tommy-hilfiger-slim-fit-formal-shirt-1.jpg",
+        "/products/photos/tommy-hilfiger-slim-fit-formal-shirt-2.jpg"
+      ]
+    },
+    {
+      "slug": "calvin-klein-slim-fit-blazer",
+      "images": [
+        "/products/photos/calvin-klein-slim-fit-blazer-1.jpg",
+        "/products/photos/calvin-klein-slim-fit-blazer-2.jpg"
+      ]
+    },
+    {
+      "slug": "lacoste-classic-polo-shirt",
+      "images": [
+        "/products/photos/lacoste-classic-polo-shirt-1.jpg",
+        "/products/photos/lacoste-classic-polo-shirt-2.jpg"
+      ]
+    },
+    {
+      "slug": "michael-kors-floral-print-dress",
+      "images": [
+        "/products/photos/michael-kors-floral-print-dress-1.jpg",
+        "/products/photos/michael-kors-floral-print-dress-2.jpg"
+      ]
+    },
+    {
+      "slug": "brooks-brothers-silk-tie",
+      "images": [
+        "/products/photos/brooks-brothers-silk-tie-1.jpg",
+        "/products/photos/brooks-brothers-silk-tie-2.jpg"
+      ]
+    },
+    {
+      "slug": "clarks-formal-leather-oxford-shoes",
+      "images": [
+        "/products/photos/clarks-formal-leather-oxford-shoes-1.jpg",
+        "/products/photos/clarks-formal-leather-oxford-shoes-2.jpg"
+      ]
+    },
+    {
+      "slug": "philips-daily-collection-blender",
+      "images": [
+        "/products/photos/philips-daily-collection-blender-1.jpg",
+        "/products/photos/philips-daily-collection-blender-2.jpg"
+      ]
+    },
+    {
+      "slug": "havells-aqua-plus-water-purifier",
+      "images": [
+        "/products/photos/havells-aqua-plus-water-purifier-1.jpg",
+        "/products/photos/havells-aqua-plus-water-purifier-2.jpg"
+      ]
+    },
+    {
+      "slug": "borosil-microwave-safe-glass-bowl-set",
+      "images": [
+        "/products/photos/borosil-microwave-safe-glass-bowl-set-1.jpg",
+        "/products/photos/borosil-microwave-safe-glass-bowl-set-2.jpg"
+      ]
+    },
+    {
+      "slug": "wakefit-dual-comfort-mattress-6",
+      "images": [
+        "/products/photos/wakefit-dual-comfort-mattress-6-1.jpg",
+        "/products/photos/wakefit-dual-comfort-mattress-6-2.jpg"
+      ]
+    },
+    {
+      "slug": "tupperware-modular-mate-container-set",
+      "images": [
+        "/products/photos/tupperware-modular-mate-container-set-1.jpg",
+        "/products/photos/tupperware-modular-mate-container-set-2.jpg"
+      ]
+    },
+    {
+      "slug": "amazon-basics-microfiber-bedsheet-king",
+      "images": [
+        "/products/photos/amazon-basics-microfiber-bedsheet-king-1.jpg",
+        "/products/photos/amazon-basics-microfiber-bedsheet-king-2.jpg"
+      ]
+    },
+    {
+      "slug": "crompton-ameo-ceiling-fan-1200mm",
+      "images": [
+        "/products/photos/crompton-ameo-ceiling-fan-1200mm-1.jpg",
+        "/products/photos/crompton-ameo-ceiling-fan-1200mm-2.jpg"
+      ]
+    },
+    {
+      "slug": "corelle-livingware-coffee-mug-set",
+      "images": [
+        "/products/photos/corelle-livingware-coffee-mug-set-1.jpg",
+        "/products/photos/corelle-livingware-coffee-mug-set-2.jpg"
+      ]
+    },
+    {
+      "slug": "butterfly-matchless-pro-mixer-grinder",
+      "images": [
+        "/products/photos/butterfly-matchless-pro-mixer-grinder-1.jpg",
+        "/products/photos/butterfly-matchless-pro-mixer-grinder-2.jpg"
+      ]
+    },
+    {
+      "slug": "adidas-tango-rosario-football",
+      "images": [
+        "/products/photos/adidas-tango-rosario-football-1.jpg",
+        "/products/photos/adidas-tango-rosario-football-2.jpg"
+      ]
+    },
+    {
+      "slug": "adidas-yoga-mat-5mm",
+      "images": [
+        "/products/photos/adidas-yoga-mat-5mm-1.jpg",
+        "/products/photos/adidas-yoga-mat-5mm-2.jpg"
+      ]
+    },
+    {
+      "slug": "decathlon-rockrider-st100-mountain-bike",
+      "images": [
+        "/products/photos/decathlon-rockrider-st100-mountain-bike-1.jpg",
+        "/products/photos/decathlon-rockrider-st100-mountain-bike-2.jpg"
+      ]
+    },
+    {
+      "slug": "wilson-ncaa-official-football-size-5",
+      "images": [
+        "/products/photos/wilson-ncaa-official-football-size-5-1.jpg",
+        "/products/photos/wilson-ncaa-official-football-size-5-2.jpg"
+      ]
+    },
+    {
+      "slug": "spalding-nba-official-basketball",
+      "images": [
+        "/products/photos/spalding-nba-official-basketball-1.jpg",
+        "/products/photos/spalding-nba-official-basketball-2.jpg"
+      ]
+    },
+    {
+      "slug": "reebok-crossfit-nano-training-shoes",
+      "images": [
+        "/products/photos/reebok-crossfit-nano-training-shoes-1.jpg",
+        "/products/photos/reebok-crossfit-nano-training-shoes-2.jpg"
+      ]
+    },
+    {
+      "slug": "new-balance-442-team-football",
+      "images": [
+        "/products/photos/new-balance-442-team-football-1.jpg",
+        "/products/photos/new-balance-442-team-football-2.jpg"
+      ]
+    },
+    {
+      "slug": "bowflex-selecttech-dumbbells-10kg",
+      "images": [
+        "/products/photos/bowflex-selecttech-dumbbells-10kg-1.jpg",
+        "/products/photos/bowflex-selecttech-dumbbells-10kg-2.jpg"
+      ]
+    },
+    {
+      "slug": "nordictrack-commercial-exercise-bike",
+      "images": [
+        "/products/photos/nordictrack-commercial-exercise-bike-1.jpg",
+        "/products/photos/nordictrack-commercial-exercise-bike-2.jpg"
+      ]
+    },
+    {
+      "slug": "trx-home2-suspension-trainer",
+      "images": [
+        "/products/photos/trx-home2-suspension-trainer-1.jpg",
+        "/products/photos/trx-home2-suspension-trainer-2.jpg"
+      ]
+    },
+    {
+      "slug": "nike-pro-training-gloves",
+      "images": [
+        "/products/photos/nike-pro-training-gloves-1.jpg",
+        "/products/photos/nike-pro-training-gloves-2.jpg"
+      ]
+    },
+    {
+      "slug": "yonex-mavis-350-shuttlecock-pack",
+      "images": [
+        "/products/photos/yonex-mavis-350-shuttlecock-pack-1.jpg",
+        "/products/photos/yonex-mavis-350-shuttlecock-pack-2.jpg"
+      ]
+    },
+    {
+      "slug": "penguin-atomic-habits-james-clear",
+      "images": [
+        "/products/photos/penguin-atomic-habits-james-clear-1.jpg",
+        "/products/photos/penguin-atomic-habits-james-clear-2.jpg"
+      ]
+    },
+    {
+      "slug": "oxford-advanced-learner-dictionary",
+      "images": [
+        "/products/photos/oxford-advanced-learner-dictionary-1.jpg",
+        "/products/photos/oxford-advanced-learner-dictionary-2.jpg"
+      ]
+    },
+    {
+      "slug": "wiley-clean-code-robert-martin",
+      "images": [
+        "/products/photos/wiley-clean-code-robert-martin-1.jpg",
+        "/products/photos/wiley-clean-code-robert-martin-2.jpg"
+      ]
+    },
+    {
+      "slug": "faber-castell-goldfaber-color-pencil-36",
+      "images": [
+        "/products/photos/faber-castell-goldfaber-color-pencil-36-1.jpg",
+        "/products/photos/faber-castell-goldfaber-color-pencil-36-2.jpg"
+      ]
+    },
+    {
+      "slug": "post-it-sticky-notes-3x3-pack-of-12",
+      "images": [
+        "/products/photos/post-it-sticky-notes-3x3-pack-of-12-1.jpg",
+        "/products/photos/post-it-sticky-notes-3x3-pack-of-12-2.jpg"
+      ]
+    },
+    {
+      "slug": "pilot-v7-liquid-ink-roller-pen-pack-of-5",
+      "images": [
+        "/products/photos/pilot-v7-liquid-ink-roller-pen-pack-of-5-1.jpg",
+        "/products/photos/pilot-v7-liquid-ink-roller-pen-pack-of-5-2.jpg"
+      ]
+    },
+    {
+      "slug": "staedtler-mars-micro-mechanical-pencil",
+      "images": [
+        "/products/photos/staedtler-mars-micro-mechanical-pencil-1.jpg",
+        "/products/photos/staedtler-mars-micro-mechanical-pencil-2.jpg"
+      ]
+    },
+    {
+      "slug": "crayola-colored-pencils-24-pack",
+      "images": [
+        "/products/photos/crayola-colored-pencils-24-pack-1.jpg",
+        "/products/photos/crayola-colored-pencils-24-pack-2.jpg"
+      ]
+    },
+    {
+      "slug": "oxford-a4-spiral-notebook-pack-of-5",
+      "images": [
+        "/products/photos/oxford-a4-spiral-notebook-pack-of-5-1.jpg",
+        "/products/photos/oxford-a4-spiral-notebook-pack-of-5-2.jpg"
+      ]
+    },
+    {
+      "slug": "post-it-page-markers-pack-of-5",
+      "images": [
+        "/products/photos/post-it-page-markers-pack-of-5-1.jpg",
+        "/products/photos/post-it-page-markers-pack-of-5-2.jpg"
+      ]
+    },
+    {
+      "slug": "casio-mj-120d-desktop-calculator",
+      "images": [
+        "/products/photos/casio-mj-120d-desktop-calculator-1.jpg",
+        "/products/photos/casio-mj-120d-desktop-calculator-2.jpg"
+      ]
+    }
+  ],
+  "partial": [
+    {
+      "slug": "apple-airpods-pro-2nd-gen",
+      "images": [
+        "/products/photos/apple-airpods-pro-2nd-gen-1.jpg"
+      ]
+    },
+    {
+      "slug": "apple-ipad-10th-generation",
+      "images": [
+        "/products/photos/apple-ipad-10th-generation-1.jpg"
+      ]
+    },
+    {
+      "slug": "apple-apple-watch-series-9",
+      "images": [
+        "/products/photos/apple-apple-watch-series-9-1.jpg"
+      ]
+    },
+    {
+      "slug": "samsung-55-crystal-4k-tv",
+      "images": [
+        "/products/photos/samsung-55-crystal-4k-tv-1.jpg"
+      ]
+    },
+    {
+      "slug": "canon-eos-1500d-dslr-camera",
+      "images": [
+        "/products/photos/canon-eos-1500d-dslr-camera-1.jpg"
+      ]
+    },
+    {
+      "slug": "anker-powercore-20000mah-power-bank",
+      "images": [
+        "/products/photos/anker-powercore-20000mah-power-bank-1.jpg"
+      ]
+    },
+    {
+      "slug": "lg-27-ultrafine-monitor",
+      "images": [
+        "/products/photos/lg-27-ultrafine-monitor-1.jpg"
+      ]
+    },
+    {
+      "slug": "razer-blackwidow-v4-keyboard",
+      "images": [
+        "/products/photos/razer-blackwidow-v4-keyboard-1.jpg"
+      ]
+    },
+    {
+      "slug": "nike-air-max-270-sneakers",
+      "images": [
+        "/products/photos/nike-air-max-270-sneakers-1.jpg"
+      ]
+    },
+    {
+      "slug": "levis-501-original-fit-jeans",
+      "images": [
+        "/products/photos/levis-501-original-fit-jeans-1.jpg"
+      ]
+    },
+    {
+      "slug": "ralph-lauren-classic-polo-t-shirt",
+      "images": [
+        "/products/photos/ralph-lauren-classic-polo-t-shirt-1.jpg"
+      ]
+    },
+    {
+      "slug": "prestige-electric-kettle-1-7l",
+      "images": [
+        "/products/photos/prestige-electric-kettle-1-7l-1.jpg"
+      ]
+    },
+    {
+      "slug": "philips-essential-air-fryer-hd9200",
+      "images": [
+        "/products/photos/philips-essential-air-fryer-hd9200-1.jpg"
+      ]
+    },
+    {
+      "slug": "milton-thermosteel-duo-bottle",
+      "images": [
+        "/products/photos/milton-thermosteel-duo-bottle-1.jpg"
+      ]
+    },
+    {
+      "slug": "hawkins-contura-pressure-cooker-3l",
+      "images": [
+        "/products/photos/hawkins-contura-pressure-cooker-3l-1.jpg"
+      ]
+    },
+    {
+      "slug": "orient-electric-apex-fan-1200mm",
+      "images": [
+        "/products/photos/orient-electric-apex-fan-1200mm-1.jpg"
+      ]
+    },
+    {
+      "slug": "philips-viva-collection-toaster",
+      "images": [
+        "/products/photos/philips-viva-collection-toaster-1.jpg"
+      ]
+    },
+    {
+      "slug": "amazon-basics-non-stick-frying-pan-28cm",
+      "images": [
+        "/products/photos/amazon-basics-non-stick-frying-pan-28cm-1.jpg"
+      ]
+    },
+    {
+      "slug": "nike-dri-fit-running-t-shirt",
+      "images": [
+        "/products/photos/nike-dri-fit-running-t-shirt-1.jpg"
+      ]
+    },
+    {
+      "slug": "yonex-muscle-power-29-badminton-racket",
+      "images": [
+        "/products/photos/yonex-muscle-power-29-badminton-racket-1.jpg"
+      ]
+    },
+    {
+      "slug": "adidas-tiro-23-training-pants",
+      "images": [
+        "/products/photos/adidas-tiro-23-training-pants-1.jpg"
+      ]
+    },
+    {
+      "slug": "wilson-rush-pro-ace-tennis-shoes",
+      "images": [
+        "/products/photos/wilson-rush-pro-ace-tennis-shoes-1.jpg"
+      ]
+    },
+    {
+      "slug": "penguin-the-psychology-of-money",
+      "images": [
+        "/products/photos/penguin-the-psychology-of-money-1.jpg"
+      ]
+    },
+    {
+      "slug": "mcgraw-hill-data-structures-in-c",
+      "images": [
+        "/products/photos/mcgraw-hill-data-structures-in-c-1.jpg"
+      ]
+    },
+    {
+      "slug": "moleskine-classic-notebook-a5",
+      "images": [
+        "/products/photos/moleskine-classic-notebook-a5-1.jpg"
+      ]
+    },
+    {
+      "slug": "pearson-indian-economy-ramesh-singh",
+      "images": [
+        "/products/photos/pearson-indian-economy-ramesh-singh-1.jpg"
+      ]
+    },
+    {
+      "slug": "barrons-sat-math-workbook",
+      "images": [
+        "/products/photos/barrons-sat-math-workbook-1.jpg"
+      ]
+    },
+    {
+      "slug": "bic-cristal-ball-pen-pack-of-10",
+      "images": [
+        "/products/photos/bic-cristal-ball-pen-pack-of-10-1.jpg"
+      ]
+    },
+    {
+      "slug": "faber-castell-pitt-artist-brush-pen-set",
+      "images": [
+        "/products/photos/faber-castell-pitt-artist-brush-pen-set-1.jpg"
+      ]
+    },
+    {
+      "slug": "pilot-frixion-erasable-pen-3-pack",
+      "images": [
+        "/products/photos/pilot-frixion-erasable-pen-3-pack-1.jpg"
+      ]
+    }
+  ],
+  "failed": [
+    {
+      "slug": "apple-macbook-air-m2-256gb",
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/MacBook_Air_13_inch_M2_2022.jpg/800px-MacBook_Air_13_inch_M2_2022.jpg"
+      ]
+    },
+    {
+      "slug": "samsung-galaxy-buds2-pro",
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Samsung_Galaxy_Buds2_Pro.png/800px-Samsung_Galaxy_Buds2_Pro.png"
+      ]
+    },
+    {
+      "slug": "sony-wh-1000xm5-headphones",
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Sony_WH-1000XM5_%28cropped%29.jpg/800px-Sony_WH-1000XM5_%28cropped%29.jpg"
+      ]
+    },
+    {
+      "slug": "bose-quietcomfort-earbuds-ii",
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Bose_QuietComfort_Earbuds_II.png/800px-Bose_QuietComfort_Earbuds_II.png"
+      ]
+    },
+    {
+      "slug": "jbl-flip-6-bluetooth-speaker",
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/JBL_Flip_6.png/800px-JBL_Flip_6.png"
+      ]
+    },
+    {
+      "slug": "logitech-mx-master-3s-mouse",
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Logitech_MX_Master_3S.png/800px-Logitech_MX_Master_3S.png"
+      ]
+    },
+    {
+      "slug": "google-pixel-buds-pro",
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Pixel_Buds_in_charging_case_with_product_box.jpg/330px-Pixel_Buds_in_charging_case_with_product_box.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Pixel_Buds_in_charging_case_with_product_box.jpg/800px-Pixel_Buds_in_charging_case_with_product_box.jpg"
+      ]
+    },
+    {
+      "slug": "garmin-forerunner-55-gps-watch",
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Garmin_Forerunner_55.png/800px-Garmin_Forerunner_55.png"
+      ]
+    },
+    {
+      "slug": "timberland-premium-6-inch-boots",
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Timberland_boots.jpg/800px-Timberland_boots.jpg"
+      ]
+    },
+    {
+      "slug": "crocs-classic-clog-sandals",
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Crocs_classic_clog.jpg/800px-Crocs_classic_clog.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Crocs_escalator_safety_warning_sign.jpg/960px-Crocs_escalator_safety_warning_sign.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/2/27/Gavin_Magnus.png"
+      ]
+    },
+    {
+      "slug": "prestige-deluxe-alpha-pressure-cooker",
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Pressure_cooker.jpg/800px-Pressure_cooker.jpg"
+      ]
+    },
+    {
+      "slug": "ikea-lack-side-table",
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/IKEA_LACK_table.jpg/800px-IKEA_LACK_table.jpg"
+      ]
+    },
+    {
+      "slug": "ikea-frakta-shopping-bag",
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/FRAKTA_bag.jpg/800px-FRAKTA_bag.jpg"
+      ]
+    },
+    {
+      "slug": "eureka-forbes-aquaguard-water-purifier",
+      "urls": [
+        "https://images.unsplash.com/photo-1628177142898-93e581e8f936?w=800&h=800&fit=crop&q=85"
+      ]
+    },
+    {
+      "slug": "nike-revolution-6-running-shoes",
+      "urls": [
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&h=800&fit=crop&q=85"
+      ]
+    },
+    {
+      "slug": "under-armour-tech-2-0-t-shirt",
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Under_armour_logo.svg/330px-Under_armour_logo.svg.png",
+        "https://images.unsplash.com/photo-1517838277536-f5f99be501cd?w=800&h=800&fit=crop&q=85",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Baltimore_Trust_Company_Building%2C_10_Light_Street%2C_Baltimore%2C_Independent_City%2C_MD_HABS_MD-1119-22.tif/lossy-page1-960px-Baltimore_Trust_Company_Building%2C_10_Light_Street%2C_Baltimore%2C_Independent_City%2C_MD_HABS_MD-1119-22.tif.jpg"
+      ]
+    },
+    {
+      "slug": "decathlon-domyos-yoga-mat-8mm",
+      "urls": [
+        "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=800&h=800&fit=crop&q=85"
+      ]
+    },
+    {
+      "slug": "under-armour-hustle-5-0-backpack",
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Rucksack1.jpg/330px-Rucksack1.jpg",
+        "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=800&h=800&fit=crop&q=85"
+      ]
+    },
+    {
+      "slug": "casio-fx-991ex-scientific-calculator",
+      "urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Casio_fx-991EX.jpg/800px-Casio_fx-991EX.jpg"
+      ]
+    }
+  ]
+}

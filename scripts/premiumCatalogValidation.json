@@ -1,0 +1,1049 @@
+{
+  "passed": [
+    {
+      "slug": "apple-apple-iphone-15-128gb-",
+      "name": "Apple iPhone 15 (128GB)",
+      "subcategory": "Smartphones",
+      "localImages": 2
+    },
+    {
+      "slug": "samsung-samsung-galaxy-s24-256gb-",
+      "name": "Samsung Galaxy S24 (256GB)",
+      "subcategory": "Smartphones",
+      "localImages": 2
+    },
+    {
+      "slug": "apple-apple-airpods-pro-2nd-gen-",
+      "name": "Apple AirPods Pro (2nd Gen)",
+      "subcategory": "Earbuds",
+      "localImages": 2
+    },
+    {
+      "slug": "adidas-adidas-essentials-3-stripes-hoodie",
+      "name": "Adidas Essentials 3-Stripes Hoodie",
+      "subcategory": "Clothing",
+      "localImages": 2
+    },
+    {
+      "slug": "levi-s-levi-s-501-original-fit-jeans",
+      "name": "Levi's 501 Original Fit Jeans",
+      "subcategory": "Clothing",
+      "localImages": 2
+    },
+    {
+      "slug": "h-m-h-m-regular-fit-cotton-t-shirt",
+      "name": "H&M Regular Fit Cotton T-Shirt",
+      "subcategory": "Clothing",
+      "localImages": 2
+    },
+    {
+      "slug": "tommy-hilfiger-tommy-hilfiger-slim-fit-formal-shirt",
+      "name": "Tommy Hilfiger Slim Fit Formal Shirt",
+      "subcategory": "Clothing",
+      "localImages": 2
+    },
+    {
+      "slug": "under-armour-under-armour-tech-2-0-t-shirt",
+      "name": "Under Armour Tech 2.0 T-Shirt",
+      "subcategory": "Clothing",
+      "localImages": 2
+    },
+    {
+      "slug": "nike-nike-heritage-backpack",
+      "name": "Nike Heritage Backpack",
+      "subcategory": "Backpacks",
+      "localImages": 2
+    },
+    {
+      "slug": "butterfly-butterfly-matchless-pro-mixer-grinder",
+      "name": "Butterfly Matchless Pro Mixer Grinder",
+      "subcategory": "Kitchen Appliances",
+      "localImages": 2
+    },
+    {
+      "slug": "borosil-borosil-microwave-safe-glass-bowl-set",
+      "name": "Borosil Microwave Safe Glass Bowl Set",
+      "subcategory": "Kitchen Appliances",
+      "localImages": 2
+    },
+    {
+      "slug": "tupperware-tupperware-modular-mate-container-set",
+      "name": "Tupperware Modular Mate Container Set",
+      "subcategory": "Kitchen Appliances",
+      "localImages": 2
+    }
+  ],
+  "failed": [
+    {
+      "slug": "samsung-samsung-galaxy-m34-5g",
+      "name": "Samsung Galaxy M34 5G",
+      "subcategory": "Smartphones",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "google-google-pixel-8-128gb-",
+      "name": "Google Pixel 8 (128GB)",
+      "subcategory": "Smartphones",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "oneplus-oneplus-12r-256gb-",
+      "name": "OnePlus 12R (256GB)",
+      "subcategory": "Smartphones",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "xiaomi-xiaomi-14-256gb-",
+      "name": "Xiaomi 14 (256GB)",
+      "subcategory": "Smartphones",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "apple-apple-iphone-14-128gb-",
+      "name": "Apple iPhone 14 (128GB)",
+      "subcategory": "Smartphones",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "samsung-samsung-galaxy-a55-5g",
+      "name": "Samsung Galaxy A55 5G",
+      "subcategory": "Smartphones",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "nothing-nothing-phone-2a-",
+      "name": "Nothing Phone (2a)",
+      "subcategory": "Smartphones",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "realme-realme-gt-6-256gb-",
+      "name": "Realme GT 6 (256GB)",
+      "subcategory": "Smartphones",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "asus-asus-rog-strix-g15-rtx-4060-",
+      "name": "ASUS ROG Strix G15 (RTX 4060)",
+      "subcategory": "Laptops",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "apple-apple-macbook-air-m3-256gb-",
+      "name": "Apple MacBook Air M3 (256GB)",
+      "subcategory": "Laptops",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "dell-dell-xps-13-intel-core-ultra-7-",
+      "name": "Dell XPS 13 (Intel Core Ultra 7)",
+      "subcategory": "Laptops",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "lenovo-lenovo-legion-5-pro-rtx-4070-",
+      "name": "Lenovo Legion 5 Pro (RTX 4070)",
+      "subcategory": "Laptops",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "hp-hp-pavilion-15-core-i5-",
+      "name": "HP Pavilion 15 (Core i5)",
+      "subcategory": "Laptops",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "msi-msi-katana-15-rtx-4050-",
+      "name": "MSI Katana 15 (RTX 4050)",
+      "subcategory": "Laptops",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "acer-acer-aspire-5-ryzen-5-",
+      "name": "Acer Aspire 5 (Ryzen 5)",
+      "subcategory": "Laptops",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "apple-apple-macbook-pro-14-m3-pro",
+      "name": "Apple MacBook Pro 14 M3 Pro",
+      "subcategory": "Laptops",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "asus-asus-zenbook-14-oled-ux3405-",
+      "name": "ASUS Zenbook 14 OLED (UX3405)",
+      "subcategory": "Laptops",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "lenovo-lenovo-thinkpad-x1-carbon-gen-11",
+      "name": "Lenovo ThinkPad X1 Carbon Gen 11",
+      "subcategory": "Laptops",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "apple-apple-ipad-pro-11-m4-256gb-",
+      "name": "Apple iPad Pro 11 M4 (256GB)",
+      "subcategory": "Tablets",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "samsung-samsung-galaxy-tab-s9-128gb-",
+      "name": "Samsung Galaxy Tab S9 (128GB)",
+      "subcategory": "Tablets",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "apple-apple-ipad-air-m2-128gb-",
+      "name": "Apple iPad Air M2 (128GB)",
+      "subcategory": "Tablets",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "lenovo-lenovo-tab-p12-pro",
+      "name": "Lenovo Tab P12 Pro",
+      "subcategory": "Tablets",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "microsoft-microsoft-surface-pro-9-intel-i5-",
+      "name": "Microsoft Surface Pro 9 (Intel i5)",
+      "subcategory": "Tablets",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "oneplus-oneplus-pad-go",
+      "name": "OnePlus Pad Go",
+      "subcategory": "Tablets",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "redmi-redmi-watch-4-active",
+      "name": "Redmi Watch 4 Active",
+      "subcategory": "Smart Watches",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "samsung-samsung-galaxy-watch-6-44mm-",
+      "name": "Samsung Galaxy Watch 6 (44mm)",
+      "subcategory": "Smart Watches",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "apple-apple-watch-series-9-gps-41mm-",
+      "name": "Apple Watch Series 9 (GPS 41mm)",
+      "subcategory": "Smart Watches",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "amazfit-amazfit-gtr-4",
+      "name": "Amazfit GTR 4",
+      "subcategory": "Smart Watches",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "garmin-garmin-forerunner-265",
+      "name": "Garmin Forerunner 265",
+      "subcategory": "Smart Watches",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "fitbit-fitbit-sense-2",
+      "name": "Fitbit Sense 2",
+      "subcategory": "Smart Watches",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "noise-noise-colorfit-pro-5",
+      "name": "Noise ColorFit Pro 5",
+      "subcategory": "Smart Watches",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "boat-boat-wave-genesis",
+      "name": "boAt Wave Genesis",
+      "subcategory": "Smart Watches",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "sony-sony-wh-1000xm5",
+      "name": "Sony WH-1000XM5",
+      "subcategory": "Headphones",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "bose-bose-quietcomfort-45",
+      "name": "Bose QuietComfort 45",
+      "subcategory": "Headphones",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "sennheiser-sennheiser-hd-660s2",
+      "name": "Sennheiser HD 660S2",
+      "subcategory": "Headphones",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "audio-technica-audio-technica-ath-m50x",
+      "name": "Audio-Technica ATH-M50x",
+      "subcategory": "Headphones",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "sony-sony-wh-ch720n",
+      "name": "Sony WH-CH720N",
+      "subcategory": "Headphones",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "jbl-jbl-tune-770nc",
+      "name": "JBL Tune 770NC",
+      "subcategory": "Headphones",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "apple-apple-airpods-max",
+      "name": "Apple AirPods Max",
+      "subcategory": "Headphones",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "beats-beats-studio-pro",
+      "name": "Beats Studio Pro",
+      "subcategory": "Headphones",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "samsung-samsung-galaxy-buds2-pro",
+      "name": "Samsung Galaxy Buds2 Pro",
+      "subcategory": "Earbuds",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "sony-sony-wf-1000xm5",
+      "name": "Sony WF-1000XM5",
+      "subcategory": "Earbuds",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "jbl-jbl-live-pro-2-tws",
+      "name": "JBL Live Pro 2 TWS",
+      "subcategory": "Earbuds",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "boat-boat-airdopes-800",
+      "name": "boAt Airdopes 800",
+      "subcategory": "Earbuds",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "oneplus-oneplus-buds-pro-2",
+      "name": "OnePlus Buds Pro 2",
+      "subcategory": "Earbuds",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "google-google-pixel-buds-pro",
+      "name": "Google Pixel Buds Pro",
+      "subcategory": "Earbuds",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "nothing-nothing-ear-2-",
+      "name": "Nothing Ear (2)",
+      "subcategory": "Earbuds",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "jbl-jbl-flip-6",
+      "name": "JBL Flip 6",
+      "subcategory": "Speakers",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "bose-bose-soundlink-revolve-ii",
+      "name": "Bose SoundLink Revolve+ II",
+      "subcategory": "Speakers",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "sony-sony-srs-xb43",
+      "name": "Sony SRS-XB43",
+      "subcategory": "Speakers",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "marshall-marshall-acton-iii",
+      "name": "Marshall Acton III",
+      "subcategory": "Speakers",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "sonos-sonos-move-2",
+      "name": "Sonos Move 2",
+      "subcategory": "Speakers",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "amazon-amazon-echo-pop",
+      "name": "Amazon Echo Pop",
+      "subcategory": "Speakers",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "canon-canon-eos-1500d-18-55mm-kit-",
+      "name": "Canon EOS 1500D (18-55mm Kit)",
+      "subcategory": "Cameras",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "nikon-nikon-d5600-18-55mm-kit-",
+      "name": "Nikon D5600 (18-55mm Kit)",
+      "subcategory": "Cameras",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "sony-sony-alpha-ilce-6400-body-",
+      "name": "Sony Alpha ILCE-6400 (Body)",
+      "subcategory": "Cameras",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "canon-canon-eos-r50-18-45mm-kit-",
+      "name": "Canon EOS R50 (18-45mm Kit)",
+      "subcategory": "Cameras",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "fujifilm-fujifilm-x-t30-ii-body-",
+      "name": "Fujifilm X-T30 II (Body)",
+      "subcategory": "Cameras",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "gopro-gopro-hero12-black",
+      "name": "GoPro HERO12 Black",
+      "subcategory": "Cameras",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "dji-dji-osmo-action-4",
+      "name": "DJI Osmo Action 4",
+      "subcategory": "Cameras",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "panasonic-panasonic-lumix-gh6-body-",
+      "name": "Panasonic Lumix GH6 (Body)",
+      "subcategory": "Cameras",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "samsung-samsung-55-crystal-4k-uhd-cu8000",
+      "name": "Samsung 55\" Crystal 4K UHD CU8000",
+      "subcategory": "Televisions",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "lg-lg-65-oled-c3-4k-smart-tv",
+      "name": "LG 65\" OLED C3 4K Smart TV",
+      "subcategory": "Televisions",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "sony-sony-bravia-xr-a80l-55-oled",
+      "name": "Sony Bravia XR A80L 55\" OLED",
+      "subcategory": "Televisions",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "xiaomi-xiaomi-mi-tv-5x-43-",
+      "name": "Xiaomi Mi TV 5X 43\"",
+      "subcategory": "Televisions",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "oneplus-oneplus-55-u1s-4k-android-tv",
+      "name": "OnePlus 55\" U1S 4K Android TV",
+      "subcategory": "Televisions",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "tcl-tcl-55-c645-qled-4k-google-tv",
+      "name": "TCL 55\" C645 QLED 4K Google TV",
+      "subcategory": "Televisions",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "sony-sony-playstation-5-disc-edition-",
+      "name": "Sony PlayStation 5 (Disc Edition)",
+      "subcategory": "Gaming Consoles",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "microsoft-microsoft-xbox-series-x",
+      "name": "Microsoft Xbox Series X",
+      "subcategory": "Gaming Consoles",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "nintendo-nintendo-switch-oled-model",
+      "name": "Nintendo Switch OLED Model",
+      "subcategory": "Gaming Consoles",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "sony-sony-playstation-5-digital-edition",
+      "name": "Sony PlayStation 5 Digital Edition",
+      "subcategory": "Gaming Consoles",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "lg-lg-ultrafine-27-4k-27up850k",
+      "name": "LG UltraFine 27\" 4K 27UP850K",
+      "subcategory": "Monitors",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "dell-dell-ultrasharp-u2723qe-27-",
+      "name": "Dell UltraSharp U2723QE 27\"",
+      "subcategory": "Monitors",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "samsung-samsung-odyssey-g7-32-curved",
+      "name": "Samsung Odyssey G7 32\" Curved",
+      "subcategory": "Monitors",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "asus-asus-rog-swift-pg27aqdm-oled",
+      "name": "ASUS ROG Swift PG27AQDM OLED",
+      "subcategory": "Monitors",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "benq-benq-mobiuz-ex2710q-27-",
+      "name": "BenQ MOBIUZ EX2710Q 27\"",
+      "subcategory": "Monitors",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "acer-acer-nitro-xv272u-v3-27-",
+      "name": "Acer Nitro XV272U V3 27\"",
+      "subcategory": "Monitors",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "logitech-logitech-mx-keys-s",
+      "name": "Logitech MX Keys S",
+      "subcategory": "Keyboards",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "keychron-keychron-k8-pro",
+      "name": "Keychron K8 Pro",
+      "subcategory": "Keyboards",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "razer-razer-blackwidow-v4",
+      "name": "Razer BlackWidow V4",
+      "subcategory": "Keyboards",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "apple-apple-magic-keyboard-with-touch-id",
+      "name": "Apple Magic Keyboard with Touch ID",
+      "subcategory": "Keyboards",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "corsair-corsair-k70-rgb-pro",
+      "name": "Corsair K70 RGB PRO",
+      "subcategory": "Keyboards",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "logitech-logitech-mx-master-3s",
+      "name": "Logitech MX Master 3S",
+      "subcategory": "Mouse",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "razer-razer-deathadder-v3-pro",
+      "name": "Razer DeathAdder V3 Pro",
+      "subcategory": "Mouse",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "apple-apple-magic-mouse",
+      "name": "Apple Magic Mouse",
+      "subcategory": "Mouse",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "logitech-logitech-g502-x-lightspeed",
+      "name": "Logitech G502 X Lightspeed",
+      "subcategory": "Mouse",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "steelseries-steelseries-aerox-5-wireless",
+      "name": "SteelSeries Aerox 5 Wireless",
+      "subcategory": "Mouse",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "samsung-samsung-990-pro-1tb-nvme-ssd",
+      "name": "Samsung 990 PRO 1TB NVMe SSD",
+      "subcategory": "Storage Devices",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "wd-wd-black-sn850x-2tb-nvme-ssd",
+      "name": "WD Black SN850X 2TB NVMe SSD",
+      "subcategory": "Storage Devices",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "sandisk-sandisk-extreme-pro-256gb-sdxc",
+      "name": "SanDisk Extreme PRO 256GB SDXC",
+      "subcategory": "Storage Devices",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "seagate-seagate-expansion-4tb-external-hdd",
+      "name": "Seagate Expansion 4TB External HDD",
+      "subcategory": "Storage Devices",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "crucial-crucial-x9-pro-2tb-portable-ssd",
+      "name": "Crucial X9 Pro 2TB Portable SSD",
+      "subcategory": "Storage Devices",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "hp-hp-laserjet-pro-mfp-m126nw",
+      "name": "HP LaserJet Pro MFP M126nw",
+      "subcategory": "Printers",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "canon-canon-pixma-g3010-refillable",
+      "name": "Canon PIXMA G3010 Refillable",
+      "subcategory": "Printers",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "epson-epson-ecotank-l3250-a4-wi-fi",
+      "name": "Epson EcoTank L3250 A4 Wi-Fi",
+      "subcategory": "Printers",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "brother-brother-dcp-l2520d-laser",
+      "name": "Brother DCP-L2520D Laser",
+      "subcategory": "Printers",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "nike-nike-downshifter-12",
+      "name": "Nike Downshifter 12",
+      "subcategory": "Running Shoes",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "adidas-adidas-duramo-sl",
+      "name": "Adidas Duramo SL",
+      "subcategory": "Running Shoes",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "puma-puma-softride-enzo-5",
+      "name": "Puma Softride Enzo 5",
+      "subcategory": "Running Shoes",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "nike-nike-revolution-6",
+      "name": "Nike Revolution 6",
+      "subcategory": "Running Shoes",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "adidas-adidas-ultraboost-22",
+      "name": "Adidas Ultraboost 22",
+      "subcategory": "Running Shoes",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "asics-asics-gel-kayano-30",
+      "name": "ASICS Gel-Kayano 30",
+      "subcategory": "Running Shoes",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "new-balance-new-balance-fresh-foam-x-1080v13",
+      "name": "New Balance Fresh Foam X 1080v13",
+      "subcategory": "Running Shoes",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "brooks-brooks-ghost-15",
+      "name": "Brooks Ghost 15",
+      "subcategory": "Running Shoes",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "nike-nike-air-max-270",
+      "name": "Nike Air Max 270",
+      "subcategory": "Casual Shoes",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "adidas-adidas-stan-smith",
+      "name": "Adidas Stan Smith",
+      "subcategory": "Casual Shoes",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "puma-puma-smash-v2",
+      "name": "Puma Smash V2",
+      "subcategory": "Casual Shoes",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "converse-converse-chuck-taylor-all-star-classic",
+      "name": "Converse Chuck Taylor All Star Classic",
+      "subcategory": "Casual Shoes",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "vans-vans-old-skool",
+      "name": "Vans Old Skool",
+      "subcategory": "Casual Shoes",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "skechers-skechers-d-lites",
+      "name": "Skechers D Lites",
+      "subcategory": "Casual Shoes",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "nike-nike-dri-fit-miler-running-top",
+      "name": "Nike Dri-FIT Miler Running Top",
+      "subcategory": "Clothing",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "ralph-lauren-ralph-lauren-classic-fit-polo-shirt",
+      "name": "Ralph Lauren Classic Fit Polo Shirt",
+      "subcategory": "Clothing",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "zara-zara-slim-fit-chinos",
+      "name": "Zara Slim Fit Chinos",
+      "subcategory": "Clothing",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "uniqlo-uniqlo-heattech-crew-neck-t-shirt",
+      "name": "Uniqlo Heattech Crew Neck T-Shirt",
+      "subcategory": "Clothing",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "columbia-columbia-silver-ridge-lite-shirt",
+      "name": "Columbia Silver Ridge Lite Shirt",
+      "subcategory": "Clothing",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "the-north-face-the-north-face-borealis-28l",
+      "name": "The North Face Borealis 28L",
+      "subcategory": "Backpacks",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "herschel-herschel-little-america",
+      "name": "Herschel Little America",
+      "subcategory": "Backpacks",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "jansport-jansport-superbreak-one",
+      "name": "JanSport SuperBreak One",
+      "subcategory": "Backpacks",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "adidas-adidas-classic-backpack",
+      "name": "Adidas Classic Backpack",
+      "subcategory": "Backpacks",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "fjallraven-fjallraven-kanken-classic",
+      "name": "Fjallraven Kanken Classic",
+      "subcategory": "Backpacks",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "michael-kors-michael-kors-jet-set-travel-tote",
+      "name": "Michael Kors Jet Set Travel Tote",
+      "subcategory": "Handbags",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "coach-coach-tabby-shoulder-bag-26",
+      "name": "Coach Tabby Shoulder Bag 26",
+      "subcategory": "Handbags",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "kate-spade-kate-spade-sam-icon-tote",
+      "name": "Kate Spade Sam Icon Tote",
+      "subcategory": "Handbags",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "hidesign-hidesign-lina-crossbody",
+      "name": "Hidesign Lina Crossbody",
+      "subcategory": "Handbags",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "fossil-fossil-sydney-satchel",
+      "name": "Fossil Sydney Satchel",
+      "subcategory": "Handbags",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "dyson-dyson-v15-detect-absolute",
+      "name": "Dyson V15 Detect Absolute",
+      "subcategory": "Home Appliances",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "philips-philips-ac1217-air-purifier",
+      "name": "Philips AC1217 Air Purifier",
+      "subcategory": "Home Appliances",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "lg-lg-fhm1408zdl-8kg-front-load",
+      "name": "LG FHM1408ZDL 8kg Front Load",
+      "subcategory": "Home Appliances",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "samsung-samsung-rt34t4513s8-260l-refrigerator",
+      "name": "Samsung RT34T4513S8 260L Refrigerator",
+      "subcategory": "Home Appliances",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "hitachi-hitachi-1-5-ton-5-star-inverter-split-ac",
+      "name": "Hitachi 1.5 Ton 5-Star Inverter Split AC",
+      "subcategory": "Home Appliances",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "eureka-forbes-eureka-forbes-aquaguard-aura-ro-uv-mtds",
+      "name": "Eureka Forbes Aquaguard Aura RO+UV+MTDS",
+      "subcategory": "Home Appliances",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "crompton-crompton-ameo-1200mm-ceiling-fan",
+      "name": "Crompton Ameo 1200mm Ceiling Fan",
+      "subcategory": "Home Appliances",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "eureka-forbes-eureka-forbes-robovac-n-max-robot-vacuum",
+      "name": "Eureka Forbes RoboVac N Max Robot Vacuum",
+      "subcategory": "Home Appliances",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "philips-philips-essential-air-fryer-hd9200",
+      "name": "Philips Essential Air Fryer HD9200",
+      "subcategory": "Kitchen Appliances",
+      "localImages": 1,
+      "issues": []
+    },
+    {
+      "slug": "prestige-prestige-electric-kettle-pkoss-1-7l",
+      "name": "Prestige Electric Kettle PKOSS 1.7L",
+      "subcategory": "Kitchen Appliances",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "morphy-richards-morphy-richards-at400-toastess-toaster",
+      "name": "Morphy Richards AT400 Toastess Toaster",
+      "subcategory": "Kitchen Appliances",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "hawkins-hawkins-contura-hard-anodised-3l",
+      "name": "Hawkins Contura Hard Anodised 3L",
+      "subcategory": "Kitchen Appliances",
+      "localImages": 0,
+      "issues": []
+    },
+    {
+      "slug": "philips-philips-daily-collection-blender-hr2041",
+      "name": "Philips Daily Collection Blender HR2041",
+      "subcategory": "Kitchen Appliances",
+      "localImages": 0,
+      "issues": []
+    }
+  ],
+  "summary": {
+    "total": 150,
+    "passed": 12,
+    "failed": 138
+  }
+}

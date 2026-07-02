@@ -1,0 +1,1062 @@
+{
+  "apple-iphone-15-128gb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/IPhone_15_Vector.svg/330px-IPhone_15_Vector.svg.png",
+    "source": "curated-wiki",
+    "title": "IPhone_15"
+  },
+  "apple-macbook-air-m2-256gb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Apple_M2.jpg/330px-Apple_M2.jpg",
+    "title": "Apple M2",
+    "source": "wikipedia"
+  },
+  "apple-airpods-pro-2nd-gen": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/AirPods_Pro_3_with_case.jpg/330px-AirPods_Pro_3_with_case.jpg",
+    "source": "curated-wiki",
+    "title": "AirPods_Pro"
+  },
+  "apple-ipad-10th-generation": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/IPad_10.png/330px-IPad_10.png",
+    "source": "curated-wiki",
+    "title": "IPad_(10th_generation)"
+  },
+  "apple-apple-watch-series-9": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Apple_Watch_Series_10.jpg/330px-Apple_Watch_Series_10.jpg",
+    "source": "curated-wiki",
+    "title": "Apple_Watch_Series_9"
+  },
+  "samsung-galaxy-s24-256gb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG/330px-Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG",
+    "source": "curated-wiki",
+    "title": "Samsung_Galaxy_S24"
+  },
+  "samsung-galaxy-tab-s9-fe": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Samsung_Galaxy_Tab_S9.png/330px-Samsung_Galaxy_Tab_S9.png",
+    "source": "curated-wiki",
+    "title": "Samsung_Galaxy_Tab_S9"
+  },
+  "samsung-galaxy-buds2-pro": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Samsung_Galaxy_buds.jpg/330px-Samsung_Galaxy_buds.jpg",
+    "title": "Samsung Galaxy Buds series",
+    "source": "wikipedia"
+  },
+  "samsung-55-crystal-4k-tv": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Resolution_of_SD%2C_Full_HD%2C_4K_Ultra_HD_%26_8K_Ultra_HD.svg/330px-Resolution_of_SD%2C_Full_HD%2C_4K_Ultra_HD_%26_8K_Ultra_HD.svg.png",
+    "title": "Ultra-high-definition television",
+    "source": "wikipedia"
+  },
+  "samsung-galaxy-watch6": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Samsung_Galaxy_Watch_6.jpg/330px-Samsung_Galaxy_Watch_6.jpg",
+    "source": "curated-wiki",
+    "title": "Samsung_Galaxy_Watch_6"
+  },
+  "oneplus-oneplus-12r-256gb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/OnePlus_Ace_3_Black.jpg/330px-OnePlus_Ace_3_Black.jpg",
+    "source": "curated-wiki",
+    "title": "OnePlus_12R"
+  },
+  "oneplus-oneplus-buds-3": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Oneplus_Nord_2.jpg/330px-Oneplus_Nord_2.jpg",
+    "title": "OnePlus Nord",
+    "source": "wikipedia"
+  },
+  "oneplus-oneplus-pad-go": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/OnePlus_7_Pro.jpg/330px-OnePlus_7_Pro.jpg",
+    "title": "OnePlus 7",
+    "source": "wikipedia"
+  },
+  "xiaomi-redmi-note-13-pro": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_shop_%E5%B0%8F%E7%B1%B3%E7%B4%85%E7%B1%B3%E5%95%86%E5%BA%97_Xiaomi_Redmi_Store_May_2024_R12S_06.jpg/330px-SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_shop_%E5%B0%8F%E7%B1%B3%E7%B4%85%E7%B1%B3%E5%95%86%E5%BA%97_Xiaomi_Redmi_Store_May_2024_R12S_06.jpg",
+    "source": "curated-wiki",
+    "title": "Redmi_Note_13_Pro"
+  },
+  "xiaomi-mi-tv-4a-43": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Xiaomi_YU7_Emerald_Green_Metallic_01.jpg/330px-Xiaomi_YU7_Emerald_Green_Metallic_01.jpg",
+    "title": "Xiaomi YU7",
+    "source": "wikipedia"
+  },
+  "xiaomi-redmi-watch-4": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Redmi_K60_Screen.jpg/330px-Redmi_K60_Screen.jpg",
+    "title": "Redmi K60",
+    "source": "wikipedia"
+  },
+  "sony-wh-1000xm5-headphones": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/DSEE_logo.png/330px-DSEE_logo.png",
+    "title": "DSEE",
+    "source": "wikipedia"
+  },
+  "sony-alpha-ilce-6400-camera": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/2022-02-17_Sony_alpha_6400_IMG20220217210008.jpg/330px-2022-02-17_Sony_alpha_6400_IMG20220217210008.jpg",
+    "source": "curated-wiki",
+    "title": "Sony_α6400"
+  },
+  "sony-srs-xb43-bluetooth-speaker": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Sony_headquaters_1.jpg/330px-Sony_headquaters_1.jpg",
+    "source": "curated-wiki",
+    "title": "Sony"
+  },
+  "beats-studio-pro-headphones": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Kim_Kardashian_West_2014.jpg/330px-Kim_Kardashian_West_2014.jpg",
+    "title": "Kim Kardashian",
+    "source": "wikipedia"
+  },
+  "beats-fit-pro-earbuds": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/2020-jaybird-logo-black.png/330px-2020-jaybird-logo-black.png",
+    "title": "Jaybird (company)",
+    "source": "wikipedia"
+  },
+  "bose-soundlink-flex-speaker": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Subhas_Chandra_Bose_NRB.jpg/330px-Subhas_Chandra_Bose_NRB.jpg",
+    "title": "Subhas Chandra Bose",
+    "source": "wikipedia"
+  },
+  "jbl-tune-770nc-headphones": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/JBL_logo.svg/330px-JBL_logo.svg.png",
+    "source": "curated-wiki",
+    "title": "JBL"
+  },
+  "jbl-flip-6-bluetooth-speaker": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/JBL_Flip_3_bluetooth_speaker_%28DSCF2653%29.jpg/330px-JBL_Flip_3_bluetooth_speaker_%28DSCF2653%29.jpg",
+    "title": "Wireless speaker",
+    "source": "wikipedia"
+  },
+  "jbl-wave-buds-tws": {
+    "url": "https://live.staticflickr.com/8846/18762843321_fe37f6ae92_b.jpg",
+    "title": "Car Cigarette Powered Dual USB Adapter/Charger DC 12-24V from DealExtreme",
+    "source": "openverse"
+  },
+  "dell-inspiron-15-3530-laptop": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Dell_inspiron.jpg/330px-Dell_inspiron.jpg",
+    "source": "curated-wiki",
+    "title": "Dell_Inspiron"
+  },
+  "hp-pavilion-14-laptop": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/RoboCup_Rescue_arena_map_generated_by_robot_Hector_from_Darmstadt_at_2010_German_open.jpg/330px-RoboCup_Rescue_arena_map_generated_by_robot_Hector_from_Darmstadt_at_2010_German_open.jpg",
+    "title": "HP Pavilion dv5",
+    "source": "wikipedia"
+  },
+  "lenovo-ideapad-slim-3": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Lenovo_IdeaPad_320.jpg/330px-Lenovo_IdeaPad_320.jpg",
+    "source": "curated-wiki",
+    "title": "Lenovo_IdeaPad"
+  },
+  "logitech-mx-master-3s-mouse": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Logitech_Unifying_Receiver_USB.jpg/330px-Logitech_Unifying_Receiver_USB.jpg",
+    "title": "List of Logitech products",
+    "source": "wikipedia"
+  },
+  "logitech-k380-multi-device-keyboard": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Logicool_K380_Japanese_bluetooth_keyboard.jpg",
+    "title": "File:Logicool K380 Japanese bluetooth keyboard.jpg",
+    "source": "openverse"
+  },
+  "logitech-c920-hd-webcam": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Skype_logo_%282019%E2%80%93present%29.svg/330px-Skype_logo_%282019%E2%80%93present%29.svg.png",
+    "title": "Skype",
+    "source": "wikipedia"
+  },
+  "lg-27-ultrafine-monitor": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Apple_Thunderbolt_Display.png/330px-Apple_Thunderbolt_Display.png",
+    "title": "Apple Thunderbolt Display",
+    "source": "wikipedia"
+  },
+  "canon-eos-1500d-dslr-camera": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/The_Canon_EOS_Rebel_T7_%282000D%29_Sitting_on_a_Park_Bench_3_%28cropped%29.jpg/330px-The_Canon_EOS_Rebel_T7_%282000D%29_Sitting_on_a_Park_Bench_3_%28cropped%29.jpg",
+    "source": "curated-wiki",
+    "title": "Canon_EOS_1500D"
+  },
+  "realme-realme-12-pro-5g": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Realme-realme-_logo_box-RGB-01.svg/330px-Realme-realme-_logo_box-RGB-01.svg.png",
+    "title": "Realme X2 Pro",
+    "source": "wikipedia"
+  },
+  "realme-realme-buds-t300": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Logo_of_Huawei_EMUI.png/330px-Logo_of_Huawei_EMUI.png",
+    "title": "EMUI",
+    "source": "wikipedia"
+  },
+  "garmin-forerunner-55-gps-watch": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Forerunner_945_Music.jpg/330px-Forerunner_945_Music.jpg",
+    "title": "Garmin Forerunner",
+    "source": "wikipedia"
+  },
+  "bose-quietcomfort-earbuds-ii": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/191201_Normani_at_93.3_FLZ_Jingle_Ball_%282%29.png/330px-191201_Normani_at_93.3_FLZ_Jingle_Ball_%282%29.png",
+    "title": "Normani",
+    "source": "wikipedia"
+  },
+  "anker-powercore-20000mah-power-bank": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Anker_Store_%E3%82%B5%E3%82%AB%E3%82%A8%E3%83%81%E3%82%AB.jpg/330px-Anker_Store_%E3%82%B5%E3%82%AB%E3%82%A8%E3%83%81%E3%82%AB.jpg",
+    "source": "curated-wiki",
+    "title": "Anker"
+  },
+  "tp-link-archer-ax23-wi-fi-6-router": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Tp_sz.jpg/330px-Tp_sz.jpg",
+    "source": "curated-wiki",
+    "title": "TP-Link"
+  },
+  "sandisk-extreme-1tb-portable-ssd": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Sandisk-HQ.png/330px-Sandisk-HQ.png",
+    "source": "curated-wiki",
+    "title": "SanDisk"
+  },
+  "philips-bt1235-cordless-trimmer": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/2025_Prinses_Irenestraat_59%2C_Asd_%28D%29.jpg/330px-2025_Prinses_Irenestraat_59%2C_Asd_%28D%29.jpg",
+    "source": "curated-wiki",
+    "title": "Philips"
+  },
+  "anker-313-wireless-charger-pad": {
+    "url": "https://live.staticflickr.com/2928/14472901454_2d6d327288_b.jpg",
+    "title": "Anker USB to Gigabit Ethernet",
+    "source": "openverse"
+  },
+  "garmin-venu-3-smartwatch": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/thumb/1/1d/Garmin_2024_logo.svg/330px-Garmin_2024_logo.svg.png",
+    "title": "Garmin",
+    "source": "wikipedia"
+  },
+  "google-pixel-buds-pro": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Pixel_Buds_in_charging_case_with_product_box.jpg/330px-Pixel_Buds_in_charging_case_with_product_box.jpg",
+    "source": "curated-wiki",
+    "title": "Pixel_Buds_Pro"
+  },
+  "razer-blackwidow-v4-keyboard": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Green_mechanical_switch_Razer_keyboard_-_Levi_Loot.jpg",
+    "title": "Green mechanical switch Razer keyboard - Levi Loot",
+    "source": "openverse"
+  },
+  "nike-air-max-270-sneakers": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Nike_Air_Max_1.png/330px-Nike_Air_Max_1.png",
+    "source": "curated-wiki",
+    "title": "Nike_Air_Max_270"
+  },
+  "nike-dri-fit-training-t-shirt": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Nike_Campus%2C_Beaverton_-_DPLA_-_ffa63f1bbaf5cd21aeada3d3978db2b0.jpg/330px-Nike_Campus%2C_Beaverton_-_DPLA_-_ffa63f1bbaf5cd21aeada3d3978db2b0.jpg",
+    "source": "curated-wiki",
+    "title": "Nike,_Inc."
+  },
+  "nike-heritage-backpack": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Rockefeller_Center_Mar_2022_58.jpg/330px-Rockefeller_Center_Mar_2022_58.jpg",
+    "title": "Cole Haan",
+    "source": "wikipedia"
+  },
+  "adidas-ultraboost-22-running-shoes": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Adidas_Ultra_Boost_4_running_shoes.jpeg/330px-Adidas_Ultra_Boost_4_running_shoes.jpeg",
+    "source": "curated-wiki",
+    "title": "Adidas_Ultraboost"
+  },
+  "adidas-essentials-3-stripes-hoodie": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Adidas_2022_logo.svg/330px-Adidas_2022_logo.svg.png",
+    "source": "curated-wiki",
+    "title": "Adidas"
+  },
+  "adidas-classic-baseball-cap": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/New_Era_Cap.png",
+    "title": "New Era Cap Company",
+    "source": "wikipedia"
+  },
+  "puma-softride-enzo-5-sneakers": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/thumb/d/da/Puma_complete_logo.svg/330px-Puma_complete_logo.svg.png",
+    "source": "curated-wiki",
+    "title": "Puma_(brand)"
+  },
+  "puma-graphic-print-t-shirt": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/FC_St._Pauli_logo_%282018%29.svg/330px-FC_St._Pauli_logo_%282018%29.svg.png",
+    "title": "FC St. Pauli",
+    "source": "wikipedia"
+  },
+  "puma-phase-backpack": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/ISTANBUL_DHA_GOZCU1.jpg/330px-ISTANBUL_DHA_GOZCU1.jpg",
+    "title": "Miniature UAV",
+    "source": "wikipedia"
+  },
+  "levis-501-original-fit-jeans": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Levi%27s_Times_Square_NYC_-_May_2026.jpg/330px-Levi%27s_Times_Square_NYC_-_May_2026.jpg",
+    "title": "Levi Strauss & Co.",
+    "source": "wikipedia"
+  },
+  "levis-trucker-denim-jacket": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Riga-12_moped._Fortepan_6735.jpg/330px-Riga-12_moped._Fortepan_6735.jpg",
+    "title": "Jean jacket",
+    "source": "wikipedia"
+  },
+  "levis-classic-logo-t-shirt": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/bb/Howies_logo_1.jpg",
+    "title": "Howies",
+    "source": "wikipedia"
+  },
+  "tommy-hilfiger-slim-fit-formal-shirt": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Tommy_Hilfiger_portrait_2009_-_Tommy_Hilfiger_%28cropped%29.jpg/330px-Tommy_Hilfiger_portrait_2009_-_Tommy_Hilfiger_%28cropped%29.jpg",
+    "source": "curated-wiki",
+    "title": "Tommy_Hilfiger"
+  },
+  "tommy-hilfiger-chinos-trousers": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Columbiaman.jpg/330px-Columbiaman.jpg",
+    "title": "Preppy",
+    "source": "wikipedia"
+  },
+  "tommy-hilfiger-classic-polo-t-shirt": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Snoop_Dogg_%40_D%C3%B8gnvill_2009_07.jpg/330px-Snoop_Dogg_%40_D%C3%B8gnvill_2009_07.jpg",
+    "title": "Hip-hop fashion",
+    "source": "wikipedia"
+  },
+  "calvin-klein-slim-fit-blazer": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Calvin_Klein_2011_Shankbone.JPG/330px-Calvin_Klein_2011_Shankbone.JPG",
+    "source": "curated-wiki",
+    "title": "Calvin_Klein"
+  },
+  "calvin-klein-formal-trousers": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Wrc-l.gif",
+    "title": "Warnaco Group",
+    "source": "wikipedia"
+  },
+  "calvin-klein-casual-check-shirt": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/2014BrazilFashionByVivianFarinazzo.jpg/330px-2014BrazilFashionByVivianFarinazzo.jpg",
+    "title": "2010s in fashion",
+    "source": "wikipedia"
+  },
+  "lacoste-classic-polo-shirt": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Bilbao_-_Tienda_de_Lacoste_en_Gran_V%C3%ADa.jpg/330px-Bilbao_-_Tienda_de_Lacoste_en_Gran_V%C3%ADa.jpg",
+    "source": "curated-wiki",
+    "title": "Lacoste"
+  },
+  "lacoste-cotton-crew-neck-sweater": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Polo_Shirt_Basic_Pattern.png/330px-Polo_Shirt_Basic_Pattern.png",
+    "title": "Polo shirt",
+    "source": "wikipedia"
+  },
+  "lacoste-wool-scarf": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Ull_mohair.jpg/330px-Ull_mohair.jpg",
+    "title": "Mohair",
+    "source": "wikipedia"
+  },
+  "michael-kors-floral-print-dress": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Michael_Kors%2C_Photographed_by_Ed_Kavishe_for_Fashion_Wire_Press.jpg/330px-Michael_Kors%2C_Photographed_by_Ed_Kavishe_for_Fashion_Wire_Press.jpg",
+    "source": "curated-wiki",
+    "title": "Michael_Kors"
+  },
+  "michael-kors-evening-gown": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Black_Christian_Siriano_gown_of_Billy_Porter.jpg/330px-Black_Christian_Siriano_gown_of_Billy_Porter.jpg",
+    "title": "Black Christian Siriano gown of Billy Porter",
+    "source": "wikipedia"
+  },
+  "michael-kors-wide-leg-trousers": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Givency%2C_vestito_corto_e_cappello%2C_indossato_da_audrey_hepburn_in_colazione_da_tiffany%2C_1961.jpg/330px-Givency%2C_vestito_corto_e_cappello%2C_indossato_da_audrey_hepburn_in_colazione_da_tiffany%2C_1961.jpg",
+    "title": "Fashion of Audrey Hepburn",
+    "source": "wikipedia"
+  },
+  "h-m-regular-fit-cotton-t-shirt": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/H%26M-Logo.svg/330px-H%26M-Logo.svg.png",
+    "source": "curated-wiki",
+    "title": "H&M"
+  },
+  "h-m-skinny-high-jeans": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Women_on_holiday_-_Alvor_-_The_Algarve%2C_Portugal_%281469017357%29.jpg/330px-Women_on_holiday_-_Alvor_-_The_Algarve%2C_Portugal_%281469017357%29.jpg",
+    "title": "2000s in fashion",
+    "source": "wikipedia"
+  },
+  "zara-basic-oversized-t-shirt": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Filipino_woman_3.jpg/330px-Filipino_woman_3.jpg",
+    "title": "Fashion and clothing in the Philippines",
+    "source": "wikipedia"
+  },
+  "zara-straight-fit-jeans": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d0/Courteney_Cox_as_Monica_Geller.jpg",
+    "title": "Monica Geller",
+    "source": "wikipedia"
+  },
+  "ray-ban-aviator-classic-sunglasses": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Face_detail%2C_Lt_Mike_Hunter_2_%28cropped%29.jpg/330px-Face_detail%2C_Lt_Mike_Hunter_2_%28cropped%29.jpg",
+    "source": "curated-wiki",
+    "title": "Ray-Ban_Aviator"
+  },
+  "ray-ban-wayfarer-ease-sunglasses": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/1980s_replacement_montage02.PNG/330px-1980s_replacement_montage02.PNG",
+    "title": "1980s",
+    "source": "wikipedia"
+  },
+  "fossil-grant-chronograph-watch": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Fossil_Group.png/330px-Fossil_Group.png",
+    "source": "curated-wiki",
+    "title": "Fossil_Group"
+  },
+  "titan-neo-splash-analog-watch": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/20/Robins_%28DC_Comics_characters%29.png",
+    "title": "Robin (character)",
+    "source": "wikipedia"
+  },
+  "titan-edge-slim-watch": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adam_Copeland_by_Gage_Skidmore.jpg/330px-Adam_Copeland_by_Gage_Skidmore.jpg",
+    "title": "Edge (wrestler)",
+    "source": "wikipedia"
+  },
+  "the-north-face-borealis-backpack-28l": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/115_Boulevard_Saint-Germain%2C_Paris_%2801%29.jpg/330px-115_Boulevard_Saint-Germain%2C_Paris_%2801%29.jpg",
+    "source": "curated-wiki",
+    "title": "The_North_Face"
+  },
+  "the-north-face-resolve-2-rain-jacket": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/de/Blink-182_-_Take_Off_Your_Pants_and_Jacket_cover.jpg",
+    "title": "Take Off Your Pants and Jacket",
+    "source": "wikipedia"
+  },
+  "timberland-premium-6-inch-boots": {
+    "url": "https://live.staticflickr.com/7266/7135938345_487133a08a_b.jpg",
+    "title": "Timberland.",
+    "source": "openverse"
+  },
+  "timberland-cargo-trousers": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Bundesarchiv_Bild_183-N0409-0320%2C_VEB_Bekleidungswerk_%22Steppke%22_G%C3%B6rlitz%2C_Gestaltung_Kinderkonfektion_%28cropped%29.jpg/330px-Bundesarchiv_Bild_183-N0409-0320%2C_VEB_Bekleidungswerk_%22Steppke%22_G%C3%B6rlitz%2C_Gestaltung_Kinderkonfektion_%28cropped%29.jpg",
+    "title": "Fashion design",
+    "source": "wikipedia"
+  },
+  "ralph-lauren-classic-polo-t-shirt": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Gertrude_Rhinelander_Waldo_House_%2851660337406%29.jpg/330px-Gertrude_Rhinelander_Waldo_House_%2851660337406%29.jpg",
+    "source": "curated-wiki",
+    "title": "Ralph_Lauren_Corporation"
+  },
+  "ralph-lauren-genuine-leather-belt": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Sawyer_Henley_shirt.jpg/330px-Sawyer_Henley_shirt.jpg",
+    "title": "Henley shirt",
+    "source": "wikipedia"
+  },
+  "ralph-lauren-bi-fold-leather-wallet": {
+    "url": "https://live.staticflickr.com/5134/5549692988_6b267dcd73_b.jpg",
+    "title": "Polo Sport",
+    "source": "openverse"
+  },
+  "brooks-brothers-slim-fit-dress-shirt": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Camisade_pu%C3%B1o_doble.jpg/330px-Camisade_pu%C3%B1o_doble.jpg",
+    "title": "Dress shirt",
+    "source": "wikipedia"
+  },
+  "brooks-brothers-single-breasted-blazer": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Seersucker-sample2.jpg/330px-Seersucker-sample2.jpg",
+    "title": "Seersucker",
+    "source": "wikipedia"
+  },
+  "brooks-brothers-silk-tie": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/thumb/7/7c/Brooks_Brothers_new_logo.svg/330px-Brooks_Brothers_new_logo.svg.png",
+    "title": "Brooks Brothers",
+    "source": "wikipedia"
+  },
+  "crocs-classic-clog-sandals": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Men%27s_size_10_Sandals.jpg/330px-Men%27s_size_10_Sandals.jpg",
+    "title": "Sandal",
+    "source": "wikipedia"
+  },
+  "clarks-formal-leather-oxford-shoes": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Skor_fr%C3%A5n_1700-_till_1960-talet_-_Nordiska_Museet_-_NMA.0056302.jpg/330px-Skor_fr%C3%A5n_1700-_till_1960-talet_-_Nordiska_Museet_-_NMA.0056302.jpg",
+    "title": "Shoe",
+    "source": "wikipedia"
+  },
+  "prestige-popular-plus-induction-cooktop": {
+    "url": "https://live.staticflickr.com/6092/6996783291_baf2c42177_b.jpg",
+    "title": "Bottling, labelling and packaging",
+    "source": "openverse"
+  },
+  "prestige-deluxe-alpha-outer-lid-cooker": {
+    "url": "https://live.staticflickr.com/7050/7066748287_9a16f2982c_b.jpg",
+    "title": "Lara Bingle",
+    "source": "openverse"
+  },
+  "prestige-electric-kettle-1-7l": {
+    "url": "https://live.staticflickr.com/5468/6920669628_f174617763_b.jpg",
+    "title": "Lara Bingle",
+    "source": "openverse"
+  },
+  "butterfly-ekn-stainless-steel-cooker": {
+    "url": "https://live.staticflickr.com/5780/30324003975_a5e9ff1093_b.jpg",
+    "title": "Police Car Moth (Gnophaela vermiculata) nectaring on a spreading dogbane",
+    "source": "openverse"
+  },
+  "butterfly-jet-turbo-table-fan": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/16/Turbo_FAST_poster.jpg",
+    "title": "Turbo Fast",
+    "source": "wikipedia"
+  },
+  "butterfly-matchless-pro-mixer-grinder": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/%22Butterfly_Pictures_presenting_The_Phantom%27s_Secret%22_ad_in_Moving_Picture_Weekly_%281915-1920%29_%28page_447_crop%29.jpg/330px-%22Butterfly_Pictures_presenting_The_Phantom%27s_Secret%22_ad_in_Moving_Picture_Weekly_%281915-1920%29_%28page_447_crop%29.jpg",
+    "source": "curated-wiki",
+    "title": "Butterfly_(company)"
+  },
+  "philips-daily-collection-blender": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/M%C3%B6tley_Cr%C3%BCe%2C_Sweden_Rock_2012.jpg/330px-M%C3%B6tley_Cr%C3%BCe%2C_Sweden_Rock_2012.jpg",
+    "title": "Mötley Crüe",
+    "source": "wikipedia"
+  },
+  "philips-viva-collection-toaster": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/SLNSW_31753_Balmain_Coal_Mine_for_LJ_Hooker_Ltd.jpg/330px-SLNSW_31753_Balmain_Coal_Mine_for_LJ_Hooker_Ltd.jpg",
+    "title": "List of foreshore industrial sites on Sydney Harbour",
+    "source": "wikipedia"
+  },
+  "philips-essential-air-fryer-hd9200": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Tabletop_convection_oven.jpg/330px-Tabletop_convection_oven.jpg",
+    "source": "curated-wiki",
+    "title": "Air_fryer"
+  },
+  "havells-aqua-plus-water-purifier": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Havells_Logo.svg/330px-Havells_Logo.svg.png",
+    "source": "curated-wiki",
+    "title": "Havells"
+  },
+  "havells-leganza-3-in-1-kettle": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Belgr%C3%A1d_Kai_21%2C_Fassade%2C_2021_Belv%C3%A1ros-Lip%C3%B3tv%C3%A1ros.jpg",
+    "title": "Belgrád Kai 21, Fassade, 2021 Belváros-Lipótváros",
+    "source": "openverse"
+  },
+  "havells-adores-led-table-lamp": {
+    "url": "https://live.staticflickr.com/906/28225144158_c2bd1014e1_b.jpg",
+    "title": "JH Berling Dairy Building, Fairfax, OH",
+    "source": "openverse"
+  },
+  "milton-thermosteel-duo-750ml-bottle": {
+    "url": "https://live.staticflickr.com/3619/3316361353_66bb16447d_b.jpg",
+    "title": "Addams Family Card Game",
+    "source": "openverse"
+  },
+  "milton-stainless-steel-lunch-box-set": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Seagram_Building_%2835098307116%29.jpg/330px-Seagram_Building_%2835098307116%29.jpg",
+    "title": "Seagram Building",
+    "source": "wikipedia"
+  },
+  "milton-aquatic-water-jug-5l": {
+    "url": "https://live.staticflickr.com/3578/3316362073_9383b07fe2_b.jpg",
+    "title": "Addams Family Card Game",
+    "source": "openverse"
+  },
+  "cello-opalware-dinner-set-27-pcs": {
+    "url": "https://live.staticflickr.com/5288/5293353318_0aa069ffb1_b.jpg",
+    "title": "Cello Scroll Pt. 6",
+    "source": "openverse"
+  },
+  "cello-tropic-plastic-containers-set": {
+    "url": "https://live.staticflickr.com/4076/4889786449_67e4f6a7e3_b.jpg",
+    "title": "Cello Scroll Pt. 4 the wrap up",
+    "source": "openverse"
+  },
+  "cello-glass-water-bottle-1l": {
+    "url": "https://live.staticflickr.com/5205/5339869708_1447976c9f_b.jpg",
+    "title": "Scroll Time",
+    "source": "openverse"
+  },
+  "hawkins-contura-pressure-cooker-3l": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/thumb/f/ff/Hawkins_Cookers.svg/330px-Hawkins_Cookers.svg.png",
+    "source": "curated-wiki",
+    "title": "Hawkins_Cookers"
+  },
+  "hawkins-stainless-steel-kettle-1-5l": {
+    "url": "https://live.staticflickr.com/3653/3519501037_c2639750c6_b.jpg",
+    "title": "Decommissioned oilfield equipment, Conroe oil field",
+    "source": "openverse"
+  },
+  "hawkins-tri-ply-cookware-set": {
+    "url": "https://live.staticflickr.com/8301/7798207550_63599d0502_b.jpg",
+    "title": "Country Road Jacket",
+    "source": "openverse"
+  },
+  "borosil-microwave-safe-glass-bowl-set": {
+    "url": "https://live.staticflickr.com/7145/6762166089_b89719e1f5_b.jpg",
+    "title": "DWPF Melter 2 Pours 2,000th Canister",
+    "source": "openverse"
+  },
+  "borosil-glass-storage-jar-set": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Pyrex_1-quart_liquid_measuring_cup_-_DPLA_-_b07e5efc0a37cf693d74b366a3065c72.jpg/330px-Pyrex_1-quart_liquid_measuring_cup_-_DPLA_-_b07e5efc0a37cf693d74b366a3065c72.jpg",
+    "title": "Pyrex",
+    "source": "wikipedia"
+  },
+  "borosil-chef-delight-casserole": {
+    "url": "https://live.staticflickr.com/5592/14964106031_25aa41c66e_b.jpg",
+    "title": "ABS Prints on bare glass",
+    "source": "openverse"
+  },
+  "ikea-frakta-shopping-bag": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/HK_CWB_Park_Lane_basement_shop_IKEA_3_size_Carrier_bags_blue_Dec-2015_DSC.JPG/330px-HK_CWB_Park_Lane_basement_shop_IKEA_3_size_Carrier_bags_blue_Dec-2015_DSC.JPG",
+    "title": "Frakta",
+    "source": "wikipedia"
+  },
+  "ikea-lack-side-table": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/IKEA_Shopping_centre_Sweden.jpg/330px-IKEA_Shopping_centre_Sweden.jpg",
+    "title": "IKEA",
+    "source": "wikipedia"
+  },
+  "ikea-mulig-hanger-set-10": {
+    "url": "https://live.staticflickr.com/3036/3068620639_7c7e837330_b.jpg",
+    "title": "IKEA products",
+    "source": "openverse"
+  },
+  "crompton-ameo-ceiling-fan-1200mm": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Crompton_Greaves_Logo.svg/330px-Crompton_Greaves_Logo.svg.png",
+    "source": "curated-wiki",
+    "title": "Crompton_Greaves"
+  },
+  "crompton-immersion-rod-2000w": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Mule-jenny.jpg",
+    "title": "Mule-jenny",
+    "source": "openverse"
+  },
+  "crompton-tornado-pedestal-fan": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Oldham_town_centre_closeup_from_Hartshead_Pike.jpg/330px-Oldham_town_centre_closeup_from_Hartshead_Pike.jpg",
+    "title": "Oldham",
+    "source": "wikipedia"
+  },
+  "tupperware-modular-mate-container-set": {
+    "url": "https://live.staticflickr.com/1178/1153030782_01ae097080_b.jpg",
+    "title": "Nice Design",
+    "source": "openverse"
+  },
+  "tupperware-aquasafe-water-bottle-2l": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Tupperware_Ultraplus.JPG",
+    "title": "File:Tupperware Ultraplus.JPG",
+    "source": "openverse"
+  },
+  "tupperware-lunch-box-with-bag": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/fd/Gilmore_Guys.jpeg",
+    "title": "Gilmore Guys",
+    "source": "wikipedia"
+  },
+  "amazon-basics-microfiber-bedsheet-king": {
+    "url": "https://live.staticflickr.com/4075/4914923680_8c18051426_b.jpg",
+    "title": "Kindle Browsers: From NetFront to WebKit",
+    "source": "openverse"
+  },
+  "amazon-basics-non-stick-frying-pan-28cm": {
+    "url": "https://live.staticflickr.com/3344/3312065998_ea35580c37.jpg",
+    "title": "Beware a market research company called Toluna (Test & Vote)",
+    "source": "openverse"
+  },
+  "amazon-basics-led-bulb-9w-pack-of-6": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Led-lampa.jpg/330px-Led-lampa.jpg",
+    "source": "curated-wiki",
+    "title": "LED_lamp"
+  },
+  "orient-electric-apex-fan-1200mm": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/thumb/2/25/Orient_Electric.svg/330px-Orient_Electric.svg.png",
+    "source": "curated-wiki",
+    "title": "Orient_Electric"
+  },
+  "orient-electric-led-batten-20w": {
+    "url": "https://live.staticflickr.com/7162/6839006579_a97d5f5614_b.jpg",
+    "title": "VIA EPIA-M910 Mini-ITX Board - Top",
+    "source": "openverse"
+  },
+  "orient-electric-wall-clock-classic": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/1964_Oldsmobile_Ninety_Eight_hardtop_coupe%2C_front_5.19.19.jpg/330px-1964_Oldsmobile_Ninety_Eight_hardtop_coupe%2C_front_5.19.19.jpg",
+    "title": "Oldsmobile 98",
+    "source": "wikipedia"
+  },
+  "corelle-livingware-coffee-mug-set": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/thumb/4/44/Corellebowl.jpg/330px-Corellebowl.jpg",
+    "source": "curated-wiki",
+    "title": "Corelle"
+  },
+  "nike-dri-fit-running-t-shirt": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Under_armour_logo.svg/330px-Under_armour_logo.svg.png",
+    "title": "Under Armour",
+    "source": "wikipedia"
+  },
+  "nike-revolution-6-running-shoes": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/King_Street_Sneak.JPG/330px-King_Street_Sneak.JPG",
+    "title": "Footwear",
+    "source": "wikipedia"
+  },
+  "nike-pro-training-gloves": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/MIZUNO_logo.svg/330px-MIZUNO_logo.svg.png",
+    "title": "Mizuno",
+    "source": "wikipedia"
+  },
+  "adidas-tiro-23-training-pants": {
+    "url": "https://live.staticflickr.com/3267/2710271955_ba1e02baa4_b.jpg",
+    "title": "Adidas-Product line",
+    "source": "openverse"
+  },
+  "adidas-tango-rosario-football": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adidas_Tango.jpg/330px-Adidas_Tango.jpg",
+    "source": "curated-wiki",
+    "title": "Adidas_Tango"
+  },
+  "adidas-yoga-mat-5mm": {
+    "url": "https://live.staticflickr.com/6129/6006072555_bc9df0e27b_b.jpg",
+    "title": "Sisters United",
+    "source": "openverse"
+  },
+  "decathlon-domyos-yoga-mat-8mm": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Men_decathlon_PV_French_Athletics_Championships_2013_t142927.jpg/330px-Men_decathlon_PV_French_Athletics_Championships_2013_t142927.jpg",
+    "source": "curated-wiki",
+    "title": "Decathlon"
+  },
+  "decathlon-artengo-badminton-racket": {
+    "url": "https://live.staticflickr.com/3430/3994217069_f316d600ea_b.jpg",
+    "title": "Efficient kitchen",
+    "source": "openverse"
+  },
+  "decathlon-kipsta-f500-football": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/IMG-20220419-WA0009.jpg",
+    "title": "IMG-20220419-WA0009",
+    "source": "openverse"
+  },
+  "decathlon-rockrider-st100-mountain-bike": {
+    "url": "https://cdn.thingiverse.com/assets/39/10/7c/37/80/large_display_ADAPTOR_SUBEA_Standard_Medical_Oxygen_Tubing_Datex-Ohmeda.png",
+    "title": "SUBEA Adaptor for 3PR Standard Oxygen Tubing COVID-19",
+    "source": "openverse"
+  },
+  "yonex-muscle-power-29-badminton-racket": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Peter_Gade_%28portrait%29.jpg",
+    "title": "Peter Gade",
+    "source": "wikipedia"
+  },
+  "yonex-mavis-350-shuttlecock-pack-of-6": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Yonex_products_athleticsB.jpg",
+    "title": "Yonex products athleticsB",
+    "source": "openverse"
+  },
+  "yonex-super-grap-overgrip-pack-of-3": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/UVDistressedFlexMoldedFoam800x600.png/330px-UVDistressedFlexMoldedFoam800x600.png",
+    "title": "List of polyurethane applications",
+    "source": "wikipedia"
+  },
+  "wilson-ncaa-official-football-size-5": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Wilson_logo.svg/330px-Wilson_logo.svg.png",
+    "source": "curated-wiki",
+    "title": "Wilson_Sporting_Goods"
+  },
+  "wilson-championship-tennis-balls-pack-of-3": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Closeup_of_a_tennis_ball_%282%29.jpg/330px-Closeup_of_a_tennis_ball_%282%29.jpg",
+    "title": "Tennis ball",
+    "source": "wikipedia"
+  },
+  "wilson-rush-pro-ace-tennis-shoes": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/A%27ja_Wilson_%2853756794398%29_%28cropped%29.jpg/330px-A%27ja_Wilson_%2853756794398%29_%28cropped%29.jpg",
+    "title": "A'ja Wilson",
+    "source": "wikipedia"
+  },
+  "spalding-nba-official-basketball": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Spalding_logo.svg/330px-Spalding_logo.svg.png",
+    "source": "curated-wiki",
+    "title": "Spalding_(company)"
+  },
+  "spalding-volleyball-size-5": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Spalding_university.jpg/330px-Spalding_university.jpg",
+    "title": "Spalding University",
+    "source": "wikipedia"
+  },
+  "spalding-speed-jump-rope": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Buildering_On_Doran_Bridge.jpg",
+    "title": "Buildering",
+    "source": "wikipedia"
+  },
+  "nike-resistance-bands-set": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Nike_FuelBand.jpg/330px-Nike_FuelBand.jpg",
+    "title": "Nike+ FuelBand",
+    "source": "wikipedia"
+  },
+  "nike-pro-wrist-wraps": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Jim_Furyk_Ryder_Cup_2025-147_%28cropped%29.jpg/330px-Jim_Furyk_Ryder_Cup_2025-147_%28cropped%29.jpg",
+    "title": "Jim Furyk",
+    "source": "wikipedia"
+  },
+  "nike-ultimate-training-gloves": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/02-09JUL2019_CNGB_USO_Tour_2019_190705-F-WH816-1016_%2848531457487%29_%28cropped%29.jpg/330px-02-09JUL2019_CNGB_USO_Tour_2019_190705-F-WH816-1016_%2848531457487%29_%28cropped%29.jpg",
+    "title": "Rampage Jackson",
+    "source": "wikipedia"
+  },
+  "adidas-adjustable-dumbbells-5kg-pair": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/TwoDumbbells.JPG/330px-TwoDumbbells.JPG",
+    "source": "curated-wiki",
+    "title": "Dumbbell"
+  },
+  "adidas-anti-burst-gym-ball-65cm": {
+    "url": "https://live.staticflickr.com/7378/9222360313_425e355681_b.jpg",
+    "title": "Adidas Mi Coach",
+    "source": "openverse"
+  },
+  "sg-cricket-bat-kashmir-willow": {
+    "url": "https://live.staticflickr.com/5542/9064464589_4335dd7e4e_b.jpg",
+    "title": "SG Productions",
+    "source": "openverse"
+  },
+  "sg-cricket-helmet": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Cricket-ball-red-madeinaustralia.jpg/330px-Cricket-ball-red-madeinaustralia.jpg",
+    "title": "Cricket ball",
+    "source": "wikipedia"
+  },
+  "sg-cricket-gloves-pair": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/dd/Sanspareils_Greenlands_logo.png",
+    "title": "Sanspareils Greenlands",
+    "source": "wikipedia"
+  },
+  "reebok-crossfit-nano-training-shoes": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Reebok_Nano_2.0.jpg/330px-Reebok_Nano_2.0.jpg",
+    "source": "curated-wiki",
+    "title": "Reebok_Nano"
+  },
+  "reebok-workout-ready-t-shirt": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Stefi_Cohen_at_Arnold_Classic_Australia%2C_headshot.jpg/330px-Stefi_Cohen_at_Arnold_Classic_Australia%2C_headshot.jpg",
+    "title": "Stefi Cohen",
+    "source": "wikipedia"
+  },
+  "under-armour-tech-2-0-t-shirt": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/MultiCam_IOTV.jpg/330px-MultiCam_IOTV.jpg",
+    "title": "Bulletproof vest",
+    "source": "wikipedia"
+  },
+  "under-armour-hustle-5-0-backpack": {
+    "url": "https://live.staticflickr.com/7419/8717630365_77313bbfb7_b.jpg",
+    "title": "Dedication to the Great Victory Day. Soviet Self Propelled Tank Destroer SU-100. 1944-45. Ко дню Великой Победы. Советская Самоходка СУ-100.",
+    "source": "openverse"
+  },
+  "puma-cricket-square-shorts": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/23/Pullet_surprise.jpg",
+    "title": "Pullet Surprise",
+    "source": "wikipedia"
+  },
+  "new-balance-cricket-bat-english-willow": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Cricket_terminology_-_Punch_cartoon_-_Project_Gutenberg_eText_17596.png/330px-Cricket_terminology_-_Punch_cartoon_-_Project_Gutenberg_eText_17596.png",
+    "title": "Glossary of cricket terms",
+    "source": "wikipedia"
+  },
+  "new-balance-442-team-football-size-5": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/New_Balance_logo.svg/330px-New_Balance_logo.svg.png",
+    "source": "curated-wiki",
+    "title": "New_Balance"
+  },
+  "bowflex-treadmill-series-7": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/A_Peloton_retail_store_at_The_Summit_mall_in_Birmingham%2C_Alabama.jpg/330px-A_Peloton_retail_store_at_The_Summit_mall_in_Birmingham%2C_Alabama.jpg",
+    "title": "Peloton Interactive",
+    "source": "wikipedia"
+  },
+  "trx-home2-system-suspension-trainer": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/TRX-2.jpg/330px-TRX-2.jpg",
+    "source": "curated-wiki",
+    "title": "TRX_System"
+  },
+  "trx-speed-jump-rope": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/US_Navy_100623-N-1688B-190_Moral_Welfare_and_Recreation_fitness_instructors_motivated_Sailors_from_the_guided-missile_cruiser_USS_Monterey_%28CG_61%29_during_the_commissioning_of_the_Navy_Operational_Fitness_and_Fueling_System_%28NOF.jpg/330px-thumbnail.jpg",
+    "title": "Outline of exercise",
+    "source": "wikipedia"
+  },
+  "trx-core-training-belt": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/41392_2020_345_Fig4_HTML.webp",
+    "title": "41392 2020 345 Fig4 HTML",
+    "source": "openverse"
+  },
+  "nordictrack-commercial-exercise-bike": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/President_Ma_Ying-jeou_and_Minister_of_Economic_Affairs_Shih_Yen-shiang_visiting_the_heads_of_Johnson_Health_Tech_Co._20100815.jpg/330px-President_Ma_Ying-jeou_and_Minister_of_Economic_Affairs_Shih_Yen-shiang_visiting_the_heads_of_Johnson_Health_Tech_Co._20100815.jpg",
+    "title": "Johnson Health Tech",
+    "source": "wikipedia"
+  },
+  "nordictrack-push-up-bars-pair": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Palantir_1_2018-09-06.jpg/330px-Palantir_1_2018-09-06.jpg",
+    "title": "Palantir",
+    "source": "wikipedia"
+  },
+  "nordictrack-hand-grip-strengthener": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/War_in_Sudan_%282023%29.svg/330px-War_in_Sudan_%282023%29.svg.png",
+    "title": "Sudanese civil war (2023–present)",
+    "source": "wikipedia"
+  },
+  "nike-pro-hyperwarm-tights": {
+    "url": "https://live.staticflickr.com/4062/4391975246_be637aa70a_b.jpg",
+    "title": "NIKE Court Tradion V2",
+    "source": "openverse"
+  },
+  "penguin-atomic-habits-james-clear": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/28/Atomic_Habits_book_cover.jpg",
+    "source": "curated-wiki",
+    "title": "Atomic_Habits"
+  },
+  "penguin-the-psychology-of-money": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/20/The_Psychology_of_Money_cover.jpg",
+    "source": "curated-wiki",
+    "title": "The_Psychology_of_Money"
+  },
+  "penguin-ikigai-the-japanese-secret": {
+    "url": "https://live.staticflickr.com/184/434627557_1c08edceee_b.jpg",
+    "title": "Mirror Self-Recognition",
+    "source": "openverse"
+  },
+  "oxford-advanced-learner-dictionary": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Oxford_Advanced_Learner%27s_Dictionary_of_Current_English.jpg/330px-Oxford_Advanced_Learner%27s_Dictionary_of_Current_English.jpg",
+    "source": "curated-wiki",
+    "title": "Oxford_Advanced_Learner's_Dictionary"
+  },
+  "oxford-a4-spiral-notebook-pack-of-5": {
+    "url": "https://live.staticflickr.com/7853/46741859721_9bfe36385a_b.jpg",
+    "title": "Oxford products Ducati corsa 888 , Ex Dunlop / Hizzy .",
+    "source": "openverse"
+  },
+  "oxford-exam-pad-a4-ruled-pack-of-6": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Blank_map_of_Canada.svg/330px-Blank_map_of_Canada.svg.png",
+    "title": "Canadian English",
+    "source": "wikipedia"
+  },
+  "staedtler-premium-notebook-a4-pack-of-6": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/thumb/7/75/Staedtler_logo_%28stacked%29.svg/330px-Staedtler_logo_%28stacked%29.svg.png",
+    "source": "curated-wiki",
+    "title": "Staedtler"
+  },
+  "staedtler-drawing-book-a4-pack-of-4": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Staedtler_Noris_products.jpg",
+    "title": "Staedtler Noris products",
+    "source": "openverse"
+  },
+  "staedtler-mars-micro-mechanical-pencil": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Staedtler_Mars_Micro_0.7.jpg",
+    "title": "Staedtler Mars Micro 0.7",
+    "source": "openverse"
+  },
+  "staedtler-oil-pastel-colors-36-shades": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Colouring_pencils.jpg/330px-Colouring_pencils.jpg",
+    "title": "Colored pencil",
+    "source": "wikipedia"
+  },
+  "moleskine-classic-notebook-a5": {
+    "url": "https://live.staticflickr.com/3076/3178779433_8f95ac69e6_b.jpg",
+    "title": "Lots of Moleskine Products",
+    "source": "openverse"
+  },
+  "moleskine-spiral-notebook-a4-pack-of-3": {
+    "url": "https://live.staticflickr.com/8/11220515_b6460f000a.jpg",
+    "title": "Moleskine + muji = power",
+    "source": "openverse"
+  },
+  "moleskine-sketch-pad-a4": {
+    "url": "https://live.staticflickr.com/5049/5317143829_d55595bbf3_b.jpg",
+    "title": "Hard at work at my standing 'desk'",
+    "source": "openverse"
+  },
+  "pearson-indian-economy-ramesh-singh": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/R16f3ncq53gc1.jpg/330px-R16f3ncq53gc1.jpg",
+    "source": "curated-wiki",
+    "title": "Indian_economy"
+  },
+  "pearson-modern-india-bipin-chandra": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/North_Gateway_-_Rear_Side_-_Stupa_1_-_Sanchi_Hill_2013-02-21_4480-4481.JPG/330px-North_Gateway_-_Rear_Side_-_Stupa_1_-_Sanchi_Hill_2013-02-21_4480-4481.JPG",
+    "title": "History of India",
+    "source": "wikipedia"
+  },
+  "mcgraw-hill-data-structures-in-c-tanenbaum": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Internet_map_1024.jpg/330px-Internet_map_1024.jpg",
+    "title": "Computer network",
+    "source": "wikipedia"
+  },
+  "mcgraw-hill-operating-system-concepts": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/55_Water_Street_and_north_wing.jpg/330px-55_Water_Street_and_north_wing.jpg",
+    "title": "S&P Global",
+    "source": "wikipedia"
+  },
+  "wiley-clean-code-robert-martin": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Robert_C._Martin_surrounded_by_computers_%28cropped%29.jpg/330px-Robert_C._Martin_surrounded_by_computers_%28cropped%29.jpg",
+    "source": "curated-wiki",
+    "title": "Clean_Code"
+  },
+  "wiley-system-design-interview-vol-1": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/BernieDekoven.jpg/330px-BernieDekoven.jpg",
+    "title": "Bernie De Koven",
+    "source": "wikipedia"
+  },
+  "barrons-sat-math-workbook": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Primes-vs-composites.svg/330px-Primes-vs-composites.svg.png",
+    "title": "Prime number",
+    "source": "wikipedia"
+  },
+  "barrons-ap-world-history-guide": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Champs-des-Roseaux-TT1-Sennedjem.jpg/330px-Champs-des-Roseaux-TT1-Sennedjem.jpg",
+    "title": "River valley civilization",
+    "source": "wikipedia"
+  },
+  "barrons-gre-reasoning-workbook": {
+    "url": "https://live.staticflickr.com/2090/2164801709_c630807494_b.jpg",
+    "title": "Streaming Media West",
+    "source": "openverse"
+  },
+  "crayola-dust-free-eraser-pack-of-20": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/thumb/d/db/Crayola_current_logo.svg/330px-Crayola_current_logo.svg.png",
+    "source": "curated-wiki",
+    "title": "Crayola"
+  },
+  "crayola-colored-pencils-24-pack": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Crayola1.jpg/330px-Crayola1.jpg",
+    "title": "List of Crayola crayon colors",
+    "source": "wikipedia"
+  },
+  "faber-castell-artist-brush-pen-set-12": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Rapidografi_Staedtler.JPG/330px-Rapidografi_Staedtler.JPG",
+    "title": "Technical pen",
+    "source": "wikipedia"
+  },
+  "faber-castell-goldfaber-color-pencil-36": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Stein_Faber-Castell.jpg/330px-Stein_Faber-Castell.jpg",
+    "source": "curated-wiki",
+    "title": "Faber-Castell"
+  },
+  "faber-castell-mechanical-pencil-0-5mm-tk-fine": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Crayons_Faber-Castell_production.JPG",
+    "title": "Crayons Faber-Castell production",
+    "source": "openverse"
+  },
+  "cello-correction-pen-pack-of-5": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Spelling_Correction_Example.jpg/330px-Spelling_Correction_Example.jpg",
+    "title": "Correction fluid",
+    "source": "wikipedia"
+  },
+  "post-it-sticky-notes-3x3-pack-of-12": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Post-it-2020.svg/330px-Post-it-2020.svg.png",
+    "source": "curated-wiki",
+    "title": "Post-it_note"
+  },
+  "post-it-page-markers-pack-of-5": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Cumberland_258.jpg/330px-Cumberland_258.jpg",
+    "title": "Milestone",
+    "source": "wikipedia"
+  },
+  "staples-desk-organizer-bamboo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Staples_store.JPG/330px-Staples_store.JPG",
+    "source": "curated-wiki",
+    "title": "Staples_Inc."
+  },
+  "amazon-basics-expanding-file-folder-a4": {
+    "url": "https://live.staticflickr.com/2781/4398070128_d7231b3d41_b.jpg",
+    "title": "Basic guitar toolkit",
+    "source": "openverse"
+  },
+  "casio-fx-991ex-scientific-calculator": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Casio_HQ2.jpg/330px-Casio_HQ2.jpg",
+    "title": "Casio",
+    "source": "wikipedia"
+  },
+  "casio-mj-120d-desktop-calculator": {
+    "url": "https://live.staticflickr.com/65535/48624866642_c07404ac5c_b.jpg",
+    "title": "The Yodobashi store dominates Akihabara and this girl is seen ere promoting Casio products",
+    "source": "openverse"
+  },
+  "texas-instruments-ba-ii-plus-calculator": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/TI-BA-II-Plus-9978.jpg/330px-TI-BA-II-Plus-9978.jpg",
+    "title": "Texas Instruments Business Analyst",
+    "source": "wikipedia"
+  },
+  "expo-dry-erase-whiteboard-3x2-feet": {
+    "url": "https://live.staticflickr.com/8115/8640552285_8585ae8452_b.jpg",
+    "title": "Telepresence Robots @ Cool Product Expo",
+    "source": "openverse"
+  },
+  "expo-dry-erase-marker-set-12-colors": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/New_York_Yankees_Primary_Logo.svg/330px-New_York_Yankees_Primary_Logo.svg.png",
+    "title": "New York Yankees",
+    "source": "wikipedia"
+  },
+  "pilot-v7-liquid-ink-roller-pen-pack-of-5": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Pilot-hankyuhanshin_green_bldg.jpg/330px-Pilot-hankyuhanshin_green_bldg.jpg",
+    "source": "curated-wiki",
+    "title": "Pilot_(pen_company)"
+  },
+  "pilot-frixion-clicker-erasable-pen-3-pack": {
+    "url": "https://live.staticflickr.com/4100/4900843278_405037cebd_b.jpg",
+    "title": "Airfix Islander pieces & travelling work space, annotated, at the registration table, the day before the contest.",
+    "source": "openverse"
+  },
+  "bic-cristal-ball-pen-pack-of-10": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/03-BICcristal2008-03-26.jpg/330px-03-BICcristal2008-03-26.jpg",
+    "source": "curated-wiki",
+    "title": "Bic_Cristal"
+  }
+}

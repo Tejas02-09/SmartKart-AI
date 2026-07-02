@@ -1,0 +1,1577 @@
+{
+  "apple-iphone-15-128gb": {
+    "path": "/products/photos/apple-iphone-15-128gb.svg",
+    "brand": "Apple",
+    "name": "iPhone 15 (128GB)",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "apple-macbook-air-m2-256gb": {
+    "path": "/products/photos/apple-macbook-air-m2-256gb.svg",
+    "brand": "Apple",
+    "name": "MacBook Air M2 (256GB)",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "apple-airpods-pro-2nd-gen": {
+    "path": "/products/photos/apple-airpods-pro-2nd-gen.svg",
+    "brand": "Apple",
+    "name": "AirPods Pro (2nd Gen)",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "apple-ipad-10th-generation": {
+    "path": "/products/photos/apple-ipad-10th-generation.svg",
+    "brand": "Apple",
+    "name": "iPad 10th Generation",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "apple-apple-watch-series-9": {
+    "path": "/products/photos/apple-apple-watch-series-9.svg",
+    "brand": "Apple",
+    "name": "Apple Watch Series 9",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "samsung-galaxy-s24-256gb": {
+    "path": "/products/photos/samsung-galaxy-s24-256gb.svg",
+    "brand": "Samsung",
+    "name": "Galaxy S24 (256GB)",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "samsung-galaxy-tab-s9-fe": {
+    "path": "/products/photos/samsung-galaxy-tab-s9-fe.svg",
+    "brand": "Samsung",
+    "name": "Galaxy Tab S9 FE",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "samsung-galaxy-buds2-pro": {
+    "path": "/products/photos/samsung-galaxy-buds2-pro.svg",
+    "brand": "Samsung",
+    "name": "Galaxy Buds2 Pro",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "samsung-55-crystal-4k-tv": {
+    "path": "/products/photos/samsung-55-crystal-4k-tv.svg",
+    "brand": "Samsung",
+    "name": "55\" Crystal 4K TV",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "samsung-galaxy-watch6": {
+    "path": "/products/photos/samsung-galaxy-watch6.svg",
+    "brand": "Samsung",
+    "name": "Galaxy Watch6",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "oneplus-oneplus-12r-256gb": {
+    "path": "/products/photos/oneplus-oneplus-12r-256gb.svg",
+    "brand": "OnePlus",
+    "name": "OnePlus 12R (256GB)",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "oneplus-oneplus-buds-3": {
+    "path": "/products/photos/oneplus-oneplus-buds-3.svg",
+    "brand": "OnePlus",
+    "name": "OnePlus Buds 3",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "oneplus-oneplus-pad-go": {
+    "path": "/products/photos/oneplus-oneplus-pad-go.svg",
+    "brand": "OnePlus",
+    "name": "OnePlus Pad Go",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "xiaomi-redmi-note-13-pro": {
+    "path": "/products/photos/xiaomi-redmi-note-13-pro.svg",
+    "brand": "Xiaomi",
+    "name": "Redmi Note 13 Pro+",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "xiaomi-mi-tv-4a-43": {
+    "path": "/products/photos/xiaomi-mi-tv-4a-43.svg",
+    "brand": "Xiaomi",
+    "name": "Mi TV 4A 43\"",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "xiaomi-redmi-watch-4": {
+    "path": "/products/photos/xiaomi-redmi-watch-4.svg",
+    "brand": "Xiaomi",
+    "name": "Redmi Watch 4",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "sony-wh-1000xm5-headphones": {
+    "path": "/products/photos/sony-wh-1000xm5-headphones.svg",
+    "brand": "Sony",
+    "name": "WH-1000XM5 Headphones",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "sony-alpha-ilce-6400-camera": {
+    "path": "/products/photos/sony-alpha-ilce-6400-camera.svg",
+    "brand": "Sony",
+    "name": "Alpha ILCE-6400 Camera",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "sony-srs-xb43-bluetooth-speaker": {
+    "path": "/products/photos/sony-srs-xb43-bluetooth-speaker.svg",
+    "brand": "Sony",
+    "name": "SRS-XB43 Bluetooth Speaker",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "beats-studio-pro-headphones": {
+    "path": "/products/photos/beats-studio-pro-headphones.svg",
+    "brand": "Beats",
+    "name": "Studio Pro Headphones",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "beats-fit-pro-earbuds": {
+    "path": "/products/photos/beats-fit-pro-earbuds.svg",
+    "brand": "Beats",
+    "name": "Fit Pro Earbuds",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "bose-soundlink-flex-speaker": {
+    "path": "/products/photos/bose-soundlink-flex-speaker.svg",
+    "brand": "Bose",
+    "name": "SoundLink Flex Speaker",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "jbl-tune-770nc-headphones": {
+    "path": "/products/photos/jbl-tune-770nc-headphones.svg",
+    "brand": "JBL",
+    "name": "Tune 770NC Headphones",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "jbl-flip-6-bluetooth-speaker": {
+    "path": "/products/photos/jbl-flip-6-bluetooth-speaker.svg",
+    "brand": "JBL",
+    "name": "Flip 6 Bluetooth Speaker",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "jbl-wave-buds-tws": {
+    "path": "/products/photos/jbl-wave-buds-tws.svg",
+    "brand": "JBL",
+    "name": "Wave Buds TWS",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "dell-inspiron-15-3530-laptop": {
+    "path": "/products/photos/dell-inspiron-15-3530-laptop.svg",
+    "brand": "Dell",
+    "name": "Inspiron 15 3530 Laptop",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "hp-pavilion-14-laptop": {
+    "path": "/products/photos/hp-pavilion-14-laptop.jpg",
+    "brand": "HP",
+    "name": "Pavilion 14 Laptop",
+    "category": "Electronics",
+    "source": "openverse"
+  },
+  "lenovo-ideapad-slim-3": {
+    "path": "/products/photos/lenovo-ideapad-slim-3.svg",
+    "brand": "Lenovo",
+    "name": "IdeaPad Slim 3",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "logitech-mx-master-3s-mouse": {
+    "path": "/products/photos/logitech-mx-master-3s-mouse.svg",
+    "brand": "Logitech",
+    "name": "MX Master 3S Mouse",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "logitech-k380-multi-device-keyboard": {
+    "path": "/products/photos/logitech-k380-multi-device-keyboard.svg",
+    "brand": "Logitech",
+    "name": "K380 Multi-Device Keyboard",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "logitech-c920-hd-webcam": {
+    "path": "/products/photos/logitech-c920-hd-webcam.svg",
+    "brand": "Logitech",
+    "name": "C920 HD Webcam",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "lg-27-ultrafine-monitor": {
+    "path": "/products/photos/lg-27-ultrafine-monitor.svg",
+    "brand": "LG",
+    "name": "27\" UltraFine Monitor",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "canon-eos-1500d-dslr-camera": {
+    "path": "/products/photos/canon-eos-1500d-dslr-camera.svg",
+    "brand": "Canon",
+    "name": "EOS 1500D DSLR Camera",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "realme-realme-12-pro-5g": {
+    "path": "/products/photos/realme-realme-12-pro-5g.svg",
+    "brand": "Realme",
+    "name": "Realme 12 Pro+ 5G",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "realme-realme-buds-t300": {
+    "path": "/products/photos/realme-realme-buds-t300.svg",
+    "brand": "Realme",
+    "name": "Realme Buds T300",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "garmin-forerunner-55-gps-watch": {
+    "path": "/products/photos/garmin-forerunner-55-gps-watch.svg",
+    "brand": "Garmin",
+    "name": "Forerunner 55 GPS Watch",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "bose-quietcomfort-earbuds-ii": {
+    "path": "/products/photos/bose-quietcomfort-earbuds-ii.svg",
+    "brand": "Bose",
+    "name": "QuietComfort Earbuds II",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "anker-powercore-20000mah-power-bank": {
+    "path": "/products/photos/anker-powercore-20000mah-power-bank.svg",
+    "brand": "Anker",
+    "name": "PowerCore 20000mAh Power Bank",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "tp-link-archer-ax23-wi-fi-6-router": {
+    "path": "/products/photos/tp-link-archer-ax23-wi-fi-6-router.svg",
+    "brand": "TP-Link",
+    "name": "Archer AX23 Wi-Fi 6 Router",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "sandisk-extreme-1tb-portable-ssd": {
+    "path": "/products/photos/sandisk-extreme-1tb-portable-ssd.svg",
+    "brand": "SanDisk",
+    "name": "Extreme 1TB Portable SSD",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "philips-bt1235-cordless-trimmer": {
+    "path": "/products/photos/philips-bt1235-cordless-trimmer.svg",
+    "brand": "Philips",
+    "name": "BT1235 Cordless Trimmer",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "anker-313-wireless-charger-pad": {
+    "path": "/products/photos/anker-313-wireless-charger-pad.svg",
+    "brand": "Anker",
+    "name": "313 Wireless Charger Pad",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "garmin-venu-3-smartwatch": {
+    "path": "/products/photos/garmin-venu-3-smartwatch.svg",
+    "brand": "Garmin",
+    "name": "Venu 3 Smartwatch",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "google-pixel-buds-pro": {
+    "path": "/products/photos/google-pixel-buds-pro.svg",
+    "brand": "Google",
+    "name": "Pixel Buds Pro",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "razer-blackwidow-v4-keyboard": {
+    "path": "/products/photos/razer-blackwidow-v4-keyboard.svg",
+    "brand": "Razer",
+    "name": "BlackWidow V4 Keyboard",
+    "category": "Electronics",
+    "source": "generated-svg"
+  },
+  "nike-air-max-270-sneakers": {
+    "path": "/products/photos/nike-air-max-270-sneakers.svg",
+    "brand": "Nike",
+    "name": "Air Max 270 Sneakers",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "nike-dri-fit-training-t-shirt": {
+    "path": "/products/photos/nike-dri-fit-training-t-shirt.svg",
+    "brand": "Nike",
+    "name": "Dri-FIT Training T-Shirt",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "nike-heritage-backpack": {
+    "path": "/products/photos/nike-heritage-backpack.svg",
+    "brand": "Nike",
+    "name": "Heritage Backpack",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "adidas-ultraboost-22-running-shoes": {
+    "path": "/products/photos/adidas-ultraboost-22-running-shoes.svg",
+    "brand": "Adidas",
+    "name": "Ultraboost 22 Running Shoes",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "adidas-essentials-3-stripes-hoodie": {
+    "path": "/products/photos/adidas-essentials-3-stripes-hoodie.svg",
+    "brand": "Adidas",
+    "name": "Essentials 3-Stripes Hoodie",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "adidas-classic-baseball-cap": {
+    "path": "/products/photos/adidas-classic-baseball-cap.svg",
+    "brand": "Adidas",
+    "name": "Classic Baseball Cap",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "puma-softride-enzo-5-sneakers": {
+    "path": "/products/photos/puma-softride-enzo-5-sneakers.svg",
+    "brand": "Puma",
+    "name": "Softride Enzo 5 Sneakers",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "puma-graphic-print-t-shirt": {
+    "path": "/products/photos/puma-graphic-print-t-shirt.svg",
+    "brand": "Puma",
+    "name": "Graphic Print T-Shirt",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "puma-phase-backpack": {
+    "path": "/products/photos/puma-phase-backpack.svg",
+    "brand": "Puma",
+    "name": "Phase Backpack",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "levis-501-original-fit-jeans": {
+    "path": "/products/photos/levis-501-original-fit-jeans.svg",
+    "brand": "Levi's",
+    "name": "501 Original Fit Jeans",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "levis-trucker-denim-jacket": {
+    "path": "/products/photos/levis-trucker-denim-jacket.jpg",
+    "brand": "Levi's",
+    "name": "Trucker Denim Jacket",
+    "category": "Fashion",
+    "source": "openverse"
+  },
+  "levis-classic-logo-t-shirt": {
+    "path": "/products/photos/levis-classic-logo-t-shirt.svg",
+    "brand": "Levi's",
+    "name": "Classic Logo T-Shirt",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "tommy-hilfiger-slim-fit-formal-shirt": {
+    "path": "/products/photos/tommy-hilfiger-slim-fit-formal-shirt.svg",
+    "brand": "Tommy Hilfiger",
+    "name": "Slim Fit Formal Shirt",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "tommy-hilfiger-chinos-trousers": {
+    "path": "/products/photos/tommy-hilfiger-chinos-trousers.svg",
+    "brand": "Tommy Hilfiger",
+    "name": "Chinos Trousers",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "tommy-hilfiger-classic-polo-t-shirt": {
+    "path": "/products/photos/tommy-hilfiger-classic-polo-t-shirt.svg",
+    "brand": "Tommy Hilfiger",
+    "name": "Classic Polo T-Shirt",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "calvin-klein-slim-fit-blazer": {
+    "path": "/products/photos/calvin-klein-slim-fit-blazer.svg",
+    "brand": "Calvin Klein",
+    "name": "Slim Fit Blazer",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "calvin-klein-formal-trousers": {
+    "path": "/products/photos/calvin-klein-formal-trousers.svg",
+    "brand": "Calvin Klein",
+    "name": "Formal Trousers",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "calvin-klein-casual-check-shirt": {
+    "path": "/products/photos/calvin-klein-casual-check-shirt.svg",
+    "brand": "Calvin Klein",
+    "name": "Casual Check Shirt",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "lacoste-classic-polo-shirt": {
+    "path": "/products/photos/lacoste-classic-polo-shirt.svg",
+    "brand": "Lacoste",
+    "name": "Classic Polo Shirt",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "lacoste-cotton-crew-neck-sweater": {
+    "path": "/products/photos/lacoste-cotton-crew-neck-sweater.svg",
+    "brand": "Lacoste",
+    "name": "Cotton Crew Neck Sweater",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "lacoste-wool-scarf": {
+    "path": "/products/photos/lacoste-wool-scarf.svg",
+    "brand": "Lacoste",
+    "name": "Wool Scarf",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "michael-kors-floral-print-dress": {
+    "path": "/products/photos/michael-kors-floral-print-dress.svg",
+    "brand": "Michael Kors",
+    "name": "Floral Print Dress",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "michael-kors-evening-gown": {
+    "path": "/products/photos/michael-kors-evening-gown.svg",
+    "brand": "Michael Kors",
+    "name": "Evening Gown",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "michael-kors-wide-leg-trousers": {
+    "path": "/products/photos/michael-kors-wide-leg-trousers.svg",
+    "brand": "Michael Kors",
+    "name": "Wide Leg Trousers",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "h-m-regular-fit-cotton-t-shirt": {
+    "path": "/products/photos/h-m-regular-fit-cotton-t-shirt.svg",
+    "brand": "H&M",
+    "name": "Regular Fit Cotton T-Shirt",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "h-m-skinny-high-jeans": {
+    "path": "/products/photos/h-m-skinny-high-jeans.svg",
+    "brand": "H&M",
+    "name": "Skinny High Jeans",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "zara-basic-oversized-t-shirt": {
+    "path": "/products/photos/zara-basic-oversized-t-shirt.svg",
+    "brand": "Zara",
+    "name": "Basic Oversized T-Shirt",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "zara-straight-fit-jeans": {
+    "path": "/products/photos/zara-straight-fit-jeans.svg",
+    "brand": "Zara",
+    "name": "Straight Fit Jeans",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "ray-ban-aviator-classic-sunglasses": {
+    "path": "/products/photos/ray-ban-aviator-classic-sunglasses.svg",
+    "brand": "Ray-Ban",
+    "name": "Aviator Classic Sunglasses",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "ray-ban-wayfarer-ease-sunglasses": {
+    "path": "/products/photos/ray-ban-wayfarer-ease-sunglasses.svg",
+    "brand": "Ray-Ban",
+    "name": "Wayfarer Ease Sunglasses",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "fossil-grant-chronograph-watch": {
+    "path": "/products/photos/fossil-grant-chronograph-watch.svg",
+    "brand": "Fossil",
+    "name": "Grant Chronograph Watch",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "titan-neo-splash-analog-watch": {
+    "path": "/products/photos/titan-neo-splash-analog-watch.svg",
+    "brand": "Titan",
+    "name": "Neo Splash Analog Watch",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "titan-edge-slim-watch": {
+    "path": "/products/photos/titan-edge-slim-watch.svg",
+    "brand": "Titan",
+    "name": "Edge Slim Watch",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "the-north-face-borealis-backpack-28l": {
+    "path": "/products/photos/the-north-face-borealis-backpack-28l.svg",
+    "brand": "The North Face",
+    "name": "Borealis Backpack 28L",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "the-north-face-resolve-2-rain-jacket": {
+    "path": "/products/photos/the-north-face-resolve-2-rain-jacket.svg",
+    "brand": "The North Face",
+    "name": "Resolve 2 Rain Jacket",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "timberland-premium-6-inch-boots": {
+    "path": "/products/photos/timberland-premium-6-inch-boots.jpg",
+    "brand": "Timberland",
+    "name": "Premium 6-Inch Boots",
+    "category": "Fashion",
+    "source": "openverse"
+  },
+  "timberland-cargo-trousers": {
+    "path": "/products/photos/timberland-cargo-trousers.svg",
+    "brand": "Timberland",
+    "name": "Cargo Trousers",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "ralph-lauren-classic-polo-t-shirt": {
+    "path": "/products/photos/ralph-lauren-classic-polo-t-shirt.svg",
+    "brand": "Ralph Lauren",
+    "name": "Classic Polo T-Shirt",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "ralph-lauren-genuine-leather-belt": {
+    "path": "/products/photos/ralph-lauren-genuine-leather-belt.svg",
+    "brand": "Ralph Lauren",
+    "name": "Genuine Leather Belt",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "ralph-lauren-bi-fold-leather-wallet": {
+    "path": "/products/photos/ralph-lauren-bi-fold-leather-wallet.svg",
+    "brand": "Ralph Lauren",
+    "name": "Bi-Fold Leather Wallet",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "brooks-brothers-slim-fit-dress-shirt": {
+    "path": "/products/photos/brooks-brothers-slim-fit-dress-shirt.svg",
+    "brand": "Brooks Brothers",
+    "name": "Slim Fit Dress Shirt",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "brooks-brothers-single-breasted-blazer": {
+    "path": "/products/photos/brooks-brothers-single-breasted-blazer.svg",
+    "brand": "Brooks Brothers",
+    "name": "Single Breasted Blazer",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "brooks-brothers-silk-tie": {
+    "path": "/products/photos/brooks-brothers-silk-tie.svg",
+    "brand": "Brooks Brothers",
+    "name": "Silk Tie",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "crocs-classic-clog-sandals": {
+    "path": "/products/photos/crocs-classic-clog-sandals.svg",
+    "brand": "Crocs",
+    "name": "Classic Clog Sandals",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "clarks-formal-leather-oxford-shoes": {
+    "path": "/products/photos/clarks-formal-leather-oxford-shoes.svg",
+    "brand": "Clarks",
+    "name": "Formal Leather Oxford Shoes",
+    "category": "Fashion",
+    "source": "generated-svg"
+  },
+  "prestige-popular-plus-induction-cooktop": {
+    "path": "/products/photos/prestige-popular-plus-induction-cooktop.svg",
+    "brand": "Prestige",
+    "name": "Popular Plus Induction Cooktop",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "prestige-deluxe-alpha-outer-lid-cooker": {
+    "path": "/products/photos/prestige-deluxe-alpha-outer-lid-cooker.svg",
+    "brand": "Prestige",
+    "name": "Deluxe Alpha Outer Lid Cooker",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "prestige-electric-kettle-1-7l": {
+    "path": "/products/photos/prestige-electric-kettle-1-7l.svg",
+    "brand": "Prestige",
+    "name": "Electric Kettle 1.7L",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "butterfly-ekn-stainless-steel-cooker": {
+    "path": "/products/photos/butterfly-ekn-stainless-steel-cooker.svg",
+    "brand": "Butterfly",
+    "name": "Ekn Stainless Steel Cooker",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "butterfly-jet-turbo-table-fan": {
+    "path": "/products/photos/butterfly-jet-turbo-table-fan.svg",
+    "brand": "Butterfly",
+    "name": "Jet Turbo Table Fan",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "butterfly-matchless-pro-mixer-grinder": {
+    "path": "/products/photos/butterfly-matchless-pro-mixer-grinder.svg",
+    "brand": "Butterfly",
+    "name": "Matchless Pro Mixer Grinder",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "philips-daily-collection-blender": {
+    "path": "/products/photos/philips-daily-collection-blender.svg",
+    "brand": "Philips",
+    "name": "Daily Collection Blender",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "philips-viva-collection-toaster": {
+    "path": "/products/photos/philips-viva-collection-toaster.svg",
+    "brand": "Philips",
+    "name": "Viva Collection Toaster",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "philips-essential-air-fryer-hd9200": {
+    "path": "/products/photos/philips-essential-air-fryer-hd9200.svg",
+    "brand": "Philips",
+    "name": "Essential Air Fryer HD9200",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "havells-aqua-plus-water-purifier": {
+    "path": "/products/photos/havells-aqua-plus-water-purifier.svg",
+    "brand": "Havells",
+    "name": "Aqua Plus Water Purifier",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "havells-leganza-3-in-1-kettle": {
+    "path": "/products/photos/havells-leganza-3-in-1-kettle.svg",
+    "brand": "Havells",
+    "name": "Leganza 3-in-1 Kettle",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "havells-adores-led-table-lamp": {
+    "path": "/products/photos/havells-adores-led-table-lamp.svg",
+    "brand": "Havells",
+    "name": "Adores LED Table Lamp",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "milton-thermosteel-duo-750ml-bottle": {
+    "path": "/products/photos/milton-thermosteel-duo-750ml-bottle.svg",
+    "brand": "Milton",
+    "name": "Thermosteel Duo 750ml Bottle",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "milton-stainless-steel-lunch-box-set": {
+    "path": "/products/photos/milton-stainless-steel-lunch-box-set.svg",
+    "brand": "Milton",
+    "name": "Stainless Steel Lunch Box Set",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "milton-aquatic-water-jug-5l": {
+    "path": "/products/photos/milton-aquatic-water-jug-5l.svg",
+    "brand": "Milton",
+    "name": "Aquatic Water Jug 5L",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "cello-opalware-dinner-set-27-pcs": {
+    "path": "/products/photos/cello-opalware-dinner-set-27-pcs.svg",
+    "brand": "Cello",
+    "name": "Opalware Dinner Set 27 Pcs",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "cello-tropic-plastic-containers-set": {
+    "path": "/products/photos/cello-tropic-plastic-containers-set.svg",
+    "brand": "Cello",
+    "name": "Tropic Plastic Containers Set",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "cello-glass-water-bottle-1l": {
+    "path": "/products/photos/cello-glass-water-bottle-1l.svg",
+    "brand": "Cello",
+    "name": "Glass Water Bottle 1L",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "hawkins-contura-pressure-cooker-3l": {
+    "path": "/products/photos/hawkins-contura-pressure-cooker-3l.svg",
+    "brand": "Hawkins",
+    "name": "Contura Pressure Cooker 3L",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "hawkins-stainless-steel-kettle-1-5l": {
+    "path": "/products/photos/hawkins-stainless-steel-kettle-1-5l.svg",
+    "brand": "Hawkins",
+    "name": "Stainless Steel Kettle 1.5L",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "hawkins-tri-ply-cookware-set": {
+    "path": "/products/photos/hawkins-tri-ply-cookware-set.svg",
+    "brand": "Hawkins",
+    "name": "Tri-Ply Cookware Set",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "borosil-microwave-safe-glass-bowl-set": {
+    "path": "/products/photos/borosil-microwave-safe-glass-bowl-set.svg",
+    "brand": "Borosil",
+    "name": "Microwave Safe Glass Bowl Set",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "borosil-glass-storage-jar-set": {
+    "path": "/products/photos/borosil-glass-storage-jar-set.svg",
+    "brand": "Borosil",
+    "name": "Glass Storage Jar Set",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "borosil-chef-delight-casserole": {
+    "path": "/products/photos/borosil-chef-delight-casserole.svg",
+    "brand": "Borosil",
+    "name": "Chef Delight Casserole",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "wakefit-dual-comfort-mattress-6": {
+    "path": "/products/photos/wakefit-dual-comfort-mattress-6.svg",
+    "brand": "Wakefit",
+    "name": "Dual Comfort Mattress 6\"",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "wakefit-sleeping-pillow-set-of-2": {
+    "path": "/products/photos/wakefit-sleeping-pillow-set-of-2.svg",
+    "brand": "Wakefit",
+    "name": "Sleeping Pillow (Set of 2)",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "wakefit-memory-foam-neck-pillow": {
+    "path": "/products/photos/wakefit-memory-foam-neck-pillow.svg",
+    "brand": "Wakefit",
+    "name": "Memory Foam Neck Pillow",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "ikea-frakta-shopping-bag": {
+    "path": "/products/photos/ikea-frakta-shopping-bag.svg",
+    "brand": "IKEA",
+    "name": "FRAKTA Shopping Bag",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "ikea-lack-side-table": {
+    "path": "/products/photos/ikea-lack-side-table.jpg",
+    "brand": "IKEA",
+    "name": "LACK Side Table",
+    "category": "Home & Kitchen",
+    "source": "openverse"
+  },
+  "ikea-mulig-hanger-set-10": {
+    "path": "/products/photos/ikea-mulig-hanger-set-10.svg",
+    "brand": "IKEA",
+    "name": "MULIG Hanger Set (10)",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "crompton-ameo-ceiling-fan-1200mm": {
+    "path": "/products/photos/crompton-ameo-ceiling-fan-1200mm.svg",
+    "brand": "Crompton",
+    "name": "Ameo Ceiling Fan 1200mm",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "crompton-immersion-rod-2000w": {
+    "path": "/products/photos/crompton-immersion-rod-2000w.svg",
+    "brand": "Crompton",
+    "name": "Immersion Rod 2000W",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "crompton-tornado-pedestal-fan": {
+    "path": "/products/photos/crompton-tornado-pedestal-fan.svg",
+    "brand": "Crompton",
+    "name": "Tornado Pedestal Fan",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "tupperware-modular-mate-container-set": {
+    "path": "/products/photos/tupperware-modular-mate-container-set.svg",
+    "brand": "Tupperware",
+    "name": "Modular Mate Container Set",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "tupperware-aquasafe-water-bottle-2l": {
+    "path": "/products/photos/tupperware-aquasafe-water-bottle-2l.svg",
+    "brand": "Tupperware",
+    "name": "Aquasafe Water Bottle 2L",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "tupperware-lunch-box-with-bag": {
+    "path": "/products/photos/tupperware-lunch-box-with-bag.svg",
+    "brand": "Tupperware",
+    "name": "Lunch Box With Bag",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "amazon-basics-microfiber-bedsheet-king": {
+    "path": "/products/photos/amazon-basics-microfiber-bedsheet-king.svg",
+    "brand": "Amazon Basics",
+    "name": "Microfiber Bedsheet King",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "amazon-basics-non-stick-frying-pan-28cm": {
+    "path": "/products/photos/amazon-basics-non-stick-frying-pan-28cm.svg",
+    "brand": "Amazon Basics",
+    "name": "Non-Stick Frying Pan 28cm",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "amazon-basics-led-bulb-9w-pack-of-6": {
+    "path": "/products/photos/amazon-basics-led-bulb-9w-pack-of-6.svg",
+    "brand": "Amazon Basics",
+    "name": "LED Bulb 9W (Pack of 6)",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "orient-electric-apex-fan-1200mm": {
+    "path": "/products/photos/orient-electric-apex-fan-1200mm.svg",
+    "brand": "Orient Electric",
+    "name": "Apex Fan 1200mm",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "orient-electric-led-batten-20w": {
+    "path": "/products/photos/orient-electric-led-batten-20w.svg",
+    "brand": "Orient Electric",
+    "name": "LED Batten 20W",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "orient-electric-wall-clock-classic": {
+    "path": "/products/photos/orient-electric-wall-clock-classic.svg",
+    "brand": "Orient Electric",
+    "name": "Wall Clock Classic",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "corelle-livingware-coffee-mug-set": {
+    "path": "/products/photos/corelle-livingware-coffee-mug-set.svg",
+    "brand": "Corelle",
+    "name": "Livingware Coffee Mug Set",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "eureka-forbes-quick-clean-vacuum-cleaner": {
+    "path": "/products/photos/eureka-forbes-quick-clean-vacuum-cleaner.svg",
+    "brand": "Eureka Forbes",
+    "name": "Quick Clean Vacuum Cleaner",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "eureka-forbes-aquaguard-water-purifier": {
+    "path": "/products/photos/eureka-forbes-aquaguard-water-purifier.svg",
+    "brand": "Eureka Forbes",
+    "name": "Aquaguard Water Purifier",
+    "category": "Home & Kitchen",
+    "source": "generated-svg"
+  },
+  "nike-dri-fit-running-t-shirt": {
+    "path": "/products/photos/nike-dri-fit-running-t-shirt.jpg",
+    "brand": "Nike",
+    "name": "Dri-FIT Running T-Shirt",
+    "category": "Sports & Fitness",
+    "source": "openverse"
+  },
+  "nike-revolution-6-running-shoes": {
+    "path": "/products/photos/nike-revolution-6-running-shoes.jpg",
+    "brand": "Nike",
+    "name": "Revolution 6 Running Shoes",
+    "category": "Sports & Fitness",
+    "source": "openverse"
+  },
+  "nike-pro-training-gloves": {
+    "path": "/products/photos/nike-pro-training-gloves.svg",
+    "brand": "Nike",
+    "name": "Pro Training Gloves",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "adidas-tiro-23-training-pants": {
+    "path": "/products/photos/adidas-tiro-23-training-pants.svg",
+    "brand": "Adidas",
+    "name": "Tiro 23 Training Pants",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "adidas-tango-rosario-football": {
+    "path": "/products/photos/adidas-tango-rosario-football.svg",
+    "brand": "Adidas",
+    "name": "Tango Rosario Football",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "adidas-yoga-mat-5mm": {
+    "path": "/products/photos/adidas-yoga-mat-5mm.svg",
+    "brand": "Adidas",
+    "name": "Yoga Mat 5mm",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "decathlon-domyos-yoga-mat-8mm": {
+    "path": "/products/photos/decathlon-domyos-yoga-mat-8mm.svg",
+    "brand": "Decathlon",
+    "name": "Domyos Yoga Mat 8mm",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "decathlon-artengo-badminton-racket": {
+    "path": "/products/photos/decathlon-artengo-badminton-racket.svg",
+    "brand": "Decathlon",
+    "name": "Artengo Badminton Racket",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "decathlon-kipsta-f500-football": {
+    "path": "/products/photos/decathlon-kipsta-f500-football.svg",
+    "brand": "Decathlon",
+    "name": "Kipsta F500 Football",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "decathlon-rockrider-st100-mountain-bike": {
+    "path": "/products/photos/decathlon-rockrider-st100-mountain-bike.svg",
+    "brand": "Decathlon",
+    "name": "Rockrider ST100 Mountain Bike",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "yonex-muscle-power-29-badminton-racket": {
+    "path": "/products/photos/yonex-muscle-power-29-badminton-racket.svg",
+    "brand": "Yonex",
+    "name": "Muscle Power 29 Badminton Racket",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "yonex-mavis-350-shuttlecock-pack-of-6": {
+    "path": "/products/photos/yonex-mavis-350-shuttlecock-pack-of-6.svg",
+    "brand": "Yonex",
+    "name": "Mavis 350 Shuttlecock (Pack of 6)",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "yonex-super-grap-overgrip-pack-of-3": {
+    "path": "/products/photos/yonex-super-grap-overgrip-pack-of-3.svg",
+    "brand": "Yonex",
+    "name": "Super Grap Overgrip (Pack of 3)",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "wilson-ncaa-official-football-size-5": {
+    "path": "/products/photos/wilson-ncaa-official-football-size-5.svg",
+    "brand": "Wilson",
+    "name": "NCAA Official Football Size 5",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "wilson-championship-tennis-balls-pack-of-3": {
+    "path": "/products/photos/wilson-championship-tennis-balls-pack-of-3.jpg",
+    "brand": "Wilson",
+    "name": "Championship Tennis Balls (Pack of 3)",
+    "category": "Sports & Fitness",
+    "source": "openverse"
+  },
+  "wilson-rush-pro-ace-tennis-shoes": {
+    "path": "/products/photos/wilson-rush-pro-ace-tennis-shoes.svg",
+    "brand": "Wilson",
+    "name": "Rush Pro Ace Tennis Shoes",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "spalding-nba-official-basketball": {
+    "path": "/products/photos/spalding-nba-official-basketball.svg",
+    "brand": "Spalding",
+    "name": "NBA Official Basketball",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "spalding-volleyball-size-5": {
+    "path": "/products/photos/spalding-volleyball-size-5.svg",
+    "brand": "Spalding",
+    "name": "Volleyball Size 5",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "spalding-speed-jump-rope": {
+    "path": "/products/photos/spalding-speed-jump-rope.svg",
+    "brand": "Spalding",
+    "name": "Speed Jump Rope",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "nike-resistance-bands-set": {
+    "path": "/products/photos/nike-resistance-bands-set.svg",
+    "brand": "Nike",
+    "name": "Resistance Bands Set",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "nike-pro-wrist-wraps": {
+    "path": "/products/photos/nike-pro-wrist-wraps.svg",
+    "brand": "Nike",
+    "name": "Pro Wrist Wraps",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "nike-ultimate-training-gloves": {
+    "path": "/products/photos/nike-ultimate-training-gloves.svg",
+    "brand": "Nike",
+    "name": "Ultimate Training Gloves",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "adidas-adjustable-dumbbells-5kg-pair": {
+    "path": "/products/photos/adidas-adjustable-dumbbells-5kg-pair.svg",
+    "brand": "Adidas",
+    "name": "Adjustable Dumbbells 5kg Pair",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "adidas-anti-burst-gym-ball-65cm": {
+    "path": "/products/photos/adidas-anti-burst-gym-ball-65cm.svg",
+    "brand": "Adidas",
+    "name": "Anti-Burst Gym Ball 65cm",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "adidas-foam-roller-45cm": {
+    "path": "/products/photos/adidas-foam-roller-45cm.svg",
+    "brand": "Adidas",
+    "name": "Foam Roller 45cm",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "sg-cricket-bat-kashmir-willow": {
+    "path": "/products/photos/sg-cricket-bat-kashmir-willow.svg",
+    "brand": "SG",
+    "name": "Cricket Bat Kashmir Willow",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "sg-cricket-helmet": {
+    "path": "/products/photos/sg-cricket-helmet.svg",
+    "brand": "SG",
+    "name": "Cricket Helmet",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "sg-cricket-gloves-pair": {
+    "path": "/products/photos/sg-cricket-gloves-pair.svg",
+    "brand": "SG",
+    "name": "Cricket Gloves (Pair)",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "reebok-crossfit-nano-training-shoes": {
+    "path": "/products/photos/reebok-crossfit-nano-training-shoes.svg",
+    "brand": "Reebok",
+    "name": "CrossFit Nano Training Shoes",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "reebok-workout-ready-t-shirt": {
+    "path": "/products/photos/reebok-workout-ready-t-shirt.svg",
+    "brand": "Reebok",
+    "name": "Workout Ready T-Shirt",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "under-armour-tech-2-0-t-shirt": {
+    "path": "/products/photos/under-armour-tech-2-0-t-shirt.jpg",
+    "brand": "Under Armour",
+    "name": "Tech 2.0 T-Shirt",
+    "category": "Sports & Fitness",
+    "source": "openverse"
+  },
+  "under-armour-hustle-5-0-backpack": {
+    "path": "/products/photos/under-armour-hustle-5-0-backpack.svg",
+    "brand": "Under Armour",
+    "name": "Hustle 5.0 Backpack",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "puma-cricket-square-shorts": {
+    "path": "/products/photos/puma-cricket-square-shorts.svg",
+    "brand": "Puma",
+    "name": "Cricket Square Shorts",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "new-balance-cricket-bat-english-willow": {
+    "path": "/products/photos/new-balance-cricket-bat-english-willow.svg",
+    "brand": "New Balance",
+    "name": "Cricket Bat English Willow",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "new-balance-442-team-football-size-5": {
+    "path": "/products/photos/new-balance-442-team-football-size-5.svg",
+    "brand": "New Balance",
+    "name": "442 Team Football Size 5",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "bowflex-selecttech-dumbbells-10kg": {
+    "path": "/products/photos/bowflex-selecttech-dumbbells-10kg.svg",
+    "brand": "Bowflex",
+    "name": "SelectTech Dumbbells 10kg",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "bowflex-treadmill-series-7": {
+    "path": "/products/photos/bowflex-treadmill-series-7.svg",
+    "brand": "Bowflex",
+    "name": "Treadmill Series 7",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "trx-home2-system-suspension-trainer": {
+    "path": "/products/photos/trx-home2-system-suspension-trainer.svg",
+    "brand": "TRX",
+    "name": "Home2 System Suspension Trainer",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "trx-speed-jump-rope": {
+    "path": "/products/photos/trx-speed-jump-rope.svg",
+    "brand": "TRX",
+    "name": "Speed Jump Rope",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "trx-core-training-belt": {
+    "path": "/products/photos/trx-core-training-belt.svg",
+    "brand": "TRX",
+    "name": "Core Training Belt",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "nordictrack-commercial-exercise-bike": {
+    "path": "/products/photos/nordictrack-commercial-exercise-bike.svg",
+    "brand": "NordicTrack",
+    "name": "Commercial Exercise Bike",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "nordictrack-push-up-bars-pair": {
+    "path": "/products/photos/nordictrack-push-up-bars-pair.svg",
+    "brand": "NordicTrack",
+    "name": "Push-Up Bars (Pair)",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "nordictrack-hand-grip-strengthener": {
+    "path": "/products/photos/nordictrack-hand-grip-strengthener.svg",
+    "brand": "NordicTrack",
+    "name": "Hand Grip Strengthener",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "nike-pro-hyperwarm-tights": {
+    "path": "/products/photos/nike-pro-hyperwarm-tights.svg",
+    "brand": "Nike",
+    "name": "Pro Hyperwarm Tights",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "adidas-adilette-aqua-slides": {
+    "path": "/products/photos/adidas-adilette-aqua-slides.svg",
+    "brand": "Adidas",
+    "name": "Adilette Aqua Slides",
+    "category": "Sports & Fitness",
+    "source": "generated-svg"
+  },
+  "penguin-atomic-habits-james-clear": {
+    "path": "/products/photos/penguin-atomic-habits-james-clear.svg",
+    "brand": "Penguin",
+    "name": "Atomic Habits — James Clear",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "penguin-the-psychology-of-money": {
+    "path": "/products/photos/penguin-the-psychology-of-money.svg",
+    "brand": "Penguin",
+    "name": "The Psychology of Money",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "penguin-ikigai-the-japanese-secret": {
+    "path": "/products/photos/penguin-ikigai-the-japanese-secret.svg",
+    "brand": "Penguin",
+    "name": "Ikigai — The Japanese Secret",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "oxford-advanced-learner-dictionary": {
+    "path": "/products/photos/oxford-advanced-learner-dictionary.svg",
+    "brand": "Oxford",
+    "name": "Advanced Learner Dictionary",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "oxford-a4-spiral-notebook-pack-of-5": {
+    "path": "/products/photos/oxford-a4-spiral-notebook-pack-of-5.svg",
+    "brand": "Oxford",
+    "name": "A4 Spiral Notebook (Pack of 5)",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "oxford-exam-pad-a4-ruled-pack-of-6": {
+    "path": "/products/photos/oxford-exam-pad-a4-ruled-pack-of-6.svg",
+    "brand": "Oxford",
+    "name": "Exam Pad A4 Ruled (Pack of 6)",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "staedtler-premium-notebook-a4-pack-of-6": {
+    "path": "/products/photos/staedtler-premium-notebook-a4-pack-of-6.svg",
+    "brand": "Staedtler",
+    "name": "Premium Notebook A4 (Pack of 6)",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "staedtler-drawing-book-a4-pack-of-4": {
+    "path": "/products/photos/staedtler-drawing-book-a4-pack-of-4.svg",
+    "brand": "Staedtler",
+    "name": "Drawing Book A4 (Pack of 4)",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "staedtler-triplus-fineliner-pen-set": {
+    "path": "/products/photos/staedtler-triplus-fineliner-pen-set.svg",
+    "brand": "Staedtler",
+    "name": "Triplus Fineliner Pen Set",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "staedtler-mars-micro-mechanical-pencil": {
+    "path": "/products/photos/staedtler-mars-micro-mechanical-pencil.svg",
+    "brand": "Staedtler",
+    "name": "Mars Micro Mechanical Pencil",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "staedtler-oil-pastel-colors-36-shades": {
+    "path": "/products/photos/staedtler-oil-pastel-colors-36-shades.svg",
+    "brand": "Staedtler",
+    "name": "Oil Pastel Colors (36 Shades)",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "staedtler-lumocolor-whiteboard-markers": {
+    "path": "/products/photos/staedtler-lumocolor-whiteboard-markers.svg",
+    "brand": "Staedtler",
+    "name": "Lumocolor Whiteboard Markers",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "moleskine-classic-notebook-a5": {
+    "path": "/products/photos/moleskine-classic-notebook-a5.svg",
+    "brand": "Moleskine",
+    "name": "Classic Notebook A5",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "moleskine-spiral-notebook-a4-pack-of-3": {
+    "path": "/products/photos/moleskine-spiral-notebook-a4-pack-of-3.svg",
+    "brand": "Moleskine",
+    "name": "Spiral Notebook A4 (Pack of 3)",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "moleskine-sketch-pad-a4": {
+    "path": "/products/photos/moleskine-sketch-pad-a4.svg",
+    "brand": "Moleskine",
+    "name": "Sketch Pad A4",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "pearson-indian-economy-ramesh-singh": {
+    "path": "/products/photos/pearson-indian-economy-ramesh-singh.svg",
+    "brand": "Pearson",
+    "name": "Indian Economy — Ramesh Singh",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "pearson-modern-india-bipin-chandra": {
+    "path": "/products/photos/pearson-modern-india-bipin-chandra.svg",
+    "brand": "Pearson",
+    "name": "Modern India — Bipin Chandra",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "mcgraw-hill-data-structures-in-c-tanenbaum": {
+    "path": "/products/photos/mcgraw-hill-data-structures-in-c-tanenbaum.svg",
+    "brand": "McGraw Hill",
+    "name": "Data Structures in C — Tanenbaum",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "mcgraw-hill-operating-system-concepts": {
+    "path": "/products/photos/mcgraw-hill-operating-system-concepts.svg",
+    "brand": "McGraw Hill",
+    "name": "Operating System Concepts",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "wiley-clean-code-robert-martin": {
+    "path": "/products/photos/wiley-clean-code-robert-martin.svg",
+    "brand": "Wiley",
+    "name": "Clean Code — Robert Martin",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "wiley-system-design-interview-vol-1": {
+    "path": "/products/photos/wiley-system-design-interview-vol-1.svg",
+    "brand": "Wiley",
+    "name": "System Design Interview Vol 1",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "barrons-sat-math-workbook": {
+    "path": "/products/photos/barrons-sat-math-workbook.svg",
+    "brand": "Barron's",
+    "name": "SAT Math Workbook",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "barrons-ap-world-history-guide": {
+    "path": "/products/photos/barrons-ap-world-history-guide.svg",
+    "brand": "Barron's",
+    "name": "AP World History Guide",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "barrons-gre-reasoning-workbook": {
+    "path": "/products/photos/barrons-gre-reasoning-workbook.svg",
+    "brand": "Barron's",
+    "name": "GRE Reasoning Workbook",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "crayola-dust-free-eraser-pack-of-20": {
+    "path": "/products/photos/crayola-dust-free-eraser-pack-of-20.svg",
+    "brand": "Crayola",
+    "name": "Dust-Free Eraser (Pack of 20)",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "crayola-colored-pencils-24-pack": {
+    "path": "/products/photos/crayola-colored-pencils-24-pack.svg",
+    "brand": "Crayola",
+    "name": "Colored Pencils 24 Pack",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "faber-castell-artist-brush-pen-set-12": {
+    "path": "/products/photos/faber-castell-artist-brush-pen-set-12.svg",
+    "brand": "Faber-Castell",
+    "name": "Artist Brush Pen Set (12)",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "faber-castell-goldfaber-color-pencil-36": {
+    "path": "/products/photos/faber-castell-goldfaber-color-pencil-36.svg",
+    "brand": "Faber-Castell",
+    "name": "Goldfaber Color Pencil (36)",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "faber-castell-mechanical-pencil-0-5mm-tk-fine": {
+    "path": "/products/photos/faber-castell-mechanical-pencil-0-5mm-tk-fine.svg",
+    "brand": "Faber-Castell",
+    "name": "Mechanical Pencil 0.5mm TK-Fine",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "cello-pinpoint-ball-pen-pack-of-25": {
+    "path": "/products/photos/cello-pinpoint-ball-pen-pack-of-25.svg",
+    "brand": "Cello",
+    "name": "Pinpoint Ball Pen (Pack of 25)",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "cello-finegrip-ball-pen-pack-of-10": {
+    "path": "/products/photos/cello-finegrip-ball-pen-pack-of-10.svg",
+    "brand": "Cello",
+    "name": "Finegrip Ball Pen (Pack of 10)",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "cello-correction-pen-pack-of-5": {
+    "path": "/products/photos/cello-correction-pen-pack-of-5.svg",
+    "brand": "Cello",
+    "name": "Correction Pen (Pack of 5)",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "post-it-sticky-notes-3x3-pack-of-12": {
+    "path": "/products/photos/post-it-sticky-notes-3x3-pack-of-12.svg",
+    "brand": "Post-It",
+    "name": "Sticky Notes 3x3 (Pack of 12)",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "post-it-page-markers-pack-of-5": {
+    "path": "/products/photos/post-it-page-markers-pack-of-5.jpg",
+    "brand": "Post-It",
+    "name": "Page Markers (Pack of 5)",
+    "category": "Books & Stationery",
+    "source": "openverse"
+  },
+  "staples-desk-organizer-bamboo": {
+    "path": "/products/photos/staples-desk-organizer-bamboo.svg",
+    "brand": "Staples",
+    "name": "Desk Organizer Bamboo",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "amazon-basics-expanding-file-folder-a4": {
+    "path": "/products/photos/amazon-basics-expanding-file-folder-a4.svg",
+    "brand": "Amazon Basics",
+    "name": "Expanding File Folder A4",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "amazon-basics-stapler-with-1000-staples": {
+    "path": "/products/photos/amazon-basics-stapler-with-1000-staples.svg",
+    "brand": "Amazon Basics",
+    "name": "Stapler with 1000 Staples",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "casio-fx-991ex-scientific-calculator": {
+    "path": "/products/photos/casio-fx-991ex-scientific-calculator.svg",
+    "brand": "Casio",
+    "name": "FX-991EX Scientific Calculator",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "casio-mj-120d-desktop-calculator": {
+    "path": "/products/photos/casio-mj-120d-desktop-calculator.svg",
+    "brand": "Casio",
+    "name": "MJ-120D Desktop Calculator",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "texas-instruments-ba-ii-plus-calculator": {
+    "path": "/products/photos/texas-instruments-ba-ii-plus-calculator.svg",
+    "brand": "Texas Instruments",
+    "name": "BA II Plus Calculator",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "expo-dry-erase-whiteboard-3x2-feet": {
+    "path": "/products/photos/expo-dry-erase-whiteboard-3x2-feet.svg",
+    "brand": "Expo",
+    "name": "Dry Erase Whiteboard 3x2 Feet",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "expo-dry-erase-marker-set-12-colors": {
+    "path": "/products/photos/expo-dry-erase-marker-set-12-colors.svg",
+    "brand": "Expo",
+    "name": "Dry Erase Marker Set (12 Colors)",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "pilot-v7-liquid-ink-roller-pen-pack-of-5": {
+    "path": "/products/photos/pilot-v7-liquid-ink-roller-pen-pack-of-5.svg",
+    "brand": "Pilot",
+    "name": "V7 Liquid Ink Roller Pen (Pack of 5)",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "pilot-frixion-clicker-erasable-pen-3-pack": {
+    "path": "/products/photos/pilot-frixion-clicker-erasable-pen-3-pack.svg",
+    "brand": "Pilot",
+    "name": "Frixion Clicker Erasable Pen (3 Pack)",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  },
+  "bic-cristal-ball-pen-pack-of-10": {
+    "path": "/products/photos/bic-cristal-ball-pen-pack-of-10.svg",
+    "brand": "Bic",
+    "name": "Cristal Ball Pen (Pack of 10)",
+    "category": "Books & Stationery",
+    "source": "generated-svg"
+  }
+}

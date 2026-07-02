@@ -1,4 +1,4 @@
-# SmartCart AI - E-commerce Backend
+# SmartCart AI - AI Powered E-Commerce Platform
 
 This repository contains a Node.js + Express + MongoDB backend for an e-commerce application.
 
